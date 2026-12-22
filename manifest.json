@@ -1,6 +1,6 @@
 {
   "name": "Family Tree",
-  "description": "Family tree viewer for iPhone, created by Todd W Harris.",
+  "description": "Family tree viewer for iPhone, created by Todd W Harris. Includes a public deceased-only family tree.",
   "short_name": "Family Tree",
   "start_url": "./",
   "scope": "./",
