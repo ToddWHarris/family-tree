@@ -1,5 +1,6 @@
 'use strict';
-const APP_VERSION = 'v1.3.0';
+const APP_VERSION = 'v1.4.0';
+const HOSTED_JSON = 'harris-family-data.json';
 const $ = s => document.querySelector(s);
 const esc = s => String(s == null ? '' : s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const CONF = ['PROVEN','STRONG','LIKELY','POSSIBLE','UNPROVEN'];
@@ -67,11 +68,49 @@ async function importFile(file) {
   await DB.put('kv', 'data', data);
   await DB.put('kv', 'importedAt', new Date().toISOString());
   await DB.put('kv', 'importedName', file.name);
+  await DB.put('kv', 'dataSource', 'local');
   return data;
 }
 
+/* ---------- hosted deceased-only dataset (GitHub Pages) ---------- */
+function appBase() {
+  const path = location.pathname || '/';
+  if (path.endsWith('/')) return path;
+  const last = path.split('/').pop() || '';
+  return /\.[a-z0-9]+$/i.test(last) ? path.replace(/\/[^/]*$/, '/') : path + '/';
+}
+const hostedURL = file => appBase() + String(file || '').replace(/^\.\//, '');
+function photoKeys(data) {
+  const keys = new Set((data.photos || []).map(ph => ph.file).filter(Boolean));
+  for (const p of data.people || []) for (const f of p.photos || []) keys.add(f);
+  return keys;
+}
+async function loadHosted() {
+  const res = await fetch(hostedURL(HOSTED_JSON), {cache: 'no-cache'});
+  if (!res.ok) throw new Error('Could not load the hosted family tree (' + res.status + ').');
+  let data; try { data = await res.json(); } catch (e) { throw new Error('The hosted family data file is not valid JSON.'); }
+  if (!data || !Array.isArray(data.people)) throw new Error('The hosted family data file has no "people" list.');
+  index(data);
+  S.source = 'hosted';
+  S.loadError = '';
+  S.imgKeys = photoKeys(data);
+  return data;
+}
+async function useHostedDataset() {
+  try {
+    const st = await DB.get('kv', 'settings');
+    await DB.clear('images');
+    await DB.clear('kv');
+    if (st) await DB.put('kv', 'settings', st);
+    await DB.put('kv', 'dataSource', 'hosted');
+  } catch (e) { /* Hosted data can still load if storage is unavailable. */ }
+  Object.values(S.urls).forEach(u => URL.revokeObjectURL(u));
+  S.urls = {};
+  return loadHosted();
+}
+
 /* ---------- state ---------- */
-const S = { data: null, P: {}, settings: { showLiving: false, fontScale: 1 }, urls: {}, imgKeys: new Set() };
+const S = { data: null, P: {}, settings: { showLiving: false, fontScale: 1 }, urls: {}, imgKeys: new Set(), source: null, loadError: '' };
 function index(data) {
   S.data = data; S._lines = null; S._dist = null; S.trail = []; S.trailPos = -1; S.P = {};
   for (const p of data.people) S.P[p.id] = p;
@@ -79,14 +118,34 @@ function index(data) {
   S.photoMeta = {}; for (const ph of (data.photos || [])) S.photoMeta[ph.file] = ph;
 }
 async function loadAll() {
-  const d = await DB.get('kv', 'data'); const st = await DB.get('kv', 'settings');
-  if (st) Object.assign(S.settings, st);
   applyFont();
-  if (d) { index(d); S.imgKeys = new Set(await DB.keys('images')); }
+  let local = null, source = null;
+  try {
+    const st = await DB.get('kv', 'settings');
+    if (st) Object.assign(S.settings, st);
+    applyFont();
+    source = await DB.get('kv', 'dataSource');
+    local = await DB.get('kv', 'data');
+  } catch (e) { /* Private browsing can block storage; hosted data can still load. */ }
+  // Keep a previously imported private file. Otherwise load the hosted deceased-only tree.
+  if (local && source !== 'hosted') {
+    index(local); S.source = 'local';
+    try { S.imgKeys = new Set(await DB.keys('images')); } catch (e) { S.imgKeys = new Set(); }
+    return;
+  }
+  try { await loadHosted(); }
+  catch (err) {
+    S.loadError = err.message || String(err);
+    if (local) {
+      index(local); S.source = 'local';
+      try { S.imgKeys = new Set(await DB.keys('images')); } catch (e) { S.imgKeys = new Set(); }
+    }
+  }
 }
 function applyFont() { document.documentElement.style.setProperty('--fs', Math.round(19 * S.settings.fontScale) + 'px'); }
 async function imgURL(file) {
   if (S.urls[file]) return S.urls[file];
+  if (S.source === 'hosted') return (S.urls[file] = hostedURL(file));
   const b = await DB.get('images', file); if (!b) return null;
   return (S.urls[file] = URL.createObjectURL(b));
 }
@@ -140,11 +199,12 @@ function setTitle(t) { $('#title').textContent = t; document.title = t + ' · Fa
 
 V.welcome = () => { setTitle('Family Tree'); return `
   <div class="hero"><img src="./icons/icon-192.png" width="96" height="96" alt="" style="border-radius:22px"><div class="big">Welcome</div>
-  <p class="sub">This app keeps your family tree on this iPhone. To begin, import your family data file
-  (<b>.zip</b> with photos, or <b>.json</b>).</p></div>
-  <button class="btn" data-act="import">Import data</button>
-  <p class="muted small">Tip: save the file to the Files app (for example from email or AirDrop), then tap Import data and choose it.
-  Your data stays on this phone. It is not uploaded anywhere.</p>
+  <p class="sub">The public family tree could not be loaded automatically${S.loadError ? ': ' + esc(S.loadError) : '.'}
+  You can retry, or import a private family data file (<b>.zip</b> with photos, or <b>.json</b>).</p></div>
+  <button class="btn" data-act="hosted">Load hosted family tree</button>
+  <button class="btn secondary" data-act="import">Import data</button>
+  <p class="muted small">The hosted tree includes deceased relatives only. Living family members are omitted.
+  An imported file stays on this device and is not uploaded anywhere.</p>
   <p class="muted small">Version <span class="version">${APP_VERSION}</span></p>`; };
 
 V.home = () => {
@@ -152,7 +212,7 @@ V.home = () => {
   setTitle('Family Tree');
   const f = father(r), m = mother(r);
   const open = (S.data.research || []).filter(x => !/^(answered|resolved|closed)/i.test(x.status || '')).length;
-  return `<div class="hero"><div class="big">${esc(r.name)}</div><div class="sub">${esc(S.data.people.length)} people · ${(S.data.sources || []).length} sources · ${(S.data.photos || []).length} photos</div></div>
+  return `<div class="hero"><div class="big">${esc(r.name)}</div><div class="sub">${esc(S.data.people.length)} people · ${(S.data.sources || []).length} sources · ${(S.data.photos || []).length} photos</div>${S.source === 'hosted' ? '<p class="muted small">Public tree of deceased relatives. Living family members are omitted.</p>' : ''}</div>
   <input type="search" id="homeSearch" placeholder="Search names, places, years…" enterkeyhint="search">
   ${prow(r, '<span class="muted small">(you)</span>')}
   <div class="chips" style="margin:12px 0">
@@ -296,7 +356,7 @@ V.descendants = id => {
 V.photos = () => {
   setTitle('Photos');
   const list = (S.data.photos || []).filter(ph => S.imgKeys.has(ph.file));
-  return list.length ? `<div class="photos">${list.map((ph, i) => `<img data-img="${esc(ph.file)}" data-photo="${i}" alt="${esc(ph.caption)}">`).join('')}</div>` : '<p class="muted">No photos were imported. Import the .zip file to include photos.</p>';
+  return list.length ? `<div class="photos">${list.map((ph, i) => `<img data-img="${esc(ph.file)}" data-photo="${i}" alt="${esc(ph.caption)}">`).join('')}</div>` : '<p class="muted">No photos are available for this tree. Import a .zip file to include photos.</p>';
 };
 V.photos.after = () => {
   const list = (S.data.photos || []).filter(ph => S.imgKeys.has(ph.file)).map(ph => ph.file);
@@ -306,15 +366,19 @@ V.photos.after = () => {
 V.settings = async () => {
   setTitle('Settings');
   const at = await DB.get('kv', 'importedAt'), nm = await DB.get('kv', 'importedName');
+  const hosted = S.source === 'hosted';
   return `<div class="card"><div class="toggle"><label for="showLiving"><b>Show living people's details</b><br><span class="small muted">Off: living people show their name only.</span></label><input type="checkbox" id="showLiving" ${S.settings.showLiving ? 'checked' : ''}></div></div>
   <div class="card"><b>Text size</b><div class="chips">${[[0.9, 'Smaller'], [1, 'Normal'], [1.15, 'Larger'], [1.3, 'Largest']].map(([v, l]) => `<button class="chip ${S.settings.fontScale === v ? 'on' : ''}" data-font="${v}">${l}</button>`).join('')}</div></div>
-  <div class="card"><b>Your data</b><p class="small muted">${S.data ? `${S.data.people.length} people, ${S.imgKeys.size} photos.<br>Imported ${at ? new Date(at).toLocaleString() : ''} from ${esc(nm || 'file')}.<br>Data generated ${esc(S.data.generated || '')}.` : 'No data imported.'}</p>
-  <button class="btn" data-act="import">Re-import data file</button>
+  <div class="card"><b>Your data</b><p class="small muted">${S.data ? (hosted
+    ? `${S.data.people.length} people, ${S.imgKeys.size} photos.<br>Using the hosted public tree of deceased relatives. Living family members are omitted.<br>Data generated ${esc(S.data.generated || '')}.`
+    : `${S.data.people.length} people, ${S.imgKeys.size} photos.<br>Imported ${at ? new Date(at).toLocaleString() : ''} from ${esc(nm || 'file')}. This file stays on this device.<br>Data generated ${esc(S.data.generated || '')}.`) : 'No data loaded.'}</p>
+  <button class="btn" data-act="import">${hosted ? 'Import a private data file' : 'Re-import data file'}</button>
+  ${hosted ? '<button class="btn secondary" data-act="hosted">Refresh hosted family tree</button>' : '<button class="btn secondary" data-act="hosted">Use hosted family tree</button>'}
   <button class="btn" data-act="share">&#128228; Share family tree</button>
   ${S.data ? '<button class="btn secondary" data-act="export">Export backup (.zip)</button>' : ''}
-  <button class="btn danger" data-act="clear">Clear all data</button></div>
-  <div class="card small"><b>Important:</b> your family data is stored only inside this app on this iPhone. If you delete the app from your Home Screen (or clear Safari website data), the data is erased. Keep the original data file (or an exported backup) somewhere safe, like the Files app or iCloud Drive.</div>
-  <div class="card about" id="about"><h3 style="margin-top:0">About</h3><p><b>Family Tree</b><br>Created by Todd W Harris, Hamler, Ohio<br>Version ${APP_VERSION}<br>© 2026 Todd W Harris</p><p class="small muted">Your family data stays on this device. It is not part of the app and is never uploaded.</p></div>
+  <button class="btn danger" data-act="clear">${hosted ? 'Reset app' : 'Clear imported data'}</button></div>
+  <div class="card small"><b>Important:</b> the public tree hosted with this app includes deceased relatives only. Living family members are omitted. A private file you import is stored only inside this app on this device. If you delete the app from your Home Screen (or clear Safari website data), an imported file is erased. Keep the original data file (or an exported backup) somewhere safe, like the Files app or iCloud Drive.</div>
+  <div class="card about" id="about"><h3 style="margin-top:0">About</h3><p><b>Family Tree</b><br>Created by Todd W Harris, Hamler, Ohio<br>Version ${APP_VERSION}<br>© 2026 Todd W Harris</p><p class="small muted">This app includes a public deceased-only family tree. Living relatives are omitted. A private file you import stays on this device and is never uploaded.</p></div>
   <div class="card"><b>Version</b> <span class="version" id="ver">${APP_VERSION}</span><p class="small muted">The app checks for updates each time it opens.</p><button class="btn secondary" data-act="update">Check for update now</button></div>`;
 };
 V.settings.after = () => {
@@ -342,12 +406,19 @@ function makeZip(files) {
 }
 async function buildZip() {
   const files = [['family-tree-data.json', new TextEncoder().encode(JSON.stringify(S.data))]];
-  for (const k of await DB.keys('images')) { const b = await DB.get('images', k); files.push([k, new Uint8Array(await b.arrayBuffer())]); }
+  if (S.source === 'hosted') {
+    for (const k of S.imgKeys) {
+      const r = await fetch(hostedURL(k));
+      if (r.ok) files.push([k, new Uint8Array(await r.arrayBuffer())]);
+    }
+  } else {
+    for (const k of await DB.keys('images')) { const b = await DB.get('images', k); files.push([k, new Uint8Array(await b.arrayBuffer())]); }
+  }
   return makeZip(files);
 }
 const SHARE_URL = 'https://toddwharris.github.io/family-tree/';
 const SHARE_NAME = 'harris-family-data.zip';
-const SHARE_TEXT = "Here's our family tree: " + SHARE_URL + " \n\nThe attached file is " + SHARE_NAME + " with all the photos. Save it to your Files app, then open the link in Safari, go to Settings, choose Import, and select that zip file. The tree loads right in. Tip: use Safari's share button and Add to Home Screen so it works like an app. Your data stays on your phone.";
+const SHARE_TEXT = "Here's our family tree: " + SHARE_URL + " \n\nOpen the link to browse the public tree of deceased relatives. Living family members are omitted. The tree and photos load automatically. Tip: use Safari's share button and Add to Home Screen so it works like an app.";
 function downloadBlob(blob, name) { const a = document.createElement('a'); a.href = URL.createObjectURL(blob); a.download = name; document.body.appendChild(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(a.href), 60000); }
 async function shareTree() {
   const base = {title: 'Family Tree', text: SHARE_TEXT, url: SHARE_URL};
@@ -362,11 +433,11 @@ async function shareTree() {
     if (navigator.canShare && navigator.canShare({files: [file]})) { try { await navigator.share({...base, files: [file]}); } catch (e) { quiet(e); } return; }
     try { await navigator.share(base); } catch (e) { if (quiet(e)) return; }
     downloadBlob(blob, SHARE_NAME);
-    alert('This device cannot attach files when sharing, so ' + SHARE_NAME + ' was downloaded instead. Attach it to your message so they can import it.'); return;
+    alert('This device cannot attach files when sharing, so ' + SHARE_NAME + ' was downloaded instead. The public tree also opens from the shared link.'); return;
   }
   try { await navigator.clipboard.writeText(SHARE_TEXT); } catch (e) {}
   downloadBlob(blob, SHARE_NAME);
-  alert('Sharing is not available here. The link and instructions were copied to the clipboard, and ' + SHARE_NAME + ' was downloaded. Paste the text into an email and attach the downloaded zip file.');
+  alert('Sharing is not available here. The link and instructions were copied to the clipboard, and ' + SHARE_NAME + ' was downloaded.');
 }
 async function exportBackup() {
   const blob = await buildZip(); const name = 'family-tree-backup-' + new Date().toISOString().slice(0, 10) + '.zip';
@@ -648,13 +719,24 @@ document.addEventListener('click', async e => {
   const b = e.target.closest('[data-act]'); if (!b) return;
   const a = b.dataset.act;
   if (a === 'import') $('#fileInput').click();
+  if (a === 'hosted') {
+    $('#view').innerHTML = '<div class="hero"><div class="big">Loading family tree…</div><p class="sub">Please wait.</p></div>';
+    try {
+      await useHostedDataset();
+      location.hash = '#/tree'; route();
+    } catch (err) { S.loadError = err.message; S.data = null; S.source = null; alert('Could not load the hosted family tree: ' + err.message); route(); }
+  }
   if (a === 'legend') { e.preventDefault(); showLegend(); }
   if (a === 'share') shareTree().catch(err => alert('Share failed: ' + err.message));
   if (a === 'export') exportBackup().catch(err => alert('Export failed: ' + err.message));
   if (a === 'update') { const r = await navigator.serviceWorker?.getRegistration(); if (r) await r.update(); alert('Checked for updates. If one was found, the app will reload.'); }
-  if (a === 'clear' && confirm('Erase all family data and photos from this app? You can import the file again later.')) {
-    await DB.clear('kv'); await DB.clear('images'); Object.values(S.urls).forEach(u => URL.revokeObjectURL(u));
-    S.data = null; S.urls = {}; S.imgKeys = new Set(); S.settings = {showLiving: false, fontScale: 1}; applyFont(); location.hash = '#/home'; route();
+  if (a === 'clear' && confirm(S.source === 'hosted' ? 'Reset this app and reload the hosted family tree?' : 'Erase the imported family data and photos from this app and return to the hosted deceased-only tree?')) {
+    S.settings = {showLiving: false, fontScale: 1}; applyFont();
+    try { await DB.clear('kv'); await DB.clear('images'); } catch (e) {}
+    Object.values(S.urls).forEach(u => URL.revokeObjectURL(u));
+    S.data = null; S.urls = {}; S.imgKeys = new Set(); S.source = null;
+    try { await loadHosted(); } catch (err) { S.loadError = err.message; }
+    location.hash = '#/home'; route();
   }
 });
 $('#fileInput').onchange = async e => {
@@ -662,7 +744,7 @@ $('#fileInput').onchange = async e => {
   $('#view').innerHTML = '<div class="hero"><div class="big">Importing…</div><p class="sub">Please wait, this can take a few seconds.</p></div>';
   try {
     const d = await importFile(f); Object.values(S.urls).forEach(u => URL.revokeObjectURL(u)); S.urls = {};
-    index(d); S.imgKeys = new Set(await DB.keys('images'));
+    index(d); S.source = 'local'; S.imgKeys = new Set(await DB.keys('images'));
     alert(`Imported ${d.people.length} people and ${S.imgKeys.size} photos.`);
     location.hash = '#/tree'; route();
   } catch (err) { alert('Import failed: ' + err.message); route(); }
@@ -679,4 +761,5 @@ if ('serviceWorker' in navigator) {
 }
 if (navigator.storage && navigator.storage.persist) navigator.storage.persist().catch(() => {});
 
-loadAll().then(route).catch(err => { $('#view').innerHTML = '<p>Could not open storage: ' + esc(err.message) + '</p>'; });
+$('#view').innerHTML = '<div class="hero"><div class="big">Loading family tree…</div><p class="sub">Please wait.</p></div>';
+loadAll().then(route).catch(err => { S.loadError = err.message; route(); });
