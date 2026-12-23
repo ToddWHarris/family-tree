@@ -1,5 +1,5 @@
 'use strict';
-const APP_VERSION = 'v1.4.0';
+const APP_VERSION = 'v1.4.1';
 const HOSTED_JSON = 'harris-family-data.json';
 const $ = s => document.querySelector(s);
 const esc = s => String(s == null ? '' : s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));

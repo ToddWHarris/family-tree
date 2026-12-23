@@ -4959,7 +4959,8 @@
           "place": "to John B. Caskey",
           "confidence": "PROVEN",
           "sourceIds": [
-            "s-caskey-1934"
+            "s-caskey-1934",
+            "s-caskey-1924"
           ],
           "status": "VERIFIED"
         },
@@ -5024,8 +5025,10 @@
         "p1562466939",
         "p1562464955"
       ],
-      "notes": "Frank's sister. Her 1934 obituary names parents Thomas J. and Mary M. Harris, sisters Mrs. D. R. Spitznaugle and Mrs. George Rone, and brothers J. W. Harris (Clarks Lake, Mich.) and James F. Harris (McComb). Her death certificate gives her mother as \"Mary M. Evans, born Ohio\".",
-      "photos": [],
+      "notes": "Frank's sister. Her 1934 obituary names parents Thomas J. and Mary M. Harris, sisters Mrs. D. R. Spitznaugle and Mrs. George Rone, and brothers J. W. Harris (Clarks Lake, Mich.) and James F. Harris (McComb). Her death certificate gives her mother as \"Mary M. Evans, born Ohio\".\nUNRESOLVED CONFLICT (marriage date): John B. Caskey's 1924 obituary says \"April 1st 1898 he was married to Miss Mary Jane Harris.\" The marriage date recorded here is 1 Apr 1887, from Mary Jane's 1934 obituary. The 1887 date is kept; the conflict is not resolved.",
+      "photos": [
+        "photos/img40.jpg"
+      ],
       "confidence": "STRONG",
       "parentConfidence": "PROVEN",
       "curated": true,
@@ -5149,7 +5152,9 @@
           "confidence": "PROVEN",
           "sourceIds": [
             "s-fag-mary",
-            "s-todd-photos"
+            "s-todd-photos",
+            "s-prairie-chapel-church",
+            "s-prairie-chapel-cemetery"
           ],
           "status": "VERIFIED"
         }
@@ -6364,7 +6369,9 @@
           "confidence": "PROVEN",
           "sourceIds": [
             "s-fag-thomas",
-            "s-todd-photos"
+            "s-todd-photos",
+            "s-prairie-chapel-church",
+            "s-prairie-chapel-cemetery"
           ],
           "status": "VERIFIED"
         }
@@ -22416,7 +22423,8 @@
             "gS_2122003003",
             "gS_2121947589",
             "gS_2121982128",
-            "gS_2121981421"
+            "gS_2121981421",
+            "s-caskey-1924"
           ],
           "status": "TREE ONLY"
         },
@@ -22494,7 +22502,8 @@
           "sourceIds": [
             "src-ancestry-tree",
             "gS_2121949673",
-            "gS_2121947589"
+            "gS_2121947589",
+            "s-caskey-1924"
           ],
           "status": "TREE ONLY"
         }
@@ -22517,8 +22526,10 @@
         "p1562466939",
         "p1562464955"
       ],
-      "notes": "",
-      "photos": [],
+      "notes": "OBITUARY (The Oakwood News, Oakwood, Ohio, Thursday, May 29, 1924, page 1): John B. Caskey, son of Jesse and Judy Caskey, was born Dec. 28, 1863 and died May 22nd 1924. \"April 1st 1898 he was married to Miss Mary Jane Harris.\" Children named: Essie, Lester and Mrs. Jessie Renner (Essie and Lester having preceded him in death). \"In 1895 he united with the United Brethren church of Prairie Chapel.\" \"The funeral services were conducted at Prairie Chapel by Rev S. J. Colgan\". The Card of Thanks is signed \"MRS. JENNIE CASKEY and DAUGHTER JESSIE.\"\nUNRESOLVED CONFLICT (marriage date): this 1924 obituary says \"April 1st 1898 he was married to Miss Mary Jane Harris.\" The marriage date recorded here is 1 Apr 1887, from Mary Jane's 1934 obituary. The 1887 date is kept; the conflict is not resolved.",
+      "photos": [
+        "photos/img40.jpg"
+      ],
       "confidence": "UNPROVEN",
       "parentConfidence": "UNPROVEN",
       "parentStatus": "TREE ONLY",
@@ -40421,6 +40432,27 @@
       "citation": "Memorial photo (added by Jerri Eoff Sudderth, 29 Mar 2007) shows the stone: \"ESTHER AVSTIN THE WIFE OF ANTHONY AVSTIN DYED MARCH th 7 1698 AGED 55 YEARS\".",
       "url": "https://www.findagrave.com/memorial/7415251/esther-austin",
       "kind": "record"
+    },
+    {
+      "id": "s-prairie-chapel-church",
+      "title": "OpenStreetMap - Prairie Chapel church building, County Road 209, east of Oakwood, Ohio",
+      "citation": "Church building beside Prairie Chapel Cemetery, County Road 209, east of Oakwood, Ohio. OpenStreetMap and USGS list it as Prairie Chapel. Todd Harris says the building still stands. He does not know whether it is still called Prairie Chapel. This is not Prairie Chapel Bible Church.",
+      "url": "https://www.openstreetmap.org/way/892924450",
+      "kind": "index"
+    },
+    {
+      "id": "s-prairie-chapel-cemetery",
+      "title": "Find a Grave - Prairie Chapel Cemetery, Oakwood, Ohio",
+      "citation": "Prairie Chapel Cemetery, Oakwood, Ohio. Burial place of Thomas and Mary Harris. BillionGraves gives the cemetery address as 8505 Rd 209, Oakwood, Ohio 45873.",
+      "url": "https://www.findagrave.com/cemetery/1868037/prairie-chapel-cemetery",
+      "kind": "index"
+    },
+    {
+      "id": "s-caskey-1924",
+      "title": "The Oakwood News, Oakwood, Ohio, Thursday, May 29, 1924, p. 1 - Obituary of John B. Caskey",
+      "citation": "Obituary of John B. Caskey, son of Jesse and Judy Caskey: born Dec. 28, 1863, died May 22nd 1924. \"April 1st 1898 he was married to Miss Mary Jane Harris.\" Children named: Essie, Lester and Mrs. Jessie Renner (Essie and Lester having preceded him in death). \"In 1895 he united with the United Brethren church of Prairie Chapel.\" \"The funeral services were conducted at Prairie Chapel by Rev S. J. Colgan\". Card of thanks signed \"MRS. JENNIE CASKEY and DAUGHTER JESSIE.\"",
+      "url": "https://paulding.advantage-preservation.com/viewer/?fn=oakwood_news_usa_ohio_oakwood_19240529_english_1&i=t",
+      "kind": "record"
     }
   ],
   "research": [
@@ -40665,7 +40697,7 @@
     },
     {
       "file": "photos/img19.jpg",
-      "caption": "1859 Muskingum Co. marriage record - Thomas Harris and Mary Evans",
+      "caption": "1859 Delaware County marriage register, entry 133 - Thomas Harris and Mary Evans",
       "people": [
         "p1631908126",
         "p1631907683"
@@ -40840,6 +40872,15 @@
         "p1598080962"
       ],
       "kind": "gravestone"
+    },
+    {
+      "file": "photos/img40.jpg",
+      "caption": "1924 obituary - John B. Caskey (The Oakwood News, Oakwood, Ohio, 29 May 1924, p. 1)",
+      "people": [
+        "p1562530871",
+        "p1619251476"
+      ],
+      "kind": "clipping"
     }
   ]
 }
