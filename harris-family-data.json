@@ -6618,7 +6618,10 @@
           "status": "VERIFIED"
         }
       ],
-      "parents": [],
+      "parents": [
+        "x-lazarus-harris",
+        "x-phebe-harris"
+      ],
       "spouses": [
         {
           "id": "p1598080730",
@@ -6631,15 +6634,15 @@
       "children": [
         "p1631908126"
       ],
-      "notes": "Thomas's father - STRONG (named on the 1906 marriage and 1923 Michigan death indexes). Family monument at Oller Cemetery (Find a Grave 59813874, photos by pugbug 2010) reads \"Wm HARRIS, died Jan. 3, 1889, aged 87 y. 8 m. 28 d.\" - confirms death and burial; age calculates to birth abt 6 Apr 1801 (index says 4 Apr 1801; birth date still LIKELY). Side panel names W. C. Harris (d. Aug. 27, 18?7, aged 2), Eliza, Lorinda I., and possibly Henry - children of William, not the later Lorinda Isabelle Spitsnaugle. Children in 1850/1860: Phebe, Washington, Thomas, Matilda, Wm C., Simeon, Lovinda, Elizabeth, Althea.",
+      "notes": "Thomas's father - STRONG (named on the 1906 marriage and 1923 Michigan death indexes). Family monument at Oller Cemetery (Find a Grave 59813874, photos by pugbug 2010) reads \"Wm HARRIS, died Jan. 3, 1889, aged 87 y. 8 m. 28 d.\" - confirms death and burial; age calculates to birth abt 6 Apr 1801 (index says 4 Apr 1801; birth date still LIKELY). Side panel names W. C. Harris (d. Aug. 27, 18?7, aged 2), Eliza, Lorinda I., and possibly Henry - children of William, not the later Lorinda Isabelle Spitsnaugle. Children in 1850/1860: Phebe, Washington, Thomas, Matilda, Wm C., Simeon, Lovinda, Elizabeth, Althea.\nParents added 25 Dec 2026 at Todd's request: Lazarus Harris and Phebe (Cary) Harris. SUPPORTED by AncestryDNA ThruLines (Lazarus shown as Potential Ancestor above William; collateral matches through Simeon D, Nelson and Charlotte Harris), not by a contemporary record naming his parents. Phebe's parents Ezra Cary and Lydia Thompson are supported by circumstantial records and ThruLines; formal proof report pending completion.",
       "photos": [
         "photos/img38.jpg",
         "photos/img39.jpg"
       ],
       "confidence": "STRONG",
-      "parentConfidence": "UNPROVEN",
+      "parentConfidence": "STRONG",
       "curated": true,
-      "parentStatus": null,
+      "parentStatus": "SUPPORTED",
       "status": "SUPPORTED",
       "recordCount": 3
     },
@@ -39310,6 +39313,304 @@
       "status": "TREE ONLY",
       "recordCount": 0,
       "curated": false
+    },
+    {
+      "id": "x-lazarus-harris",
+      "name": "Lazarus Harris",
+      "given": "Lazarus",
+      "surname": "Harris",
+      "maiden": "",
+      "nickname": "",
+      "altNames": [
+        "Lazares Haries",
+        "L. Harris",
+        "Lazarus Harris, Esq."
+      ],
+      "sex": "M",
+      "isLiving": false,
+      "events": [
+        {
+          "type": "Residence",
+          "date": "24 Mar 1800",
+          "place": "Lot No. 74, Elizabethtown (Grave Creek, now Moundsville), Ohio Co., Virginia - ground-rent deed, Deed Book IV, p. 422",
+          "confidence": "PROVEN",
+          "sourceIds": [
+            "s-ohco-deed-1800-lot74"
+          ],
+          "status": "VERIFIED"
+        },
+        {
+          "type": "Office",
+          "date": "18 Jan 1803",
+          "place": "Trustee of Elizabethtown, Ohio Co., Virginia (Lewis, History of West Virginia, 1889, p. 671)",
+          "confidence": "STRONG",
+          "sourceIds": [
+            "s-lewis-elizabethtown-1803"
+          ],
+          "status": "SUPPORTED"
+        },
+        {
+          "type": "Residence",
+          "date": "1808",
+          "place": "Grave Creek, Ohio Co., Virginia; styled \"Lazarus Harris, Esq.\" (Wheeling Repository)",
+          "confidence": "PROVEN",
+          "sourceIds": [
+            "s-wheeling-repo-1808"
+          ],
+          "status": "VERIFIED"
+        },
+        {
+          "type": "Residence",
+          "date": "1815",
+          "place": "Ohio Co., Virginia - personal property tax list 1815; signed a magistrate jurat 29 Apr 1815",
+          "confidence": "PROVEN",
+          "sourceIds": [
+            "s-ohco-tax-1815",
+            "s-ohco-vanseyer-1815"
+          ],
+          "status": "VERIFIED"
+        },
+        {
+          "type": "Death",
+          "date": "between 29 Apr 1815 and Feb 1816",
+          "place": "Ohio Co., Virginia (alive 29 Apr 1815; estate appraisement ordered recorded Feb 1816)",
+          "confidence": "STRONG",
+          "sourceIds": [
+            "s-ohco-vanseyer-1815",
+            "s-ohco-lazarus-estate-1816"
+          ],
+          "status": "SUPPORTED"
+        },
+        {
+          "type": "Probate",
+          "date": "Feb 1816",
+          "place": "Estate appraisement, Ohio Co. Settlement Record Vol. 2, pp. 301-302, total $633.30",
+          "confidence": "PROVEN",
+          "sourceIds": [
+            "s-ohco-lazarus-estate-1816"
+          ],
+          "status": "VERIFIED"
+        },
+        {
+          "type": "Burial",
+          "date": "",
+          "place": "Sherrods Chapel Cemetery, Muskingum Twp, Muskingum Co., Ohio (shared stone with Phebe; upper part unreadable in photo)",
+          "confidence": "LIKELY",
+          "sourceIds": [
+            "s-fag-lazarus-harris"
+          ],
+          "status": "LEAD"
+        }
+      ],
+      "parents": [],
+      "spouses": [
+        {
+          "id": "x-phebe-harris",
+          "marriageDate": "",
+          "place": "",
+          "confidence": "STRONG",
+          "status": "SUPPORTED"
+        }
+      ],
+      "children": [
+        "p1598080962"
+      ],
+      "notes": "Added 25 Dec 2026 as father of William Harris (1801-1889), at Todd's request.\nBirth: no verified birth record or date found. Tree estimates (about 1767 or about 1769) are unverified and are not entered.\nEarliest verified record: 24 Mar 1800, Lot No. 74, Elizabethtown (Grave Creek, now Moundsville), Ohio County, Virginia, Deed Book IV, p. 422.\nDeath: between 29 Apr 1815 (jurat he signed as magistrate) and Feb 1816 (estate appraisement ordered recorded). Find a Grave gives 15 Mar 1815, which conflicts with the 29 Apr 1815 jurat; a family timeline gives 1818, which is unresolved.\nEstate appraisement, Ohio County Settlement Record Vol. 2, pp. 301-302, total $633.30. No widow, administrator or heirs named.\nWife Phebe: they share one stone at Sherrods Chapel Cemetery; the lower part reads \"PHEBE\", a line that appears to read \"WIFE OF\", then \"JUNE 4\", \"1846\". The upper (Lazarus) part is unreadable in the photo.\nLink to William Harris: supported by AncestryDNA ThruLines (19 collateral matches on Steve Harris's kit across Charlotte, Simeon D and Nelson Harris; Lazarus shown as Potential Ancestor above William on Todd's kit). No contemporary record yet found that names William's parents. Not proven by records.\nFamilySearch tree G9CY-KN9. Find a Grave memorial 58180959.",
+      "photos": [],
+      "confidence": "STRONG",
+      "parentConfidence": "UNPROVEN",
+      "curated": true,
+      "parentStatus": null,
+      "status": "SUPPORTED",
+      "recordCount": 5,
+      "nextStep": "Find a record that names William Harris (1801-1889) as a son of Lazarus and Phebe, or names Lazarus and Phebe as William's parents."
+    },
+    {
+      "id": "x-phebe-harris",
+      "name": "Phebe (Cary) Harris",
+      "given": "Phebe",
+      "surname": "Harris",
+      "maiden": "Cary",
+      "nickname": "",
+      "altNames": [
+        "Phebe Cary",
+        "Phoebe Cary"
+      ],
+      "sex": "F",
+      "isLiving": false,
+      "events": [
+        {
+          "type": "Birth",
+          "date": "abt 1771",
+          "place": "Not recorded (Cary Memorials 1874 p. 79, unsourced compiled genealogy)",
+          "confidence": "LIKELY",
+          "sourceIds": [
+            "s-cary-memorials-1874",
+            "s-fag-phebe-harris"
+          ],
+          "status": "LEAD"
+        },
+        {
+          "type": "Death",
+          "date": "4 Jun 1846",
+          "place": "Shared stone with Lazarus, Sherrods Chapel Cemetery (\"JUNE 4\", \"1846\"); Cary books say she died in Coshocton Co., Ohio",
+          "confidence": "STRONG",
+          "sourceIds": [
+            "s-fag-phebe-harris",
+            "s-cary-memorials-1874"
+          ],
+          "status": "SUPPORTED"
+        },
+        {
+          "type": "Burial",
+          "date": "",
+          "place": "Sherrods Chapel Cemetery, Muskingum Twp, Muskingum Co., Ohio (shared stone with Lazarus)",
+          "confidence": "STRONG",
+          "sourceIds": [
+            "s-fag-phebe-harris"
+          ],
+          "status": "SUPPORTED"
+        }
+      ],
+      "parents": [
+        "x-ezra-cary",
+        "x-lydia-thompson"
+      ],
+      "spouses": [
+        {
+          "id": "x-lazarus-harris",
+          "marriageDate": "",
+          "place": "",
+          "confidence": "STRONG",
+          "status": "SUPPORTED"
+        }
+      ],
+      "children": [
+        "p1598080962"
+      ],
+      "notes": "Added 25 Dec 2026 as mother of William Harris (1801-1889), at Todd's request.\nBirth: abt 1771 is from Cary Memorials (1874) p. 79, an unsourced compiled genealogy that lists Phebe as daughter of Ezra Cary. Find a Grave also gives 1771.\nDeath: 4 June 1846, read on the shared stone at Sherrods Chapel Cemetery (\"JUNE 4\", \"1846\"). The Cary books and Find a Grave say she died in Coshocton County, Ohio; no Coshocton death or estate record found.\nWife of Lazarus: the stone appears to read \"WIFE OF\" below \"PHEBE\"; Find a Grave transcribes \"w/o Lazarus\". Whether the stone shows \"Cary\" is not known.\nParents Ezra Cary & Lydia Thompson: SUPPORTED by circumstantial records, not proven by a record that names her parents. Circumstantial records: Cary Memorials (1874) pp. 78-79 and 129-130 (Phebe listed first among Ezra's children, \"m. Harris\"; Cephas's stop near Wheeling); Ohio County, (W)VA grantor index, Calvin Cary (Ezra's brother) deeds 1796 and 1800; 1803 Washington County, Ohio enumeration, \"Esra Cary\", Newton Township. AncestryDNA ThruLines on Steve Harris's kit: 42 collateral matches across three other sons of Ezra (Ephraim 34, Rufus 5, Elias 3). Formal proof report pending completion. No primary record found that calls the Phebe who married Lazarus by the surname Cary.\nFamilySearch tree G6YZ-9DD. Find a Grave memorial 58180961.",
+      "photos": [],
+      "confidence": "STRONG",
+      "parentConfidence": "LIKELY",
+      "curated": true,
+      "parentStatus": "SUPPORTED",
+      "status": "SUPPORTED",
+      "recordCount": 2,
+      "nextStep": "A record that calls Phebe, wife of Lazarus Harris, by the surname Cary, or names her parents; reading of the shared stone to see whether it shows \"Cary\"."
+    },
+    {
+      "id": "x-ezra-cary",
+      "name": "Ezra Cary",
+      "given": "Ezra",
+      "surname": "Cary",
+      "maiden": "",
+      "nickname": "",
+      "altNames": [
+        "Ezra Carey",
+        "Esra Cary"
+      ],
+      "sex": "M",
+      "isLiving": false,
+      "events": [
+        {
+          "type": "Birth",
+          "date": "1735",
+          "place": "Morris County, New Jersey (Cary Memorials 1874 p. 78)",
+          "confidence": "LIKELY",
+          "sourceIds": [
+            "s-cary-memorials-1874",
+            "s-sutton-shelby-1883"
+          ],
+          "status": "LEAD"
+        },
+        {
+          "type": "Military",
+          "date": "",
+          "place": "6th Class, Capt. James Craven's Company, 5th Battalion, Washington County, Pennsylvania militia (PA Archives 6th Ser. vol. 2, pp. 200-201)",
+          "confidence": "STRONG",
+          "sourceIds": [
+            "s-pa-arch-6s2-militia"
+          ],
+          "status": "SUPPORTED"
+        },
+        {
+          "type": "Residence",
+          "date": "1803",
+          "place": "Newton Twp, Washington Co., Ohio (\"Esra Cary\", enumeration of white males 21 and over)",
+          "confidence": "LIKELY",
+          "sourceIds": [
+            "s-washco-oh-1803-enum"
+          ],
+          "status": "LEAD"
+        },
+        {
+          "type": "Death",
+          "date": "1828",
+          "place": "Shelby County, Ohio, \"aged 93\" (Cary Memorials 1874 p. 78)",
+          "confidence": "LIKELY",
+          "sourceIds": [
+            "s-cary-memorials-1874",
+            "s-sutton-shelby-1883"
+          ],
+          "status": "LEAD"
+        }
+      ],
+      "parents": [],
+      "spouses": [
+        {
+          "id": "x-lydia-thompson",
+          "marriageDate": "",
+          "place": "",
+          "confidence": "LIKELY",
+          "status": "LEAD"
+        }
+      ],
+      "children": [
+        "x-phebe-harris"
+      ],
+      "notes": "Added 25 Dec 2026 as father of Phebe (Cary) Harris, at Todd's request.\nAll dates and places are from compiled sources: Cary Memorials (1874) p. 78 (born Morris County, N. J., 1735; married Lyda Thompson; to Western Pennsylvania 1777; thence to Marietta, Ohio; died Shelby County, Ohio, 1828, aged 93) and Sutton, History of Shelby County (1883) pp. 188-189, which follows the Memorials. Exact day dates given by the SAR patriot page are not entered.\nMilitary: Pennsylvania Archives, Sixth Series, vol. 2, pp. 200-201, 6th Class, Capt. James Craven's Company, 5th Battalion, Washington County militia.\n1803: \"Esra Cary\" in the Washington County, Ohio enumeration, Newton Township.\nDaughter Phebe: see her notes. The link is supported by circumstantial records and AncestryDNA ThruLines; formal proof report pending completion.",
+      "photos": [],
+      "confidence": "LIKELY",
+      "parentConfidence": "UNPROVEN",
+      "curated": true,
+      "parentStatus": null,
+      "status": "LEAD",
+      "recordCount": 1
+    },
+    {
+      "id": "x-lydia-thompson",
+      "name": "Lydia (Thompson) Cary",
+      "given": "Lydia",
+      "surname": "Cary",
+      "maiden": "Thompson",
+      "nickname": "",
+      "altNames": [
+        "Lyda Thompson"
+      ],
+      "sex": "F",
+      "isLiving": false,
+      "events": [],
+      "parents": [],
+      "spouses": [
+        {
+          "id": "x-ezra-cary",
+          "marriageDate": "",
+          "place": "",
+          "confidence": "LIKELY",
+          "status": "LEAD"
+        }
+      ],
+      "children": [
+        "x-phebe-harris"
+      ],
+      "notes": "Added 25 Dec 2026 as mother of Phebe (Cary) Harris, at Todd's request.\nNamed as Ezra Cary's wife (\"Lyda Thompson\") in Cary Memorials (1874) p. 78 and as Lydia Thompson in Sutton, History of Shelby County (1883) pp. 188-189. No verified birth or death date found in the research log, so none is entered. Tree dates (for example 1738 or 1747 to 1832) are unverified.\nDaughter Phebe: see her notes. The link is supported by circumstantial records and AncestryDNA ThruLines; formal proof report pending completion.",
+      "photos": [],
+      "confidence": "LIKELY",
+      "parentConfidence": "UNPROVEN",
+      "curated": true,
+      "parentStatus": null,
+      "status": "LEAD",
+      "recordCount": 0
     }
   ],
   "sources": [
@@ -40453,6 +40754,118 @@
       "citation": "Obituary of John B. Caskey, son of Jesse and Judy Caskey: born Dec. 28, 1863, died May 22nd 1924. \"April 1st 1898 he was married to Miss Mary Jane Harris.\" Children named: Essie, Lester and Mrs. Jessie Renner (Essie and Lester having preceded him in death). \"In 1895 he united with the United Brethren church of Prairie Chapel.\" \"The funeral services were conducted at Prairie Chapel by Rev S. J. Colgan\". Card of thanks signed \"MRS. JENNIE CASKEY and DAUGHTER JESSIE.\"",
       "url": "https://paulding.advantage-preservation.com/viewer/?fn=oakwood_news_usa_ohio_oakwood_19240529_english_1&i=t",
       "kind": "record"
+    },
+    {
+      "id": "s-ohco-deed-1800-lot74",
+      "title": "Ohio County, (West) Virginia, Deed Book IV, p. 422 - Lot No. 74, Elizabethtown, to Lazarus Harris, 24 Mar 1800",
+      "citation": "Ground-rent deed from Joseph & Elizabeth Tumlinson to Lazarus Harris (full name written out) for Lot No. 74 in Elizabethtown (flats of Grave Creek, now Moundsville), $8 + $1/yr. FamilySearch film 855588, DGS 008135207, images 507-509, read from the original. Also abstracted in Historical Collections of Moundsville, West Virginia (1947), p. 40, as \"L. Harris\", 24 Mar 1800, lot No. 74. Earliest verified record of Lazarus Harris.",
+      "url": "https://archive.org/details/historicalcollec00mars",
+      "kind": "record"
+    },
+    {
+      "id": "s-lewis-elizabethtown-1803",
+      "title": "Virgil A. Lewis, History of West Virginia (Philadelphia: Hubbard Brothers, 1889), p. 671 - Elizabethtown trustees",
+      "citation": "Elizabethtown \"was established by legislative enactment, January 18, 1803, with Joseph Biggs, Lazarus Harris, Jonathan Purdy, Jeremiah Woods and Jacob Wetzel, trustees.\"",
+      "url": "https://archive.org/details/historyofwestvir00lewi",
+      "kind": "index"
+    },
+    {
+      "id": "s-wheeling-repo-1808",
+      "title": "Wheeling Repository, 1808 - Lazarus Harris, Grave Creek",
+      "citation": "Advertisement dated \"Grave creek, Jan. 20th, 1808\" signed \"Lazarus Harris\" (issues 28 Jan, 4 Feb, 11 Feb 1808); list of letters at the Wheeling post office, 1 Apr 1808, includes \"Lazarus Harris, Esq.\" (issues 14, 21, 28 Apr 1808). Read on the page images.",
+      "url": "",
+      "kind": "record"
+    },
+    {
+      "id": "s-ohco-feebook-1810",
+      "title": "Ohio County, (West) Virginia, fee book, February 1810 - Lazarus Harris vs Joseph Tomlinson",
+      "citation": "DGS 008569505, image 228, pp. 377 and 380: \"Lazarus Harris vs Joseph Tomlinson\", fi. fa. issued Feb. 6th 1810; \"gave to Lazarus Harris.\" No wife or children named.",
+      "url": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-C3Q1-693T-2",
+      "kind": "record"
+    },
+    {
+      "id": "s-ohco-tax-1815",
+      "title": "Ohio County, (West) Virginia, Personal Property Tax Book, 1815 - Harris Lazarus",
+      "citation": "DGS 007856157, image 16: \"Harris Lazarus\", 1 white male over 16, 2 horses, 3 cattle, tax 51 cents. Shows Lazarus Harris alive and taxable in Ohio County in 1815.",
+      "url": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CS7S-MXTG",
+      "kind": "record"
+    },
+    {
+      "id": "s-ohco-vanseyer-1815",
+      "title": "Ohio County, (West) Virginia, estate appraisal of Abel Van Seyor, jurat signed by Lazarus Harris, 29 Apr 1815",
+      "citation": "Probate Estate Settlement Records 1806-1834, DGS 007637483 (film 857513), image 168, p. 267: \"Sworn to & Subscribed Before me this 29th day of April 1815. Lazarus Harris\"; returned to Court at May Term 1815. Last verified record of Lazarus Harris alive.",
+      "url": "https://www.familysearch.org/ark:/61903/3:1:3QS7-L9LJ-R1QQ",
+      "kind": "record"
+    },
+    {
+      "id": "s-ohco-lazarus-estate-1816",
+      "title": "Ohio County, (West) Virginia, Settlement Record Vol. 2, pp. 301-302 - appraisement of the estate of Lazares Haries decd, recorded Feb 1816",
+      "citation": "DGS 007637483, images 185-186: \"The Appraisement bill of the estate of Lazares Haries decd\"; total $633.30; appraisers Edward Dowler, Caleb Blackmore and Jonathan Purdy; margin: \"Feby. 1816 ordered to be recorded\". Estate index A-O, DGS 007618069, image 270, lists \"Harris, Lazares\", Settlement Record Vol. 2, p. 301. No widow, administrator or heirs named on the appraisement.",
+      "url": "https://www.familysearch.org/ark:/61903/3:1:3QS7-L9LJ-R17Q",
+      "kind": "record"
+    },
+    {
+      "id": "s-fag-lazarus-harris",
+      "title": "Find a Grave memorial 58180959 - Lazarus Harris, Sherrods Chapel Cemetery",
+      "citation": "Memorial gives death 15 Mar 1815, which conflicts with the 29 Apr 1815 jurat he signed. Shared stone with Phebe; the upper (Lazarus) part is unreadable in the only photo (2012). FamilySearch tree person G9CY-KN9.",
+      "url": "https://www.findagrave.com/memorial/58180959/lazarus-harris",
+      "kind": "index"
+    },
+    {
+      "id": "s-fag-phebe-harris",
+      "title": "Find a Grave memorial 58180961 - Phebe Cary Harris, Sherrods Chapel Cemetery",
+      "citation": "Memorial gives born 1771, died 4 Jun 1846, buried Sherrods Chapel Cemetery, Dresden; inscription transcribed \"w/o Lazarus\". The shared stone photo shows \"PHEBE\", a line that appears to read \"WIFE OF\", then \"JUNE 4\", \"1846\", \"Aged 76 Years\" (the 76 is not certain). FamilySearch tree person G6YZ-9DD.",
+      "url": "https://www.findagrave.com/memorial/58180961/phebe-harris",
+      "kind": "index"
+    },
+    {
+      "id": "s-cary-memorials-1874",
+      "title": "Samuel Fenton Cary, Cary Memorials (Cincinnati, 1874), No. 64, pp. 78-79; No. 119, pp. 129-130",
+      "citation": "Compiled genealogy, no source cited for the children. p. 78: \"Ezra Cary, son of Ezra, No. 30, b. in Morris county, N. J., 1735; m. Lyda Thompson, and removed to Western Pennsylvania in 1777; thence with the first settlers to Marietta, Ohio, and thence to Shelby county, Ohio, where he d. 1828, aged 93.\" p. 79: \"His children were: I. Phebe, b. 1771. m. Harris, d. in Coshocton, county, Ohio.\" The husband is given only as \"Harris\". pp. 129-130: Cephas, son of Ezra, went to Ohio in 1790, \"stopping for a time on the Ohio near Wheeling, Virginia\".",
+      "url": "https://archive.org/details/carymemorials00cary",
+      "kind": "index"
+    },
+    {
+      "id": "s-cary-plymouth-1911",
+      "title": "Seth Cooley Cary, John Cary the Plymouth Pilgrim (Boston, 1911), Section 64, p. 119",
+      "citation": "\"I. Phebe, b. 1771; m. Mr. Harris; d. in Coshocton County, Ohio.\" Preface p. 15 says the book builds on the 1874 Cary Memorials, so it is not an independent source for Phebe.",
+      "url": "https://archive.org/details/johncaryplymouth00incary",
+      "kind": "index"
+    },
+    {
+      "id": "s-sutton-shelby-1883",
+      "title": "R. Sutton, History of Shelby County, Ohio (1883), pp. 188-189, \"The Carey Family\"",
+      "citation": "Ezra Carey born Morris County, N. J., 1735; married Lydia Thompson; removed to Western Pennsylvania in 1777, thence to Western Virginia, thence to the territory of Ohio about 1795, Shelby County in 1810, where he died in 1828. Says its ancestry account comes from the Cary Memorials. Names no daughter.",
+      "url": "",
+      "kind": "index"
+    },
+    {
+      "id": "s-pa-arch-6s2-militia",
+      "title": "Pennsylvania Archives, Sixth Series, vol. 2 (1906), pp. 200-201 - class roll of Capt. James Craven's Company, 5th Battalion, Washington County militia",
+      "citation": "Ezra Cary in the 6th Class; Luther Cary in the 7th Class; Calvin Cary in the 8th Class; Benjamin Harris in the 2d Class of the same company. The roll states no relationship.",
+      "url": "https://archive.org/details/pennsylvaniaarch0002thom",
+      "kind": "record"
+    },
+    {
+      "id": "s-ohco-grantor-index-cary",
+      "title": "Ohio County, (West) Virginia, General Index to Deeds, Grantors - Cary/Carey",
+      "citation": "DGS 008219462, image 323, p. 445: no Ezra Cary grantor deed; early entries include Calvin Cary (1796 and 1800, Middle Island Creek and Grindstaff Run). Calvin is listed as a brother of Ezra in Cary Memorials p. 52. Circumstantial only.",
+      "url": "",
+      "kind": "index"
+    },
+    {
+      "id": "s-washco-oh-1803-enum",
+      "title": "Washington County, Ohio, 1803 enumeration of white males 21 and over - \"Esra Cary\", Newton Township",
+      "citation": "USGenWeb transcription (proofreader needed), Newton Township enumerated by Thomas Dowden: \"Esra Cary,\" p. 10 line 9 (index gives p. 9 line 10). No Harris adjacent.",
+      "url": "",
+      "kind": "index"
+    },
+    {
+      "id": "s-ancestrydna-thrulines",
+      "title": "AncestryDNA ThruLines - Steven D. Harris and Todd W. Harris kits (read 25 Dec 2026)",
+      "citation": "Steve Harris kit, Ezra Cary & Lydia Thompson ThruLines: 42 collateral matches across three other sons of Ezra (Ephraim 34, Rufus 5, Elias 3). Lazarus Harris ThruLines: 19 collateral matches across Charlotte (7), Simeon D (7) and Nelson (5). Todd's kit: Lazarus as Potential Ancestor above William, 11 paternal matches through Simeon D and 8 through Nelson. Genetic corroboration, not a record; formal proof report pending.",
+      "url": "",
+      "kind": "none"
     }
   ],
   "research": [
@@ -40483,8 +40896,8 @@
     },
     {
       "title": "Origins of William Harris and Maria A. \"Mariah\" (James) Harris",
-      "status": "Open",
-      "body": "Thomas's parents. Their birthplaces and parents are not documented beyond census entries."
+      "status": "Supported: Lazarus & Phebe (Cary) Harris as William's parents (DNA ThruLines; records pending)",
+      "body": "Thomas's parents. Their birthplaces and parents are not documented beyond census entries.\n25 Dec 2026: At Todd's request, Lazarus Harris and Phebe (Cary) Harris were added as William's parents, and Ezra Cary and Lydia Thompson as Phebe's parents. The William link is supported by AncestryDNA ThruLines, not yet by a record naming his parents. Phebe's link to Ezra Cary and Lydia Thompson is supported by circumstantial records (Cary Memorials 1874 pp. 78-79, 129-130; Calvin Cary deeds 1796 and 1800 in the Ohio County grantor index; 1803 Washington County, Ohio enumeration) and ThruLines (42 collateral matches on Steve Harris's kit); formal proof report pending completion."
     },
     {
       "title": "Three infant deaths in Thomas & Mary's family",
