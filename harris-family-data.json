@@ -39530,12 +39530,13 @@
         },
         {
           "type": "Death",
-          "date": "between 29 Apr 1815 and Feb 1816",
-          "place": "Ohio Co., Virginia (alive 29 Apr 1815; estate appraisement ordered recorded Feb 1816)",
+          "date": "15 Mar 1815",
+          "place": "Aged 48 years, per shared headstone with Phebe, Sherrods Chapel Cemetery, Muskingum Twp, Muskingum Co., Ohio (implied birth c. 1766-1767). Predates the Feb 1816 Ohio Co., Virginia estate appraisement; conflicts with the magistrate jurat dated 29 Apr 1815 signed \"Lazarus Harris\" (unresolved)",
           "confidence": "STRONG",
           "sourceIds": [
             "s-ohco-vanseyer-1815",
-            "s-ohco-lazarus-estate-1816"
+            "s-ohco-lazarus-estate-1816",
+            "s-lazarus-phebe-headstone-photo"
           ],
           "status": "SUPPORTED"
         },
@@ -39552,12 +39553,13 @@
         {
           "type": "Burial",
           "date": "",
-          "place": "Sherrods Chapel Cemetery, Muskingum Twp, Muskingum Co., Ohio (shared stone with Phebe; upper part unreadable in photo)",
-          "confidence": "LIKELY",
+          "place": "Sherrods Chapel Cemetery, Muskingum Twp, Muskingum Co., Ohio (shared stone with Phebe; upper part reads \"LAZARUS HARRIS / DIED / Mar 15, 1815. / Aged 48 Years.\")",
+          "confidence": "PROVEN",
           "sourceIds": [
-            "s-fag-lazarus-harris"
+            "s-fag-lazarus-harris",
+            "s-lazarus-phebe-headstone-photo"
           ],
-          "status": "LEAD"
+          "status": "VERIFIED"
         }
       ],
       "parents": [],
@@ -39573,8 +39575,10 @@
       "children": [
         "p1598080962"
       ],
-      "notes": "Added 25 Dec 2026 as father of William Harris (1801-1889), at Todd's request.\nBirth: no verified birth record or date found. Tree estimates (about 1767 or about 1769) are unverified and are not entered.\nEarliest verified record: 24 Mar 1800, Lot No. 74, Elizabethtown (Grave Creek, now Moundsville), Ohio County, Virginia, Deed Book IV, p. 422.\nDeath: between 29 Apr 1815 (jurat he signed as magistrate) and Feb 1816 (estate appraisement ordered recorded). Find a Grave gives 15 Mar 1815, which conflicts with the 29 Apr 1815 jurat; a family timeline gives 1818, which is unresolved.\nEstate appraisement, Ohio County Settlement Record Vol. 2, pp. 301-302, total $633.30. No widow, administrator or heirs named.\nWife Phebe: they share one stone at Sherrods Chapel Cemetery; the lower part reads \"PHEBE\", a line that appears to read \"WIFE OF\", then \"JUNE 4\", \"1846\". The upper (Lazarus) part is unreadable in the photo.\nLink to William Harris: supported by AncestryDNA ThruLines (19 collateral matches on Steve Harris's kit across Charlotte, Simeon D and Nelson Harris; Lazarus shown as Potential Ancestor above William on Todd's kit). No contemporary record yet found that names William's parents. Not proven by records.\nFamilySearch tree G9CY-KN9. Find a Grave memorial 58180959.",
-      "photos": [],
+      "notes": "Added 25 Dec 2026 as father of William Harris (1801-1889), at Todd's request.\nBirth: no verified birth record found. Aged 48 years at death on the shared headstone implies birth c. 1766-1767.\nEarliest verified record: 24 Mar 1800, Lot No. 74, Elizabethtown (Grave Creek, now Moundsville), Ohio County, Virginia, Deed Book IV, p. 422.\nDeath: 15 Mar 1815, aged 48 years, as inscribed on the shared headstone with Phebe at Sherrods Chapel Cemetery (enhanced photo read 25 Dec 2026). This predates the Feb 1816 Ohio County, Virginia estate appraisement. Unresolved conflict: a magistrate jurat dated 29 Apr 1815 and signed \"Lazarus Harris\" (Abel Van Seyor estate appraisal) is later than the headstone date. A family timeline gives 1818, which is also unresolved.\nEstate appraisement, Ohio County Settlement Record Vol. 2, pp. 301-302, total $633.30, margin \"Feby. 1816 ordered to be recorded\". No widow, administrator or heirs named.\nWife Phebe: they share one stone at Sherrods Chapel Cemetery. The enhanced photo reads \"LAZARUS HARRIS / DIED / Mar 15, 1815. / Aged 48 Years.\" and \"PHEBE, / HIS WIFE DIED / June 4, 1846. / Aged 76 Years.\" The stone does not show the surname Cary.\nLink to William Harris: supported by AncestryDNA ThruLines (19 collateral matches on Steve Harris's kit across Charlotte, Simeon D and Nelson Harris; Lazarus shown as Potential Ancestor above William on Todd's kit). No contemporary record yet found that names William's parents. Not proven by records.\nFamilySearch tree G9CY-KN9. Find a Grave memorial 58180959.",
+      "photos": [
+        "photos/img41.jpg"
+      ],
       "confidence": "STRONG",
       "parentConfidence": "UNPROVEN",
       "curated": true,
@@ -39611,23 +39615,25 @@
         {
           "type": "Death",
           "date": "4 Jun 1846",
-          "place": "Shared stone with Lazarus, Sherrods Chapel Cemetery (\"JUNE 4\", \"1846\"); Cary books say she died in Coshocton Co., Ohio",
-          "confidence": "STRONG",
+          "place": "Aged 76 years, per shared headstone with Lazarus, Sherrods Chapel Cemetery (\"PHEBE, / HIS WIFE DIED / June 4, 1846. / Aged 76 Years.\"); implied birth c. 1769-1770. Cary books say she died in Coshocton Co., Ohio",
+          "confidence": "PROVEN",
           "sourceIds": [
             "s-fag-phebe-harris",
-            "s-cary-memorials-1874"
+            "s-cary-memorials-1874",
+            "s-lazarus-phebe-headstone-photo"
           ],
-          "status": "SUPPORTED"
+          "status": "VERIFIED"
         },
         {
           "type": "Burial",
           "date": "",
           "place": "Sherrods Chapel Cemetery, Muskingum Twp, Muskingum Co., Ohio (shared stone with Lazarus)",
-          "confidence": "STRONG",
+          "confidence": "PROVEN",
           "sourceIds": [
-            "s-fag-phebe-harris"
+            "s-fag-phebe-harris",
+            "s-lazarus-phebe-headstone-photo"
           ],
-          "status": "SUPPORTED"
+          "status": "VERIFIED"
         }
       ],
       "parents": [
@@ -39646,15 +39652,17 @@
       "children": [
         "p1598080962"
       ],
-      "notes": "Added 25 Dec 2026 as mother of William Harris (1801-1889), at Todd's request.\nBirth: abt 1771 is from Cary Memorials (1874) p. 79, an unsourced compiled genealogy that lists Phebe as daughter of Ezra Cary. Find a Grave also gives 1771.\nDeath: 4 June 1846, read on the shared stone at Sherrods Chapel Cemetery (\"JUNE 4\", \"1846\"). The Cary books and Find a Grave say she died in Coshocton County, Ohio; no Coshocton death or estate record found.\nWife of Lazarus: the stone appears to read \"WIFE OF\" below \"PHEBE\"; Find a Grave transcribes \"w/o Lazarus\". Whether the stone shows \"Cary\" is not known.\nParents Ezra Cary & Lydia Thompson: SUPPORTED by circumstantial records, not proven by a record that names her parents. Circumstantial records: Cary Memorials (1874) pp. 78-79 and 129-130 (Phebe listed first among Ezra's children, \"m. Harris\"; Cephas's stop near Wheeling); Ohio County, (W)VA grantor index, Calvin Cary (Ezra's brother) deeds 1796 and 1800; 1803 Washington County, Ohio enumeration, \"Esra Cary\", Newton Township. AncestryDNA ThruLines on Steve Harris's kit: 42 collateral matches across three other sons of Ezra (Ephraim 34, Rufus 5, Elias 3). Formal proof report pending completion. No primary record found that calls the Phebe who married Lazarus by the surname Cary.\nFamilySearch tree G6YZ-9DD. Find a Grave memorial 58180961.",
-      "photos": [],
+      "notes": "Added 25 Dec 2026 as mother of William Harris (1801-1889), at Todd's request.\nBirth: abt 1771 is from Cary Memorials (1874) p. 79, an unsourced compiled genealogy that lists Phebe as daughter of Ezra Cary. Find a Grave also gives 1771. Aged 76 years at death on the shared headstone implies birth c. 1769-1770.\nDeath: 4 June 1846, aged 76 years, read on the shared stone at Sherrods Chapel Cemetery (enhanced photo read 25 Dec 2026: \"PHEBE, / HIS WIFE DIED / June 4, 1846. / Aged 76 Years.\"). The Cary books and Find a Grave say she died in Coshocton County, Ohio; no Coshocton death or estate record found.\nWife of Lazarus: the stone reads \"PHEBE, / HIS WIFE DIED\", directly below the Lazarus Harris inscription, so it names her as the wife of Lazarus Harris. The stone does not show the surname Cary.\nParents Ezra Cary & Lydia Thompson: SUPPORTED by circumstantial records, not proven by a record that names her parents. Circumstantial records: Cary Memorials (1874) pp. 78-79 and 129-130 (Phebe listed first among Ezra's children, \"m. Harris\"; Cephas's stop near Wheeling); Ohio County, (W)VA grantor index, Calvin Cary (Ezra's brother) deeds 1796 and 1800; 1803 Washington County, Ohio enumeration, \"Esra Cary\", Newton Township. AncestryDNA ThruLines on Steve Harris's kit: 42 collateral matches across three other sons of Ezra (Ephraim 34, Rufus 5, Elias 3). Formal proof report pending completion. No primary record found that calls the Phebe who married Lazarus by the surname Cary.\nFamilySearch tree G6YZ-9DD. Find a Grave memorial 58180961.",
+      "photos": [
+        "photos/img41.jpg"
+      ],
       "confidence": "STRONG",
       "parentConfidence": "LIKELY",
       "curated": true,
       "parentStatus": "SUPPORTED",
       "status": "SUPPORTED",
       "recordCount": 2,
-      "nextStep": "A record that calls Phebe, wife of Lazarus Harris, by the surname Cary, or names her parents; reading of the shared stone to see whether it shows \"Cary\"."
+      "nextStep": "A record that calls Phebe, wife of Lazarus Harris, by the surname Cary, or names her parents."
     },
     {
       "id": "x-ezra-cary",
@@ -41108,6 +41116,13 @@
       "citation": "Todd W. Harris kit, paternal side (Parent 2). 21 cM (1 segment) paternal match whose common ancestors are shown as Charles Edelblute (1778-1836) and Catharine Seibert, through Rebecca's sister Elizabeth Edleblute (1800-1890). 10 cM ThruLines collateral match through Eliza Evans (1835-1930), sister of Mary Maria Evans. 9 cM (1 segment) Edelblute match that shares a 114 cM paternal Harris cousin. Joseph Evans & Rebecca Edelblute ThruLines also show 17 matches via Mary Maria Evans. Genetic corroboration, not a record.",
       "url": "",
       "kind": "none"
+    },
+    {
+      "id": "s-lazarus-phebe-headstone-photo",
+      "title": "Shared headstone of Lazarus Harris and Phebe, his wife, Sherrods Chapel Cemetery, Muskingum Twp, Muskingum Co., Ohio - enhanced photo read 25 Dec 2026",
+      "citation": "Photo shared by Todd W Harris, enhanced close-up read directly 25 Dec 2026. Inscription: \"LAZARUS HARRIS / DIED / Mar 15, 1815. / Aged 48 Years. / PHEBE, / HIS WIFE DIED / June 4, 1846. / Aged 76 Years.\" The stone names Phebe as the wife of Lazarus Harris. Lazarus aged 48 years implies birth c. 1766-1767; Phebe aged 76 years implies birth c. 1769-1770. The 15 Mar 1815 death date predates the Feb 1816 Ohio County, Virginia estate appraisement, but conflicts with the magistrate jurat dated 29 Apr 1815 and signed \"Lazarus Harris\"; that conflict is unresolved.",
+      "url": "",
+      "kind": "record"
     }
   ],
   "research": [
@@ -41536,6 +41551,15 @@
         "p1619251476"
       ],
       "kind": "clipping"
+    },
+    {
+      "file": "photos/img41.jpg",
+      "caption": "Shared headstone of Lazarus Harris and Phebe, his wife, Sherrods Chapel Cemetery, Muskingum Twp, Muskingum Co., Ohio (enhanced close-up, photo shared by Todd, 25 Dec 2026). Inscription: \"LAZARUS HARRIS / DIED / Mar 15, 1815. / Aged 48 Years. / PHEBE, / HIS WIFE DIED / June 4, 1846. / Aged 76 Years.\"",
+      "people": [
+        "x-lazarus-harris",
+        "x-phebe-harris"
+      ],
+      "kind": "gravestone"
     }
   ]
 }
