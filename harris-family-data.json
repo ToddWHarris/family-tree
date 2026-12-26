@@ -158,10 +158,10 @@
       "spouses": [
         {
           "id": "x-eliza-evans",
-          "marriageDate": "",
-          "place": "",
-          "confidence": "UNPROVEN",
-          "status": "TREE ONLY"
+          "marriageDate": "12 Aug 1855",
+          "place": "Delaware Co., Ohio",
+          "confidence": "PROVEN",
+          "status": "VERIFIED"
         }
       ],
       "children": [],
@@ -978,6 +978,16 @@
             "s-fag-catharine-edelblute"
           ],
           "status": "LEAD"
+        },
+        {
+          "type": "Burial",
+          "date": "",
+          "place": "Liberty Cemetery, Liberty Twp, Licking Co., Ohio",
+          "confidence": "LIKELY",
+          "sourceIds": [
+            "s-fag-catharine-edelblute"
+          ],
+          "status": "LEAD"
         }
       ],
       "parents": [],
@@ -993,7 +1003,7 @@
       "children": [
         "x-rebecca-evans"
       ],
-      "notes": "Probable mother of Rebecca (Edelblute) Evans (lead). See Research.",
+      "notes": "Probable mother of Rebecca (Edelblute) Evans (lead). See Research.\n25 Dec 2026: Find a Grave memorial 48687587: Liberty Cemetery, Liberty Twp, Licking Co., Ohio; born Washington Co., Maryland. Birth year conflict: about 1778 is estimated from the stone age (84 yrs 5 m at death 25 Jan 1863); WikiTree gives c. 1780. Daughter Rebecca: DNA-supported (Todd's 21 cM paternal match through Elizabeth Edelblute, 1800-1890); primary Licking Co. probate still pending (source s-ancestrydna-evans-edelblute). Ancestry tree person 202813867810.",
       "photos": [],
       "confidence": "LIKELY",
       "parentConfidence": "UNPROVEN",
@@ -1009,7 +1019,9 @@
       "surname": "",
       "maiden": "",
       "nickname": "",
-      "altNames": [],
+      "altNames": [
+        "Catharine (Evans) Herring"
+      ],
       "sex": "F",
       "isLiving": false,
       "events": [
@@ -1032,6 +1044,16 @@
             "s-1850-joseph-evans"
           ],
           "status": "VERIFIED"
+        },
+        {
+          "type": "Marriage",
+          "date": "28 Dec 1852",
+          "place": "Delaware Co., Ohio, to Francis Carter Herring",
+          "confidence": "PROVEN",
+          "sourceIds": [
+            "s-marr-herring-catharine-1852"
+          ],
+          "status": "VERIFIED"
         }
       ],
       "parents": [
@@ -1040,7 +1062,7 @@
       ],
       "spouses": [],
       "children": [],
-      "notes": "Daughter of Joseph and Rebecca (Edelblute) Evans; \"Catharine 17\" in their 1850 household. No marriage, death or burial found.",
+      "notes": "Daughter of Joseph and Rebecca (Edelblute) Evans; \"Catharine 17\" in their 1850 household. No marriage, death or burial found.\n25 Dec 2026: Married Francis Carter Herring on 28 Dec 1852 in Delaware Co., Ohio; later in Iowa (1860) and Dakota Territory (1870). No Ohio death certificate (died outside Ohio). FamilySearch tree person L521-NX6. Francis Carter Herring is not entered as a separate person in this app.",
       "photos": [],
       "confidence": "LIKELY",
       "parentConfidence": "LIKELY",
@@ -1258,6 +1280,16 @@
             "s-fag-charles-edelblute"
           ],
           "status": "LEAD"
+        },
+        {
+          "type": "Census",
+          "date": "1830",
+          "place": "McKean Twp, Licking Co., Ohio (\"Chas Eddlebute\"; male 50-59, female 50-59, 8 younger household members)",
+          "confidence": "LIKELY",
+          "sourceIds": [
+            "s-1830-chas-eddlebute"
+          ],
+          "status": "SUPPORTED"
         }
       ],
       "parents": [],
@@ -1273,7 +1305,7 @@
       "children": [
         "x-rebecca-evans"
       ],
-      "notes": "Probable father of Rebecca (Edelblute) Evans (lead). See Research.",
+      "notes": "Probable father of Rebecca (Edelblute) Evans (lead). See Research.\n25 Dec 2026: 1830 census, \"Chas Eddlebute\", McKean Twp, Licking Co. (Ancestry 8058/339542). Find a Grave memorial 48687580: Liberty Cemetery, Liberty Twp, Licking Co., Ohio. Daughter Rebecca: DNA-supported by Todd's 21 cM paternal match through Rebecca's sister Elizabeth Edelblute (1800-1890); the 1838 Licking Co. quit-claim deed signed by \"Joseph Evans & Rebecca his wife\" states no relationship; Charles's 1836 Licking Co. probate has not yet been found (source s-ancestrydna-evans-edelblute). Ancestry tree person 202813867868.",
       "photos": [],
       "confidence": "LIKELY",
       "parentConfidence": "UNPROVEN",
@@ -1495,14 +1527,15 @@
       "events": [
         {
           "type": "Birth",
-          "date": "abt 1835 (estimate)",
-          "place": "Ohio",
-          "confidence": "LIKELY",
+          "date": "5 Oct 1835",
+          "place": "Delaware Co., Ohio",
+          "confidence": "PROVEN",
           "sourceIds": [
             "s-1850-joseph-evans",
-            "s-fag-eliza-hawkins"
+            "s-fag-eliza-hawkins",
+            "s-eliza-hawkins-dc-1930"
           ],
-          "status": "LEAD"
+          "status": "VERIFIED"
         },
         {
           "type": "Census",
@@ -1521,7 +1554,28 @@
           "confidence": "PROVEN",
           "sourceIds": [
             "s-eliza-hawkins-death",
-            "s-fag-eliza-hawkins"
+            "s-fag-eliza-hawkins",
+            "s-eliza-hawkins-dc-1930"
+          ],
+          "status": "VERIFIED"
+        },
+        {
+          "type": "Marriage",
+          "date": "12 Aug 1855",
+          "place": "Delaware Co., Ohio, to Andrew Hawkins",
+          "confidence": "PROVEN",
+          "sourceIds": [
+            "s-marr-hawkins-eliza-1855"
+          ],
+          "status": "VERIFIED"
+        },
+        {
+          "type": "Burial",
+          "date": "17 Dec 1930",
+          "place": "Oller Cemetery, Concord Twp, Delaware Co., Ohio",
+          "confidence": "PROVEN",
+          "sourceIds": [
+            "s-eliza-hawkins-dc-1930"
           ],
           "status": "VERIFIED"
         }
@@ -1533,19 +1587,19 @@
       "spouses": [
         {
           "id": "x-aj-hawkins",
-          "marriageDate": "",
-          "place": "",
-          "confidence": "UNPROVEN",
-          "status": "TREE ONLY"
+          "marriageDate": "12 Aug 1855",
+          "place": "Delaware Co., Ohio",
+          "confidence": "PROVEN",
+          "status": "VERIFIED"
         }
       ],
       "children": [],
-      "notes": "\"Elisa\" in the 1850 census; Find a Grave: Eliza (Evans) Hawkins. Linked to Joseph and Rebecca Evans on Find a Grave (#59813654).\nHer 1930 death record: b. 5 Oct 1835 Delaware Co.; father Joseph Evans, mother Rebecca Edelblute.\nMarriage to Andrew J. Hawkins: [Unproven] on the update sheet; \"Eliza Hawkins\" bought at Rebecca's 1864 estate sale, and Find a Grave links her as Eliza (Evans) Hawkins.",
+      "notes": "\"Elisa\" in the 1850 census; Find a Grave: Eliza (Evans) Hawkins. Linked to Joseph and Rebecca Evans on Find a Grave (#59813654).\nHer 1930 death record: b. 5 Oct 1835 Delaware Co.; father Joseph Evans, mother Rebecca Edelblute.\nMarriage to Andrew J. Hawkins: [Unproven] on the update sheet; \"Eliza Hawkins\" bought at Rebecca's 1864 estate sale, and Find a Grave links her as Eliza (Evans) Hawkins.\n25 Dec 2026: Her 1930 Ohio death certificate (file no. 71703; FamilySearch X689-T22, image 3:1:S3HT-63G9-KNG) gives birth 5 Oct 1835, Delaware Co., Ohio; death 15 Dec 1930, Delaware Twp; burial Oller Cemetery 17 Dec 1930; father Joseph Evans; mother's maiden name Rebecca Edelblute (born Pa.); informant Joseph Evans, Delaware O. Married Andrew Hawkins 12 Aug 1855, Delaware Co. (FamilySearch X8FM-Z22). FamilySearch tree person 995P-1L2. Todd's kit has a 10 cM ThruLines match through her.",
       "photos": [],
       "confidence": "LIKELY",
-      "parentConfidence": "LIKELY",
+      "parentConfidence": "STRONG",
       "curated": true,
-      "parentStatus": "LEAD",
+      "parentStatus": "SUPPORTED",
       "status": "LEAD",
       "recordCount": 3
     },
@@ -3237,12 +3291,34 @@
         {
           "type": "Death",
           "date": "11 Apr 1931",
-          "place": "",
-          "confidence": "LIKELY",
+          "place": "Liberty Twp, Delaware Co., Ohio",
+          "confidence": "PROVEN",
           "sourceIds": [
+            "s-fag-jc-evans",
+            "s-jc-evans-dc-1931"
+          ],
+          "status": "VERIFIED"
+        },
+        {
+          "type": "Birth conflict",
+          "date": "16 Sep 1843",
+          "place": "Delaware Co., Ohio - 1931 death certificate says Sept 16, 1843; Find a Grave says 16 Dec 1843",
+          "confidence": "PROVEN",
+          "sourceIds": [
+            "s-jc-evans-dc-1931",
             "s-fag-jc-evans"
           ],
-          "status": "LEAD"
+          "status": "VERIFIED"
+        },
+        {
+          "type": "Burial",
+          "date": "14 Apr 1931",
+          "place": "Oller Cemetery, Delaware Co., Ohio",
+          "confidence": "PROVEN",
+          "sourceIds": [
+            "s-jc-evans-dc-1931"
+          ],
+          "status": "VERIFIED"
         }
       ],
       "parents": [
@@ -3251,7 +3327,7 @@
       ],
       "spouses": [],
       "children": [],
-      "notes": "Named with \"Mary Maria\" among the children under 15 in Joseph's 1854 estate allowance [Proven].\nBirth: Find a Grave gives 16 Dec 1843. The 8 Dec 2026 update sheet says abt 1849 from a 1850 census age of 1, but the census image was re-read on 8 Dec 2026 as age 7, which fits 1843.\nLinked to Joseph and Rebecca Evans on Find a Grave (#59813656).",
+      "notes": "Named with \"Mary Maria\" among the children under 15 in Joseph's 1854 estate allowance [Proven].\nBirth: Find a Grave gives 16 Dec 1843. The 8 Dec 2026 update sheet says abt 1849 from a 1850 census age of 1, but the census image was re-read on 8 Dec 2026 as age 7, which fits 1843.\nLinked to Joseph and Rebecca Evans on Find a Grave (#59813656).\n25 Dec 2026: His 1931 Ohio death certificate (FamilySearch XD1H-T3V, image 3:1:S3HT-68GS-V5B) gives birth Sept 16, 1843, Delaware Co., Ohio (Find a Grave gives 16 Dec 1843); death 11 Apr 1931, Liberty Twp, Delaware Co.; burial Oller Cemetery 14 Apr 1931; father Joseph Evans (born Ohio); mother's maiden name \"unknown\"; informant Marian Evans. He was the informant on his sister Eliza's 1930 death certificate. FamilySearch tree person LWBV-DY3.",
       "photos": [],
       "confidence": "LIKELY",
       "parentConfidence": "LIKELY",
@@ -3321,6 +3397,16 @@
             "s-jos-estate-394"
           ],
           "status": "VERIFIED"
+        },
+        {
+          "type": "Census",
+          "date": "1840",
+          "place": "Delaware, Delaware Co., Ohio (male 30-39; female 30-39; 3 females under 10)",
+          "confidence": "PROVEN",
+          "sourceIds": [
+            "s-1840-joseph-evans"
+          ],
+          "status": "VERIFIED"
         }
       ],
       "parents": [],
@@ -3340,7 +3426,7 @@
         "x-susan-evans",
         "x-joseph-c-evans"
       ],
-      "notes": "PROBABLE father of Mary Maria (Evans) Harris (8 Dec 2026).\nBirth is an estimate: 1850 census age 46, born Vermont; stone \"Aged 50 yrs\" at death in 1854.\nEstate: Delaware Co. probate case no. 394. The allowance of 17 Nov 1854 was set off \"to the Widow Rebecca Evans and children under 15 yrs of age (Mary Maria & Joseph)\".\nMarriage to Rebecca (Edelblute): date not found. He died when Mary was 13, a possible origin of the \"adopted\" story.\n1850 household (image read 8 Dec 2026): Catharine 17, Eliza 15, Susanna 12, Mary 9, Joseph 7.",
+      "notes": "PROBABLE father of Mary Maria (Evans) Harris (8 Dec 2026).\nBirth is an estimate: 1850 census age 46, born Vermont; stone \"Aged 50 yrs\" at death in 1854.\nEstate: Delaware Co. probate case no. 394. The allowance of 17 Nov 1854 was set off \"to the Widow Rebecca Evans and children under 15 yrs of age (Mary Maria & Joseph)\".\nMarriage to Rebecca (Edelblute): date not found. He died when Mary was 13, a possible origin of the \"adopted\" story.\n1850 household (image read 8 Dec 2026): Catharine 17, Eliza 15, Susanna 12, Mary 9, Joseph 7.\n25 Dec 2026: The 1854 allowance image (FamilySearch 3:1:3QS7-L9MB-NQSY, DGS 5449561, image 3161) was re-read: \"sett off to the Widow (Rebecca Evans) and children under 15 yrs of age (Mary Maria & Joseph)\". 1840 census: Joseph Evans in Delaware, Delaware Co. (Ancestry 8057/1693381). Named as father on the 1930 death certificate of Eliza (Evans) Hawkins and the 1931 death certificate of Joseph C. Evans. FamilySearch tree person LJWX-1D5; Ancestry tree person 202813867626.",
       "photos": [
         "photos/img29.jpg"
       ],
@@ -4780,22 +4866,32 @@
             "s-1860-concord"
           ],
           "status": "LEAD"
+        },
+        {
+          "type": "Marriage",
+          "date": "22 Mar 1832",
+          "place": "Muskingum Co., Ohio, to William Harris, by John Pitkin",
+          "confidence": "PROVEN",
+          "sourceIds": [
+            "s-marr-william-maria-1832"
+          ],
+          "status": "VERIFIED"
         }
       ],
       "parents": [],
       "spouses": [
         {
           "id": "p1598080962",
-          "marriageDate": "",
-          "place": "",
-          "confidence": "STRONG",
-          "status": "SUPPORTED"
+          "marriageDate": "22 Mar 1832",
+          "place": "Muskingum Co., Ohio",
+          "confidence": "PROVEN",
+          "status": "VERIFIED"
         }
       ],
       "children": [
         "p1631908126"
       ],
-      "notes": "Thomas's mother - STRONG: \"Maria A. James\" (1906 marriage) and \"Maria James\" (1923 Michigan death). Todd's Ancestry tree calls her Martha. Birthplace conflicts (VA in 1850/1860; MD on Thomas's 1900 census). A tree death year of 1872 is a lead only.",
+      "notes": "Thomas's mother - STRONG: \"Maria A. James\" (1906 marriage) and \"Maria James\" (1923 Michigan death). Todd's Ancestry tree calls her Martha. Birthplace conflicts (VA in 1850/1860; MD on Thomas's 1900 census). A tree death year of 1872 is a lead only.\n25 Dec 2026: Marriage to William Harris verified: 22 March 1832, Muskingum Co., Ohio, by John Pitkin (FamilySearch 2QHJ-1W6 and 2QQR-B7F; Ancestry 61378/3584715).",
       "photos": [],
       "confidence": "STRONG",
       "parentConfidence": "UNPROVEN",
@@ -5157,6 +5253,16 @@
             "s-prairie-chapel-cemetery"
           ],
           "status": "VERIFIED"
+        },
+        {
+          "type": "Probate",
+          "date": "17 Nov 1854",
+          "place": "Delaware Co., Ohio - Joseph Evans estate, probate case no. 394: year's support set off \"to the Widow (Rebecca Evans) and children under 15 yrs of age (Mary Maria & Joseph)\"",
+          "confidence": "PROVEN",
+          "sourceIds": [
+            "s-jos-estate-394"
+          ],
+          "status": "VERIFIED"
         }
       ],
       "parents": [
@@ -5181,7 +5287,7 @@
         "x-peter-harris",
         "x-ellen-harris"
       ],
-      "notes": "Todd's 2x great-grandmother. Her maiden name Evans is on her children's death records (Frank 1936; Mary Jane 1934: \"Mary M. Evans, born Ohio\").\nPARENTS: Joseph & Rebecca (Edelblute) Evans of Delaware city / Oller Cemetery - PROBABLE (8 Dec 2026). Evidence: (1) Joseph's 1854 estate (Delaware Co. probate case 394) set aside a year's support \"to the Widow Rebecca Evans and children under 15 yrs of age (Mary Maria & Joseph)\"; (2) the 1850 census shows Mary, 9, in Joseph and Rebecca's household; (3) \"Thos J. Harris\" (Mary's husband) bought at Rebecca's 1864 estate sale (file 1399) alongside Susan Dunlap, Eliza Hawkins and Joseph Evans. No single record yet names her as both Joseph's daughter and Thomas's wife.\nOther candidates, kept for reference: Robert R. & Margaret Evans, Newton Twp, Muskingum - POSSIBLE. Benjamin Evans (1781-1855, Zanesville) - UNPROVEN: only in unsourced Ancestry trees and the family story. Mary is linked in this app to Joseph and Rebecca, not to Benjamin.\nFAMILY STORY (unproven): she was Native American and was adopted by Benjamin Evans; her \"Indian name\" was remembered as something like \"Anamara\" (told by Kenneth, Keith and Frances). \"Anamara\" closely resembles Ann Maria / Mary Maria. Every census records her as white or blank; Todd's DNA shows no Native ancestry (modest evidence against).\nThe death register's age (61y 8m 9d) conflicts with the stone; the stone (61y 9m 11d = 8 Feb 1841) is preferred. The tree's \"Perry Co.\" birth and \"Cuyahoga\" death county are unsupported or wrong. No obituary has been found in any surviving 1902 paper.",
+      "notes": "Todd's 2x great-grandmother. Her maiden name Evans is on her children's death records (Frank 1936; Mary Jane 1934: \"Mary M. Evans, born Ohio\").\nPARENTS: Joseph & Rebecca (Edelblute) Evans of Delaware city / Oller Cemetery - PROBABLE (8 Dec 2026). Evidence: (1) Joseph's 1854 estate (Delaware Co. probate case 394) set aside a year's support \"to the Widow Rebecca Evans and children under 15 yrs of age (Mary Maria & Joseph)\"; (2) the 1850 census shows Mary, 9, in Joseph and Rebecca's household; (3) \"Thos J. Harris\" (Mary's husband) bought at Rebecca's 1864 estate sale (file 1399) alongside Susan Dunlap, Eliza Hawkins and Joseph Evans. No single record yet names her as both Joseph's daughter and Thomas's wife.\nOther candidates, kept for reference: Robert R. & Margaret Evans, Newton Twp, Muskingum - POSSIBLE. Benjamin Evans (1781-1855, Zanesville) - UNPROVEN: only in unsourced Ancestry trees and the family story. Mary is linked in this app to Joseph and Rebecca, not to Benjamin.\nFAMILY STORY (unproven): she was Native American and was adopted by Benjamin Evans; her \"Indian name\" was remembered as something like \"Anamara\" (told by Kenneth, Keith and Frances). \"Anamara\" closely resembles Ann Maria / Mary Maria. Every census records her as white or blank; Todd's DNA shows no Native ancestry (modest evidence against).\nThe death register's age (61y 8m 9d) conflicts with the stone; the stone (61y 9m 11d = 8 Feb 1841) is preferred. The tree's \"Perry Co.\" birth and \"Cuyahoga\" death county are unsupported or wrong. No obituary has been found in any surviving 1902 paper.\n25 Dec 2026: Joseph Evans's 1854 estate allowance (Delaware Co. probate case 394, sworn 17 Nov 1854 by widow Rebecca Evans; FamilySearch image 3:1:3QS7-L9MB-NQSY, DGS 5449561, image 3161) was re-read from the original image and names \"Mary Maria & Joseph\" as the children under 15. Her sister Eliza (Evans) Hawkins's 1930 Ohio death certificate (file no. 71703) names Eliza's parents as Joseph Evans and Rebecca Edelblute. Todd's AncestryDNA: 10 cM ThruLines match through Eliza, 21 cM paternal match through Rebecca's sister Elizabeth Edelblute (1800-1890), and a 9 cM Edelblute match sharing a 114 cM paternal Harris cousin (source s-ancestrydna-evans-edelblute). Still no single record names Mary as both a daughter of Joseph and Rebecca and the wife of Thomas J. Harris, so the parent link stays as previously rated.",
       "photos": [
         "photos/img01.jpg",
         "photos/img19.jpg",
@@ -5704,6 +5810,37 @@
             "s-reb-estate-1399"
           ],
           "status": "VERIFIED"
+        },
+        {
+          "type": "Census",
+          "date": "1840",
+          "place": "Delaware, Delaware Co., Ohio (in Joseph Evans household; female 30-39)",
+          "confidence": "LIKELY",
+          "sourceIds": [
+            "s-1840-joseph-evans"
+          ],
+          "status": "SUPPORTED"
+        },
+        {
+          "type": "Census",
+          "date": "1860",
+          "place": "Delaware Twp, Delaware Co., Ohio (Rebecca 53, birthplace written MA [sic]; Joseph 15; real estate $1,200)",
+          "confidence": "PROVEN",
+          "sourceIds": [
+            "s-1860-rebecca-evans"
+          ],
+          "status": "VERIFIED"
+        },
+        {
+          "type": "Probate",
+          "date": "16 Nov 1864",
+          "place": "Delaware Co., Ohio - administrator's bond, case 125, $600, William D. Dunlap; probate file case 1400",
+          "confidence": "PROVEN",
+          "sourceIds": [
+            "s-reb-admin-bond-1864",
+            "s-reb-probate-file-1400"
+          ],
+          "status": "VERIFIED"
         }
       ],
       "parents": [
@@ -5726,7 +5863,7 @@
         "x-susan-evans",
         "x-joseph-c-evans"
       ],
-      "notes": "PROBABLE mother of Mary Maria (Evans) Harris (8 Dec 2026).\nBirth is an estimate: Find a Grave Oct 1805, Maryland; stone \"Aged 59 yrs\" at death in 1864; 1850 census age 46, born Maryland. Her daughter Eliza's 1930 death record gives Rebecca's birthplace as Pennsylvania.\nMaiden name Edelblute: from Find a Grave, and named as \"Rebecca Edelblute\" on the 1930 death record of her daughter Eliza (Evans) Hawkins.\nEstate file no. 1399. Administrator Wm. D. Dunlap, bond 16 Nov 1864. Sale bill buyers include Eliza Hawkins, Susan Dunlap, Thos J. Harris, Joseph Evans and A. Hawkins. No heirs list found.\nHer probable parents, Charles and Catharine (Seibert) Edelblute, are a lead (see Research).",
+      "notes": "PROBABLE mother of Mary Maria (Evans) Harris (8 Dec 2026).\nBirth is an estimate: Find a Grave Oct 1805, Maryland; stone \"Aged 59 yrs\" at death in 1864; 1850 census age 46, born Maryland. Her daughter Eliza's 1930 death record gives Rebecca's birthplace as Pennsylvania.\nMaiden name Edelblute: from Find a Grave, and named as \"Rebecca Edelblute\" on the 1930 death record of her daughter Eliza (Evans) Hawkins.\nEstate file no. 1399. Administrator Wm. D. Dunlap, bond 16 Nov 1864. Sale bill buyers include Eliza Hawkins, Susan Dunlap, Thos J. Harris, Joseph Evans and A. Hawkins. No heirs list found.\nHer probable parents, Charles and Catharine (Seibert) Edelblute, are a lead (see Research).\n25 Dec 2026: Eliza (Evans) Hawkins's 1930 Ohio death certificate (file no. 71703; FamilySearch X689-T22) names her mother as \"Rebecca Edelblute\", birthplace Pa. Birthplace conflict: the 1850 census and Find a Grave give Maryland; Eliza's certificate gives Pennsylvania. 1860 census: Rebecca 53 with Joseph 15, Delaware Twp (Ancestry 7667/42970169). 1864 estate on Ancestry: administrator's bond case 125 ($600, W. D. Dunlap, 16 Nov 1864) and probate file case 1400. Parents Charles & Catharine (Seibert) Edelblute: DNA-supported (Todd's 21 cM paternal match through Rebecca's sister Elizabeth Edelblute, 1800-1890); Charles's Licking Co. probate is still pending (source s-ancestrydna-evans-edelblute). FamilySearch tree person LJWF-81T; Ancestry tree person 202813867673.",
       "photos": [
         "photos/img30.jpg",
         "photos/img31.jpg"
@@ -6211,12 +6348,13 @@
         {
           "type": "Marriage",
           "date": "28 Jun 1855",
-          "place": "to William D. (William David) Dunlap",
-          "confidence": "LIKELY",
+          "place": "Delaware Co., Ohio, to William D. Dunlap",
+          "confidence": "PROVEN",
           "sourceIds": [
-            "s-wd-dunlap-obit"
+            "s-wd-dunlap-obit",
+            "s-marr-dunlap-susan-1855"
           ],
-          "status": "LEAD"
+          "status": "VERIFIED"
         },
         {
           "type": "Death",
@@ -6226,6 +6364,16 @@
           "sourceIds": [
             "s-fag-susan-dunlap",
             "s-susan-dunlap-notice"
+          ],
+          "status": "LEAD"
+        },
+        {
+          "type": "Burial",
+          "date": "",
+          "place": "Oller Cemetery, Delaware Co., Ohio (Find a Grave)",
+          "confidence": "LIKELY",
+          "sourceIds": [
+            "s-fag-susan-dunlap"
           ],
           "status": "LEAD"
         }
@@ -6238,13 +6386,13 @@
         {
           "id": "x-wd-dunlap",
           "marriageDate": "28 Jun 1855",
-          "place": "",
-          "confidence": "LIKELY",
-          "status": "LEAD"
+          "place": "Delaware Co., Ohio",
+          "confidence": "PROVEN",
+          "status": "VERIFIED"
         }
       ],
       "children": [],
-      "notes": "Probably \"Susanna, 12\" in the 1850 Joseph Evans household (ages differ by about two years) [Probable].\nBirth: Find a Grave gives 1840; a note there gives 12 Jun 1838.\nDeath-date conflict: 12 Dec 1879 (Delaware Herald notice), 13 Dec 1879 (Find a Grave), 18 Dec 1879 (Concord Grange memorial).\nFirst wife of William David Dunlap, administrator of Rebecca Evans's estate. His 1924 obituary: \"June 28, 1855 he was united in marriage with Susan Evans\".",
+      "notes": "Probably \"Susanna, 12\" in the 1850 Joseph Evans household (ages differ by about two years) [Probable].\nBirth: Find a Grave gives 1840; a note there gives 12 Jun 1838.\nDeath-date conflict: 12 Dec 1879 (Delaware Herald notice), 13 Dec 1879 (Find a Grave), 18 Dec 1879 (Concord Grange memorial).\nFirst wife of William David Dunlap, administrator of Rebecca Evans's estate. His 1924 obituary: \"June 28, 1855 he was united in marriage with Susan Evans\".\n25 Dec 2026: The original marriage image (Ancestry 61378/2010820) reads \"William D. Dunlap and Susan Evans\", 28 June 1855, Delaware Co. Find a Grave: 1840-13 Dec 1879, buried Oller Cemetery. FamilySearch tree person L521-JHD.",
       "photos": [],
       "confidence": "LIKELY",
       "parentConfidence": "LIKELY",
@@ -6535,9 +6683,9 @@
         {
           "id": "x-susan-evans",
           "marriageDate": "28 Jun 1855",
-          "place": "",
-          "confidence": "LIKELY",
-          "status": "LEAD"
+          "place": "Delaware Co., Ohio",
+          "confidence": "PROVEN",
+          "status": "VERIFIED"
         }
       ],
       "children": [],
@@ -6616,30 +6764,43 @@
             "s-fag-william"
           ],
           "status": "VERIFIED"
+        },
+        {
+          "type": "Marriage",
+          "date": "22 Mar 1832",
+          "place": "Muskingum Co., Ohio, to Maria James, by John Pitkin",
+          "confidence": "PROVEN",
+          "sourceIds": [
+            "s-marr-william-maria-1832"
+          ],
+          "status": "VERIFIED"
         }
       ],
-      "parents": [],
+      "parents": [
+        "x-lazarus-harris",
+        "x-phebe-harris"
+      ],
       "spouses": [
         {
           "id": "p1598080730",
-          "marriageDate": "",
-          "place": "",
-          "confidence": "STRONG",
-          "status": "SUPPORTED"
+          "marriageDate": "22 Mar 1832",
+          "place": "Muskingum Co., Ohio",
+          "confidence": "PROVEN",
+          "status": "VERIFIED"
         }
       ],
       "children": [
         "p1631908126"
       ],
-      "notes": "Thomas's father - STRONG (named on the 1906 marriage and 1923 Michigan death indexes). Family monument at Oller Cemetery (Find a Grave 59813874, photos by pugbug 2010) reads \"Wm HARRIS, died Jan. 3, 1889, aged 87 y. 8 m. 28 d.\" - confirms death and burial; age calculates to birth abt 6 Apr 1801 (index says 4 Apr 1801; birth date still LIKELY). Side panel names W. C. Harris (d. Aug. 27, 18?7, aged 2), Eliza, Lorinda I., and possibly Henry - children of William, not the later Lorinda Isabelle Spitsnaugle. Children in 1850/1860: Phebe, Washington, Thomas, Matilda, Wm C., Simeon, Lovinda, Elizabeth, Althea.",
+      "notes": "Thomas's father - STRONG (named on the 1906 marriage and 1923 Michigan death indexes). Family monument at Oller Cemetery (Find a Grave 59813874, photos by pugbug 2010) reads \"Wm HARRIS, died Jan. 3, 1889, aged 87 y. 8 m. 28 d.\" - confirms death and burial; age calculates to birth abt 6 Apr 1801 (index says 4 Apr 1801; birth date still LIKELY). Side panel names W. C. Harris (d. Aug. 27, 18?7, aged 2), Eliza, Lorinda I., and possibly Henry - children of William, not the later Lorinda Isabelle Spitsnaugle. Children in 1850/1860: Phebe, Washington, Thomas, Matilda, Wm C., Simeon, Lovinda, Elizabeth, Althea.\nParents added 25 Dec 2026 at Todd's request: Lazarus Harris and Phebe (Cary) Harris. SUPPORTED by AncestryDNA ThruLines (Lazarus shown as Potential Ancestor above William; collateral matches through Simeon D, Nelson and Charlotte Harris), not by a contemporary record naming his parents. Phebe's parents Ezra Cary and Lydia Thompson are supported by circumstantial records and ThruLines; formal proof report pending completion.\n25 Dec 2026: Marriage to Maria James verified: 22 March 1832, Muskingum Co., Ohio, by John Pitkin (FamilySearch 2QHJ-1W6 and 2QQR-B7F; Ancestry 61378/3584715).",
       "photos": [
         "photos/img38.jpg",
         "photos/img39.jpg"
       ],
       "confidence": "STRONG",
-      "parentConfidence": "UNPROVEN",
+      "parentConfidence": "STRONG",
       "curated": true,
-      "parentStatus": null,
+      "parentStatus": "SUPPORTED",
       "status": "SUPPORTED",
       "recordCount": 3
     },
@@ -39310,6 +39471,312 @@
       "status": "TREE ONLY",
       "recordCount": 0,
       "curated": false
+    },
+    {
+      "id": "x-lazarus-harris",
+      "name": "Lazarus Harris",
+      "given": "Lazarus",
+      "surname": "Harris",
+      "maiden": "",
+      "nickname": "",
+      "altNames": [
+        "Lazares Haries",
+        "L. Harris",
+        "Lazarus Harris, Esq."
+      ],
+      "sex": "M",
+      "isLiving": false,
+      "events": [
+        {
+          "type": "Residence",
+          "date": "24 Mar 1800",
+          "place": "Lot No. 74, Elizabethtown (Grave Creek, now Moundsville), Ohio Co., Virginia - ground-rent deed, Deed Book IV, p. 422",
+          "confidence": "PROVEN",
+          "sourceIds": [
+            "s-ohco-deed-1800-lot74"
+          ],
+          "status": "VERIFIED"
+        },
+        {
+          "type": "Office",
+          "date": "18 Jan 1803",
+          "place": "Trustee of Elizabethtown, Ohio Co., Virginia (Lewis, History of West Virginia, 1889, p. 671)",
+          "confidence": "STRONG",
+          "sourceIds": [
+            "s-lewis-elizabethtown-1803"
+          ],
+          "status": "SUPPORTED"
+        },
+        {
+          "type": "Residence",
+          "date": "1808",
+          "place": "Grave Creek, Ohio Co., Virginia; styled \"Lazarus Harris, Esq.\" (Wheeling Repository)",
+          "confidence": "PROVEN",
+          "sourceIds": [
+            "s-wheeling-repo-1808"
+          ],
+          "status": "VERIFIED"
+        },
+        {
+          "type": "Residence",
+          "date": "1815",
+          "place": "Ohio Co., Virginia - personal property tax list 1815; signed a magistrate jurat 29 Apr 1815",
+          "confidence": "PROVEN",
+          "sourceIds": [
+            "s-ohco-tax-1815",
+            "s-ohco-vanseyer-1815"
+          ],
+          "status": "VERIFIED"
+        },
+        {
+          "type": "Death",
+          "date": "15 Mar 1815",
+          "place": "Aged 48 years, per shared headstone with Phebe, Sherrods Chapel Cemetery, Muskingum Twp, Muskingum Co., Ohio (implied birth c. 1766-1767). Predates the Feb 1816 Ohio Co., Virginia estate appraisement; conflicts with the magistrate jurat dated 29 Apr 1815 signed \"Lazarus Harris\" (unresolved)",
+          "confidence": "STRONG",
+          "sourceIds": [
+            "s-ohco-vanseyer-1815",
+            "s-ohco-lazarus-estate-1816",
+            "s-lazarus-phebe-headstone-photo"
+          ],
+          "status": "SUPPORTED"
+        },
+        {
+          "type": "Probate",
+          "date": "Feb 1816",
+          "place": "Estate appraisement, Ohio Co. Settlement Record Vol. 2, pp. 301-302, total $633.30",
+          "confidence": "PROVEN",
+          "sourceIds": [
+            "s-ohco-lazarus-estate-1816"
+          ],
+          "status": "VERIFIED"
+        },
+        {
+          "type": "Burial",
+          "date": "",
+          "place": "Sherrods Chapel Cemetery, Muskingum Twp, Muskingum Co., Ohio (shared stone with Phebe; upper part reads \"LAZARUS HARRIS / DIED / Mar 15, 1815. / Aged 48 Years.\")",
+          "confidence": "PROVEN",
+          "sourceIds": [
+            "s-fag-lazarus-harris",
+            "s-lazarus-phebe-headstone-photo"
+          ],
+          "status": "VERIFIED"
+        }
+      ],
+      "parents": [],
+      "spouses": [
+        {
+          "id": "x-phebe-harris",
+          "marriageDate": "",
+          "place": "",
+          "confidence": "STRONG",
+          "status": "SUPPORTED"
+        }
+      ],
+      "children": [
+        "p1598080962"
+      ],
+      "notes": "Added 25 Dec 2026 as father of William Harris (1801-1889), at Todd's request.\nBirth: no verified birth record found. Aged 48 years at death on the shared headstone implies birth c. 1766-1767.\nEarliest verified record: 24 Mar 1800, Lot No. 74, Elizabethtown (Grave Creek, now Moundsville), Ohio County, Virginia, Deed Book IV, p. 422.\nDeath: 15 Mar 1815, aged 48 years, as inscribed on the shared headstone with Phebe at Sherrods Chapel Cemetery (enhanced photo read 25 Dec 2026). This predates the Feb 1816 Ohio County, Virginia estate appraisement. Unresolved conflict: a magistrate jurat dated 29 Apr 1815 and signed \"Lazarus Harris\" (Abel Van Seyor estate appraisal) is later than the headstone date. A family timeline gives 1818, which is also unresolved.\nEstate appraisement, Ohio County Settlement Record Vol. 2, pp. 301-302, total $633.30, margin \"Feby. 1816 ordered to be recorded\". No widow, administrator or heirs named.\nWife Phebe: they share one stone at Sherrods Chapel Cemetery. The enhanced photo reads \"LAZARUS HARRIS / DIED / Mar 15, 1815. / Aged 48 Years.\" and \"PHEBE, / HIS WIFE DIED / June 4, 1846. / Aged 76 Years.\" The stone does not show the surname Cary.\nLink to William Harris: supported by AncestryDNA ThruLines (19 collateral matches on Steve Harris's kit across Charlotte, Simeon D and Nelson Harris; Lazarus shown as Potential Ancestor above William on Todd's kit). No contemporary record yet found that names William's parents. Not proven by records.\nFamilySearch tree G9CY-KN9. Find a Grave memorial 58180959.",
+      "photos": [
+        "photos/img41.jpg"
+      ],
+      "confidence": "STRONG",
+      "parentConfidence": "UNPROVEN",
+      "curated": true,
+      "parentStatus": null,
+      "status": "SUPPORTED",
+      "recordCount": 5,
+      "nextStep": "Find a record that names William Harris (1801-1889) as a son of Lazarus and Phebe, or names Lazarus and Phebe as William's parents."
+    },
+    {
+      "id": "x-phebe-harris",
+      "name": "Phebe (Cary) Harris",
+      "given": "Phebe",
+      "surname": "Harris",
+      "maiden": "Cary",
+      "nickname": "",
+      "altNames": [
+        "Phebe Cary",
+        "Phoebe Cary"
+      ],
+      "sex": "F",
+      "isLiving": false,
+      "events": [
+        {
+          "type": "Birth",
+          "date": "abt 1771",
+          "place": "Not recorded (Cary Memorials 1874 p. 79, unsourced compiled genealogy)",
+          "confidence": "LIKELY",
+          "sourceIds": [
+            "s-cary-memorials-1874",
+            "s-fag-phebe-harris"
+          ],
+          "status": "LEAD"
+        },
+        {
+          "type": "Death",
+          "date": "4 Jun 1846",
+          "place": "Aged 76 years, per shared headstone with Lazarus, Sherrods Chapel Cemetery (\"PHEBE, / HIS WIFE DIED / June 4, 1846. / Aged 76 Years.\"); implied birth c. 1769-1770. Cary books say she died in Coshocton Co., Ohio",
+          "confidence": "PROVEN",
+          "sourceIds": [
+            "s-fag-phebe-harris",
+            "s-cary-memorials-1874",
+            "s-lazarus-phebe-headstone-photo"
+          ],
+          "status": "VERIFIED"
+        },
+        {
+          "type": "Burial",
+          "date": "",
+          "place": "Sherrods Chapel Cemetery, Muskingum Twp, Muskingum Co., Ohio (shared stone with Lazarus)",
+          "confidence": "PROVEN",
+          "sourceIds": [
+            "s-fag-phebe-harris",
+            "s-lazarus-phebe-headstone-photo"
+          ],
+          "status": "VERIFIED"
+        }
+      ],
+      "parents": [
+        "x-ezra-cary",
+        "x-lydia-thompson"
+      ],
+      "spouses": [
+        {
+          "id": "x-lazarus-harris",
+          "marriageDate": "",
+          "place": "",
+          "confidence": "STRONG",
+          "status": "SUPPORTED"
+        }
+      ],
+      "children": [
+        "p1598080962"
+      ],
+      "notes": "Added 25 Dec 2026 as mother of William Harris (1801-1889), at Todd's request.\nBirth: abt 1771 is from Cary Memorials (1874) p. 79, an unsourced compiled genealogy that lists Phebe as daughter of Ezra Cary. Find a Grave also gives 1771. Aged 76 years at death on the shared headstone implies birth c. 1769-1770.\nDeath: 4 June 1846, aged 76 years, read on the shared stone at Sherrods Chapel Cemetery (enhanced photo read 25 Dec 2026: \"PHEBE, / HIS WIFE DIED / June 4, 1846. / Aged 76 Years.\"). The Cary books and Find a Grave say she died in Coshocton County, Ohio; no Coshocton death or estate record found.\nWife of Lazarus: the stone reads \"PHEBE, / HIS WIFE DIED\", directly below the Lazarus Harris inscription, so it names her as the wife of Lazarus Harris. The stone does not show the surname Cary.\nParents Ezra Cary & Lydia Thompson: SUPPORTED by circumstantial records, not proven by a record that names her parents. Circumstantial records: Cary Memorials (1874) pp. 78-79 and 129-130 (Phebe listed first among Ezra's children, \"m. Harris\"; Cephas's stop near Wheeling); Ohio County, (W)VA grantor index, Calvin Cary (Ezra's brother) deeds 1796 and 1800; 1803 Washington County, Ohio enumeration, \"Esra Cary\", Newton Township. AncestryDNA ThruLines on Steve Harris's kit: 42 collateral matches across three other sons of Ezra (Ephraim 34, Rufus 5, Elias 3). Formal proof report pending completion. No primary record found that calls the Phebe who married Lazarus by the surname Cary.\nFamilySearch tree G6YZ-9DD. Find a Grave memorial 58180961.",
+      "photos": [
+        "photos/img41.jpg"
+      ],
+      "confidence": "STRONG",
+      "parentConfidence": "LIKELY",
+      "curated": true,
+      "parentStatus": "SUPPORTED",
+      "status": "SUPPORTED",
+      "recordCount": 2,
+      "nextStep": "A record that calls Phebe, wife of Lazarus Harris, by the surname Cary, or names her parents."
+    },
+    {
+      "id": "x-ezra-cary",
+      "name": "Ezra Cary",
+      "given": "Ezra",
+      "surname": "Cary",
+      "maiden": "",
+      "nickname": "",
+      "altNames": [
+        "Ezra Carey",
+        "Esra Cary"
+      ],
+      "sex": "M",
+      "isLiving": false,
+      "events": [
+        {
+          "type": "Birth",
+          "date": "1735",
+          "place": "Morris County, New Jersey (Cary Memorials 1874 p. 78)",
+          "confidence": "LIKELY",
+          "sourceIds": [
+            "s-cary-memorials-1874",
+            "s-sutton-shelby-1883"
+          ],
+          "status": "LEAD"
+        },
+        {
+          "type": "Military",
+          "date": "",
+          "place": "6th Class, Capt. James Craven's Company, 5th Battalion, Washington County, Pennsylvania militia (PA Archives 6th Ser. vol. 2, pp. 200-201)",
+          "confidence": "STRONG",
+          "sourceIds": [
+            "s-pa-arch-6s2-militia"
+          ],
+          "status": "SUPPORTED"
+        },
+        {
+          "type": "Residence",
+          "date": "1803",
+          "place": "Newton Twp, Washington Co., Ohio (\"Esra Cary\", enumeration of white males 21 and over)",
+          "confidence": "LIKELY",
+          "sourceIds": [
+            "s-washco-oh-1803-enum"
+          ],
+          "status": "LEAD"
+        },
+        {
+          "type": "Death",
+          "date": "1828",
+          "place": "Shelby County, Ohio, \"aged 93\" (Cary Memorials 1874 p. 78)",
+          "confidence": "LIKELY",
+          "sourceIds": [
+            "s-cary-memorials-1874",
+            "s-sutton-shelby-1883"
+          ],
+          "status": "LEAD"
+        }
+      ],
+      "parents": [],
+      "spouses": [
+        {
+          "id": "x-lydia-thompson",
+          "marriageDate": "",
+          "place": "",
+          "confidence": "LIKELY",
+          "status": "LEAD"
+        }
+      ],
+      "children": [
+        "x-phebe-harris"
+      ],
+      "notes": "Added 25 Dec 2026 as father of Phebe (Cary) Harris, at Todd's request.\nAll dates and places are from compiled sources: Cary Memorials (1874) p. 78 (born Morris County, N. J., 1735; married Lyda Thompson; to Western Pennsylvania 1777; thence to Marietta, Ohio; died Shelby County, Ohio, 1828, aged 93) and Sutton, History of Shelby County (1883) pp. 188-189, which follows the Memorials. Exact day dates given by the SAR patriot page are not entered.\nMilitary: Pennsylvania Archives, Sixth Series, vol. 2, pp. 200-201, 6th Class, Capt. James Craven's Company, 5th Battalion, Washington County militia.\n1803: \"Esra Cary\" in the Washington County, Ohio enumeration, Newton Township.\nDaughter Phebe: see her notes. The link is supported by circumstantial records and AncestryDNA ThruLines; formal proof report pending completion.",
+      "photos": [],
+      "confidence": "LIKELY",
+      "parentConfidence": "UNPROVEN",
+      "curated": true,
+      "parentStatus": null,
+      "status": "LEAD",
+      "recordCount": 1
+    },
+    {
+      "id": "x-lydia-thompson",
+      "name": "Lydia (Thompson) Cary",
+      "given": "Lydia",
+      "surname": "Cary",
+      "maiden": "Thompson",
+      "nickname": "",
+      "altNames": [
+        "Lyda Thompson"
+      ],
+      "sex": "F",
+      "isLiving": false,
+      "events": [],
+      "parents": [],
+      "spouses": [
+        {
+          "id": "x-ezra-cary",
+          "marriageDate": "",
+          "place": "",
+          "confidence": "LIKELY",
+          "status": "LEAD"
+        }
+      ],
+      "children": [
+        "x-phebe-harris"
+      ],
+      "notes": "Added 25 Dec 2026 as mother of Phebe (Cary) Harris, at Todd's request.\nNamed as Ezra Cary's wife (\"Lyda Thompson\") in Cary Memorials (1874) p. 78 and as Lydia Thompson in Sutton, History of Shelby County (1883) pp. 188-189. No verified birth or death date found in the research log, so none is entered. Tree dates (for example 1738 or 1747 to 1832) are unverified.\nDaughter Phebe: see her notes. The link is supported by circumstantial records and AncestryDNA ThruLines; formal proof report pending completion.",
+      "photos": [],
+      "confidence": "LIKELY",
+      "parentConfidence": "UNPROVEN",
+      "curated": true,
+      "parentStatus": null,
+      "status": "LEAD",
+      "recordCount": 0
     }
   ],
   "sources": [
@@ -40453,18 +40920,221 @@
       "citation": "Obituary of John B. Caskey, son of Jesse and Judy Caskey: born Dec. 28, 1863, died May 22nd 1924. \"April 1st 1898 he was married to Miss Mary Jane Harris.\" Children named: Essie, Lester and Mrs. Jessie Renner (Essie and Lester having preceded him in death). \"In 1895 he united with the United Brethren church of Prairie Chapel.\" \"The funeral services were conducted at Prairie Chapel by Rev S. J. Colgan\". Card of thanks signed \"MRS. JENNIE CASKEY and DAUGHTER JESSIE.\"",
       "url": "https://paulding.advantage-preservation.com/viewer/?fn=oakwood_news_usa_ohio_oakwood_19240529_english_1&i=t",
       "kind": "record"
+    },
+    {
+      "id": "s-ohco-deed-1800-lot74",
+      "title": "Ohio County, (West) Virginia, Deed Book IV, p. 422 - Lot No. 74, Elizabethtown, to Lazarus Harris, 24 Mar 1800",
+      "citation": "Ground-rent deed from Joseph & Elizabeth Tumlinson to Lazarus Harris (full name written out) for Lot No. 74 in Elizabethtown (flats of Grave Creek, now Moundsville), $8 + $1/yr. FamilySearch film 855588, DGS 008135207, images 507-509, read from the original. Also abstracted in Historical Collections of Moundsville, West Virginia (1947), p. 40, as \"L. Harris\", 24 Mar 1800, lot No. 74. Earliest verified record of Lazarus Harris.",
+      "url": "https://archive.org/details/historicalcollec00mars",
+      "kind": "record"
+    },
+    {
+      "id": "s-lewis-elizabethtown-1803",
+      "title": "Virgil A. Lewis, History of West Virginia (Philadelphia: Hubbard Brothers, 1889), p. 671 - Elizabethtown trustees",
+      "citation": "Elizabethtown \"was established by legislative enactment, January 18, 1803, with Joseph Biggs, Lazarus Harris, Jonathan Purdy, Jeremiah Woods and Jacob Wetzel, trustees.\"",
+      "url": "https://archive.org/details/historyofwestvir00lewi",
+      "kind": "index"
+    },
+    {
+      "id": "s-wheeling-repo-1808",
+      "title": "Wheeling Repository, 1808 - Lazarus Harris, Grave Creek",
+      "citation": "Advertisement dated \"Grave creek, Jan. 20th, 1808\" signed \"Lazarus Harris\" (issues 28 Jan, 4 Feb, 11 Feb 1808); list of letters at the Wheeling post office, 1 Apr 1808, includes \"Lazarus Harris, Esq.\" (issues 14, 21, 28 Apr 1808). Read on the page images.",
+      "url": "",
+      "kind": "record"
+    },
+    {
+      "id": "s-ohco-feebook-1810",
+      "title": "Ohio County, (West) Virginia, fee book, February 1810 - Lazarus Harris vs Joseph Tomlinson",
+      "citation": "DGS 008569505, image 228, pp. 377 and 380: \"Lazarus Harris vs Joseph Tomlinson\", fi. fa. issued Feb. 6th 1810; \"gave to Lazarus Harris.\" No wife or children named.",
+      "url": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-C3Q1-693T-2",
+      "kind": "record"
+    },
+    {
+      "id": "s-ohco-tax-1815",
+      "title": "Ohio County, (West) Virginia, Personal Property Tax Book, 1815 - Harris Lazarus",
+      "citation": "DGS 007856157, image 16: \"Harris Lazarus\", 1 white male over 16, 2 horses, 3 cattle, tax 51 cents. Shows Lazarus Harris alive and taxable in Ohio County in 1815.",
+      "url": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CS7S-MXTG",
+      "kind": "record"
+    },
+    {
+      "id": "s-ohco-vanseyer-1815",
+      "title": "Ohio County, (West) Virginia, estate appraisal of Abel Van Seyor, jurat signed by Lazarus Harris, 29 Apr 1815",
+      "citation": "Probate Estate Settlement Records 1806-1834, DGS 007637483 (film 857513), image 168, p. 267: \"Sworn to & Subscribed Before me this 29th day of April 1815. Lazarus Harris\"; returned to Court at May Term 1815. Last verified record of Lazarus Harris alive.",
+      "url": "https://www.familysearch.org/ark:/61903/3:1:3QS7-L9LJ-R1QQ",
+      "kind": "record"
+    },
+    {
+      "id": "s-ohco-lazarus-estate-1816",
+      "title": "Ohio County, (West) Virginia, Settlement Record Vol. 2, pp. 301-302 - appraisement of the estate of Lazares Haries decd, recorded Feb 1816",
+      "citation": "DGS 007637483, images 185-186: \"The Appraisement bill of the estate of Lazares Haries decd\"; total $633.30; appraisers Edward Dowler, Caleb Blackmore and Jonathan Purdy; margin: \"Feby. 1816 ordered to be recorded\". Estate index A-O, DGS 007618069, image 270, lists \"Harris, Lazares\", Settlement Record Vol. 2, p. 301. No widow, administrator or heirs named on the appraisement.",
+      "url": "https://www.familysearch.org/ark:/61903/3:1:3QS7-L9LJ-R17Q",
+      "kind": "record"
+    },
+    {
+      "id": "s-fag-lazarus-harris",
+      "title": "Find a Grave memorial 58180959 - Lazarus Harris, Sherrods Chapel Cemetery",
+      "citation": "Memorial gives death 15 Mar 1815, which conflicts with the 29 Apr 1815 jurat he signed. Shared stone with Phebe; the upper (Lazarus) part is unreadable in the only photo (2012). FamilySearch tree person G9CY-KN9.",
+      "url": "https://www.findagrave.com/memorial/58180959/lazarus-harris",
+      "kind": "index"
+    },
+    {
+      "id": "s-fag-phebe-harris",
+      "title": "Find a Grave memorial 58180961 - Phebe Cary Harris, Sherrods Chapel Cemetery",
+      "citation": "Memorial gives born 1771, died 4 Jun 1846, buried Sherrods Chapel Cemetery, Dresden; inscription transcribed \"w/o Lazarus\". The shared stone photo shows \"PHEBE\", a line that appears to read \"WIFE OF\", then \"JUNE 4\", \"1846\", \"Aged 76 Years\" (the 76 is not certain). FamilySearch tree person G6YZ-9DD.",
+      "url": "https://www.findagrave.com/memorial/58180961/phebe-harris",
+      "kind": "index"
+    },
+    {
+      "id": "s-cary-memorials-1874",
+      "title": "Samuel Fenton Cary, Cary Memorials (Cincinnati, 1874), No. 64, pp. 78-79; No. 119, pp. 129-130",
+      "citation": "Compiled genealogy, no source cited for the children. p. 78: \"Ezra Cary, son of Ezra, No. 30, b. in Morris county, N. J., 1735; m. Lyda Thompson, and removed to Western Pennsylvania in 1777; thence with the first settlers to Marietta, Ohio, and thence to Shelby county, Ohio, where he d. 1828, aged 93.\" p. 79: \"His children were: I. Phebe, b. 1771. m. Harris, d. in Coshocton, county, Ohio.\" The husband is given only as \"Harris\". pp. 129-130: Cephas, son of Ezra, went to Ohio in 1790, \"stopping for a time on the Ohio near Wheeling, Virginia\".",
+      "url": "https://archive.org/details/carymemorials00cary",
+      "kind": "index"
+    },
+    {
+      "id": "s-cary-plymouth-1911",
+      "title": "Seth Cooley Cary, John Cary the Plymouth Pilgrim (Boston, 1911), Section 64, p. 119",
+      "citation": "\"I. Phebe, b. 1771; m. Mr. Harris; d. in Coshocton County, Ohio.\" Preface p. 15 says the book builds on the 1874 Cary Memorials, so it is not an independent source for Phebe.",
+      "url": "https://archive.org/details/johncaryplymouth00incary",
+      "kind": "index"
+    },
+    {
+      "id": "s-sutton-shelby-1883",
+      "title": "R. Sutton, History of Shelby County, Ohio (1883), pp. 188-189, \"The Carey Family\"",
+      "citation": "Ezra Carey born Morris County, N. J., 1735; married Lydia Thompson; removed to Western Pennsylvania in 1777, thence to Western Virginia, thence to the territory of Ohio about 1795, Shelby County in 1810, where he died in 1828. Says its ancestry account comes from the Cary Memorials. Names no daughter.",
+      "url": "",
+      "kind": "index"
+    },
+    {
+      "id": "s-pa-arch-6s2-militia",
+      "title": "Pennsylvania Archives, Sixth Series, vol. 2 (1906), pp. 200-201 - class roll of Capt. James Craven's Company, 5th Battalion, Washington County militia",
+      "citation": "Ezra Cary in the 6th Class; Luther Cary in the 7th Class; Calvin Cary in the 8th Class; Benjamin Harris in the 2d Class of the same company. The roll states no relationship.",
+      "url": "https://archive.org/details/pennsylvaniaarch0002thom",
+      "kind": "record"
+    },
+    {
+      "id": "s-ohco-grantor-index-cary",
+      "title": "Ohio County, (West) Virginia, General Index to Deeds, Grantors - Cary/Carey",
+      "citation": "DGS 008219462, image 323, p. 445: no Ezra Cary grantor deed; early entries include Calvin Cary (1796 and 1800, Middle Island Creek and Grindstaff Run). Calvin is listed as a brother of Ezra in Cary Memorials p. 52. Circumstantial only.",
+      "url": "",
+      "kind": "index"
+    },
+    {
+      "id": "s-washco-oh-1803-enum",
+      "title": "Washington County, Ohio, 1803 enumeration of white males 21 and over - \"Esra Cary\", Newton Township",
+      "citation": "USGenWeb transcription (proofreader needed), Newton Township enumerated by Thomas Dowden: \"Esra Cary,\" p. 10 line 9 (index gives p. 9 line 10). No Harris adjacent.",
+      "url": "",
+      "kind": "index"
+    },
+    {
+      "id": "s-ancestrydna-thrulines",
+      "title": "AncestryDNA ThruLines - Steven D. Harris and Todd W. Harris kits (read 25 Dec 2026)",
+      "citation": "Steve Harris kit, Ezra Cary & Lydia Thompson ThruLines: 42 collateral matches across three other sons of Ezra (Ephraim 34, Rufus 5, Elias 3). Lazarus Harris ThruLines: 19 collateral matches across Charlotte (7), Simeon D (7) and Nelson (5). Todd's kit: Lazarus as Potential Ancestor above William, 11 paternal matches through Simeon D and 8 through Nelson. Genetic corroboration, not a record; formal proof report pending.",
+      "url": "",
+      "kind": "none"
+    },
+    {
+      "id": "s-eliza-hawkins-dc-1930",
+      "title": "Ohio death certificate - Eliza Hawkins, file no. 71703, died 15 Dec 1930, Delaware Twp, Delaware Co.",
+      "citation": "Ohio Deaths, 1908-1953. FamilySearch record https://www.familysearch.org/ark:/61903/1:1:X689-T22 (attached to FamilySearch tree person 995P-1L2); image https://www.familysearch.org/ark:/61903/3:1:S3HT-63G9-KNG (film image 440 of 2,732), read 25 Dec 2026. Eliza Hawkins, widowed, wife of Andrew Hawkins; born Oct 5, 1835, Delaware Co., Ohio; died Dec 15, 1930, Delaware Twp, Delaware Co., Ohio; buried Oller Cemetery, Dec 17, 1930. Father: Joseph Evans (birthplace unknown). Mother's maiden name: Rebecca Edelblute (birthplace Pa.). Informant: Joseph Evans, Delaware O. (her younger brother Joseph Clemeth Evans).",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:X689-T22",
+      "kind": "record"
+    },
+    {
+      "id": "s-jc-evans-dc-1931",
+      "title": "Ohio death certificate - Joseph C. Evans, died 11 Apr 1931, Liberty Twp, Delaware Co.",
+      "citation": "Ohio Deaths, 1908-1953. FamilySearch record https://www.familysearch.org/ark:/61903/1:1:XD1H-T3V; image https://www.familysearch.org/ark:/61903/3:1:S3HT-68GS-V5B (image 1947 of 3,541), read 25 Dec 2026. Reg. district 4507, file no. 52-A, reg. no. 3468. Joseph C. Evans, widowed, farmer; born Sept 16, 1843, Delaware Co., Ohio (the certificate says September, not the December on Find a Grave); died Apr 11, 1931, Liberty Twp, Delaware Co., Ohio; buried Oller Cemetery, Apr 14, 1931. Father: Joseph Evans (born Ohio). Mother's maiden name and birthplace: \"unknown\". Informant: Marian Evans, Delaware OH #8.",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:XD1H-T3V",
+      "kind": "record"
+    },
+    {
+      "id": "s-reb-admin-bond-1864",
+      "title": "Delaware Co., Ohio, administrator's bond, case 125 - estate of Rebecca Evans, 16 Nov 1864",
+      "citation": "Ancestry, Ohio, U.S., Wills and Probate Records, 1786-1998, collection 8801, record 13499955 (image 005439896_00402). William D. Dunlap (principal), Daniel C. Kelly and Mathias Smith bound for $600 as administrator of the estate of Rebecca Evans, late of Delaware County; filed 16 Nov 1864. Checked on Ancestry 25 Dec 2026.",
+      "url": "https://www.ancestry.com/search/collections/8801/records/13499955",
+      "kind": "record"
+    },
+    {
+      "id": "s-reb-probate-file-1400",
+      "title": "Delaware Co., Ohio, probate file, case 1400 - estate of Rebecca Evans, filed 16 Nov 1864",
+      "citation": "Ancestry, Ohio, U.S., Wills and Probate Records, 1786-1998, collection 8801, record 10209195 (images 005449416_01410-01417), recorded Vol. 3. Inventory sworn 21 Nov 1864 (appraisers Joseph A. Houghs, Wm Beal, J. W. Frost); sale account ($42.59, Dec 1864-Jan 1865) sworn 26 July 1866 by W. D. Dunlap, administrator, before Probate Judge T. W. Powell. The app already cites the FamilySearch sale bill as estate file no. 1399 (s-reb-estate-1399); the two file numbers are recorded as found and are not reconciled here. Checked on Ancestry 25 Dec 2026.",
+      "url": "https://www.ancestry.com/search/collections/8801/records/10209195",
+      "kind": "record"
+    },
+    {
+      "id": "s-1840-joseph-evans",
+      "title": "1840 U.S. Census - Joseph Evans, Delaware, Delaware Co., Ohio",
+      "citation": "Ancestry collection 8057, record 1693381 (roll 391, p. 228, FHL 0020163). Household: 1 male 30-39, 2 females under 5, 1 female 5-9, 1 female 30-39 (total 5). Checked on Ancestry 25 Dec 2026.",
+      "url": "https://www.ancestry.com/search/collections/8057/records/1693381",
+      "kind": "record"
+    },
+    {
+      "id": "s-1860-rebecca-evans",
+      "title": "1860 U.S. Census - Rebecca Evans household, Delaware Twp, Delaware Co., Ohio",
+      "citation": "Ancestry collection 7667, record 42970169 (roll M653_957, p. 15, dwelling/family 207). Rebecca 53 (birthplace written MA [sic]), real estate $1,200; Joseph 15 (Ohio). Checked on Ancestry 25 Dec 2026.",
+      "url": "https://www.ancestry.com/search/collections/7667/records/42970169",
+      "kind": "record"
+    },
+    {
+      "id": "s-1830-chas-eddlebute",
+      "title": "1830 U.S. Census - \"Chas Eddlebute\", McKean Twp, Licking Co., Ohio",
+      "citation": "Ancestry collection 8058, record 339542 (M19 roll 134, p. 479, FHL 0337945). Indexed \"Chas Eddlebute\" [Chas Edlebute]. Household: 1 male 50-59, 1 female 50-59, 8 younger household members (total 10). The ages fit Charles born about 1771-1780. The census does not state a connection to Rebecca of Delaware Co. Checked on Ancestry 25 Dec 2026.",
+      "url": "https://www.ancestry.com/search/collections/8058/records/339542",
+      "kind": "record"
+    },
+    {
+      "id": "s-marr-dunlap-susan-1855",
+      "title": "Marriage - William D. Dunlap and Susan Evans, Delaware Co., Ohio, 28 Jun 1855",
+      "citation": "Ancestry, Ohio, County Marriage Records, collection 61378, record 2010820; original image https://www.ancestry.com/imageviewer/collections/61378/images/TH-1-17962-53854-52, read 25 Dec 2026: \"William D. Dunlap and Susan Evans ... 28th day of June AD 1855\", returned and recorded Sept 14, 1855. The bride is Susan Evans, not Eliza Evans.",
+      "url": "https://www.ancestry.com/search/collections/61378/records/2010820",
+      "kind": "record"
+    },
+    {
+      "id": "s-marr-hawkins-eliza-1855",
+      "title": "Marriage - Eliza Evans and Andrew Hawkins, Delaware Co., Ohio, 12 Aug 1855",
+      "citation": "FamilySearch, Ohio, County Marriages, 1789-2016, record https://www.familysearch.org/ark:/61903/1:1:X8FM-Z22 (image 939K-BG9B-K6; FamilySearch tree person 995P-1L2). Eliza Evans married Andrew Hawkins on 12 August 1855 in Delaware Co., Ohio. Verified 25 Dec 2026.",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:X8FM-Z22",
+      "kind": "record"
+    },
+    {
+      "id": "s-marr-herring-catharine-1852",
+      "title": "Marriage - Catharine Evans and Francis Carter Herring, Delaware Co., Ohio, 28 Dec 1852",
+      "citation": "Delaware Co., Ohio marriage, 28 Dec 1852, Catharine Evans to Francis Carter Herring. Checked 25 Dec 2026 on FamilySearch tree person L521-NX6. She later appears in Iowa (1860) and Dakota Territory (1870); no Ohio death certificate (she died outside Ohio).",
+      "url": "",
+      "kind": "record"
+    },
+    {
+      "id": "s-marr-william-maria-1832",
+      "title": "Marriage - William Harris and Maria James, Muskingum Co., Ohio, 22 Mar 1832",
+      "citation": "Married 22 March 1832 in Muskingum Co., Ohio, by John Pitkin. FamilySearch https://www.familysearch.org/ark:/61903/1:1:2QHJ-1W6 (printed index image 3:1:939L-FZCX-9) and https://www.familysearch.org/ark:/61903/1:1:2QQR-B7F (handwritten return book 9392-1H9K-KD); Ancestry collection 61378, records 3584715 and 1851347. Verified 25 Dec 2026. Places William Harris in Muskingum Co. in 1832, alongside Simeon and Phebe Harris in the 1830 Muskingum Twp census.",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:2QHJ-1W6",
+      "kind": "record"
+    },
+    {
+      "id": "s-ancestrydna-evans-edelblute",
+      "title": "AncestryDNA - Todd W. Harris kit, Evans and Edelblute matches (read 25 Dec 2026)",
+      "citation": "Todd W. Harris kit, paternal side (Parent 2). 21 cM (1 segment) paternal match whose common ancestors are shown as Charles Edelblute (1778-1836) and Catharine Seibert, through Rebecca's sister Elizabeth Edleblute (1800-1890). 10 cM ThruLines collateral match through Eliza Evans (1835-1930), sister of Mary Maria Evans. 9 cM (1 segment) Edelblute match that shares a 114 cM paternal Harris cousin. Joseph Evans & Rebecca Edelblute ThruLines also show 17 matches via Mary Maria Evans. Genetic corroboration, not a record.",
+      "url": "",
+      "kind": "none"
+    },
+    {
+      "id": "s-lazarus-phebe-headstone-photo",
+      "title": "Shared headstone of Lazarus Harris and Phebe, his wife, Sherrods Chapel Cemetery, Muskingum Twp, Muskingum Co., Ohio - enhanced photo read 25 Dec 2026",
+      "citation": "Photo shared by Todd W Harris, enhanced close-up read directly 25 Dec 2026. Inscription: \"LAZARUS HARRIS / DIED / Mar 15, 1815. / Aged 48 Years. / PHEBE, / HIS WIFE DIED / June 4, 1846. / Aged 76 Years.\" The stone names Phebe as the wife of Lazarus Harris. Lazarus aged 48 years implies birth c. 1766-1767; Phebe aged 76 years implies birth c. 1769-1770. The 15 Mar 1815 death date predates the Feb 1816 Ohio County, Virginia estate appraisement, but conflicts with the magistrate jurat dated 29 Apr 1815 and signed \"Lazarus Harris\"; that conflict is unresolved.",
+      "url": "",
+      "kind": "record"
     }
   ],
   "research": [
     {
       "title": "Who were Mary Maria Evans Harris's parents?",
       "status": "Probable: Joseph & Rebecca (Edelblute) Evans",
-      "body": "PROBABLE (8 Dec 2026): Joseph & Rebecca (Edelblute) Evans of Delaware Co., OH. Joseph's 1854 estate (Delaware Co. probate case 394) set aside a year's support \"to the Widow Rebecca Evans and children under 15 yrs of age (Mary Maria & Joseph)\". Also, a \"Mary 9\" is in their 1850 household, Rebecca was born in Maryland (Mary told the 1900 census both parents were born in MD), and Joseph died in 1854 when Mary was 13, which may explain the \"adopted\" story. POSSIBLE: Robert R. & Margaret Evans, Newton Twp, Muskingum Co. - also had a \"Mary 9\" in 1850, and Mary later used their children's names, but both were Ohio-born. UNPROVEN: Benjamin Evans (b. 1781) appears only in unsourced trees. Still wanted: a record that names Mary as both Joseph's daughter and Thomas's wife; Rebecca's estate final account (1866) distribution; Delaware Gazette Dec 1930 / Apr 1931 funeral notices (DCGS request)."
+      "body": "PROBABLE (8 Dec 2026): Joseph & Rebecca (Edelblute) Evans of Delaware Co., OH. Joseph's 1854 estate (Delaware Co. probate case 394) set aside a year's support \"to the Widow Rebecca Evans and children under 15 yrs of age (Mary Maria & Joseph)\". Also, a \"Mary 9\" is in their 1850 household, Rebecca was born in Maryland (Mary told the 1900 census both parents were born in MD), and Joseph died in 1854 when Mary was 13, which may explain the \"adopted\" story. POSSIBLE: Robert R. & Margaret Evans, Newton Twp, Muskingum Co. - also had a \"Mary 9\" in 1850, and Mary later used their children's names, but both were Ohio-born. UNPROVEN: Benjamin Evans (b. 1781) appears only in unsourced trees. Still wanted: a record that names Mary as both Joseph's daughter and Thomas's wife; Rebecca's estate final account (1866) distribution; Delaware Gazette Dec 1930 / Apr 1931 funeral notices (DCGS request).\n25 Dec 2026: Primary records re-read or newly read. Joseph Evans's 1854 estate allowance (case 394, sworn 17 Nov 1854 by Rebecca Evans) names \"Mary Maria & Joseph\" as the children under 15. Eliza (Evans) Hawkins's 1930 Ohio death certificate (file no. 71703) names her father Joseph Evans and her mother Rebecca Edelblute (born Pa.); the informant was her brother Joseph Evans. Joseph C. Evans's 1931 death certificate names his father Joseph Evans; his mother is \"unknown\". Sibling marriages: Catharine Evans and Francis Carter Herring, 28 Dec 1852; Susan Evans and William D. Dunlap, 28 Jun 1855; Eliza Evans and Andrew Hawkins, 12 Aug 1855 (all Delaware Co.). Todd's AncestryDNA: 10 cM ThruLines match through Eliza, 21 cM paternal match through Elizabeth Edelblute (1800-1890), 9 cM Edelblute match sharing a 114 cM paternal Harris cousin. Still wanted: a record naming Mary as both Joseph's daughter and Thomas J. Harris's wife."
     },
     {
       "title": "Rebecca (Edelblute) Evans's parents",
       "status": "Lead: Charles & Catharine (Seibert) Edelblute (Probable)",
-      "body": "PROBABLE lead: Charles Edelblute (abt 1778 - 23 Oct 1836, Licking Co.) and Catharine (Seibert) Edelblute (abt 1778, Washington Co., Md. - 25 Jan 1863). A Licking Co. quit-claim deed recorded 3 Oct 1838, \"William Edelblute et al. to Catharine Edelblute\", was signed by several couples including \"Joseph Evans & Rebecca his wife\", which fits the heirs of Charles releasing land to his widow. No relationship is stated in the deed. Eliza (Evans) Hawkins's 1930 death record names her mother as \"Rebecca Edelblute\". Next: Charles's Licking Co. probate (1836-37) for an heirs list."
+      "body": "PROBABLE lead: Charles Edelblute (abt 1778 - 23 Oct 1836, Licking Co.) and Catharine (Seibert) Edelblute (abt 1778, Washington Co., Md. - 25 Jan 1863). A Licking Co. quit-claim deed recorded 3 Oct 1838, \"William Edelblute et al. to Catharine Edelblute\", was signed by several couples including \"Joseph Evans & Rebecca his wife\", which fits the heirs of Charles releasing land to his widow. No relationship is stated in the deed. Eliza (Evans) Hawkins's 1930 death record names her mother as \"Rebecca Edelblute\". Next: Charles's Licking Co. probate (1836-37) for an heirs list.\n25 Dec 2026: DNA-supported, primary probate still pending. Todd's kit has a 21 cM paternal match whose common ancestors are shown as Charles Edelblute and Catharine Seibert, through Rebecca's sister Elizabeth Edelblute (1800-1890), and a 9 cM Edelblute match sharing a 114 cM paternal Harris cousin. 1830 census: \"Chas Eddlebute\", McKean Twp, Licking Co. (Ancestry 8058/339542). Find a Grave: Charles 48687580 and Catharine 48687587, Liberty Cemetery, Liberty Twp, Licking Co. Charles's 1836 Licking Co. estate has not been found on Ancestry. Eliza's 1930 death certificate gives Rebecca's birthplace as Pennsylvania; the 1850 census gives Maryland."
     },
     {
       "title": "The family \"Native American\" story",
@@ -40483,8 +41153,8 @@
     },
     {
       "title": "Origins of William Harris and Maria A. \"Mariah\" (James) Harris",
-      "status": "Open",
-      "body": "Thomas's parents. Their birthplaces and parents are not documented beyond census entries."
+      "status": "Supported: Lazarus & Phebe (Cary) Harris as William's parents (DNA ThruLines; records pending)",
+      "body": "Thomas's parents. Their birthplaces and parents are not documented beyond census entries.\n25 Dec 2026: At Todd's request, Lazarus Harris and Phebe (Cary) Harris were added as William's parents, and Ezra Cary and Lydia Thompson as Phebe's parents. The William link is supported by AncestryDNA ThruLines, not yet by a record naming his parents. Phebe's link to Ezra Cary and Lydia Thompson is supported by circumstantial records (Cary Memorials 1874 pp. 78-79, 129-130; Calvin Cary deeds 1796 and 1800 in the Ohio County grantor index; 1803 Washington County, Ohio enumeration) and ThruLines (42 collateral matches on Steve Harris's kit); formal proof report pending completion.\n25 Dec 2026: William Harris and Maria James married 22 March 1832 in Muskingum Co., Ohio, by John Pitkin (FamilySearch 2QHJ-1W6 and 2QQR-B7F; Ancestry 61378/3584715)."
     },
     {
       "title": "Three infant deaths in Thomas & Mary's family",
@@ -40881,6 +41551,15 @@
         "p1619251476"
       ],
       "kind": "clipping"
+    },
+    {
+      "file": "photos/img41.jpg",
+      "caption": "Shared headstone of Lazarus Harris and Phebe, his wife, Sherrods Chapel Cemetery, Muskingum Twp, Muskingum Co., Ohio (enhanced close-up, photo shared by Todd, 25 Dec 2026). Inscription: \"LAZARUS HARRIS / DIED / Mar 15, 1815. / Aged 48 Years. / PHEBE, / HIS WIFE DIED / June 4, 1846. / Aged 76 Years.\"",
+      "people": [
+        "x-lazarus-harris",
+        "x-phebe-harris"
+      ],
+      "kind": "gravestone"
     }
   ]
 }
