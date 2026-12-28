@@ -39536,7 +39536,8 @@
           "sourceIds": [
             "s-ohco-vanseyer-1815",
             "s-ohco-lazarus-estate-1816",
-            "s-lazarus-phebe-headstone-photo"
+            "s-lazarus-phebe-headstone-photo",
+            "s-ohco-attorney-fee-ledger-1815"
           ],
           "status": "SUPPORTED"
         },
@@ -39560,6 +39561,16 @@
             "s-lazarus-phebe-headstone-photo"
           ],
           "status": "VERIFIED"
+        },
+        {
+          "type": "Y-DNA",
+          "date": "",
+          "place": "A male-line descendant tests as haplogroup R-Y48914 (FTDNA Discover). Does not name Lazarus's father.",
+          "confidence": "STRONG",
+          "sourceIds": [
+            "s-ftdna-discover-r-y48914"
+          ],
+          "status": "SUPPORTED"
         }
       ],
       "parents": [],
@@ -39575,7 +39586,7 @@
       "children": [
         "p1598080962"
       ],
-      "notes": "Added 25 Dec 2026 as father of William Harris (1801-1889), at Todd's request.\nBirth: no verified birth record found. Aged 48 years at death on the shared headstone implies birth c. 1766-1767.\nEarliest verified record: 24 Mar 1800, Lot No. 74, Elizabethtown (Grave Creek, now Moundsville), Ohio County, Virginia, Deed Book IV, p. 422.\nDeath: 15 Mar 1815, aged 48 years, as inscribed on the shared headstone with Phebe at Sherrods Chapel Cemetery (enhanced photo read 25 Dec 2026). This predates the Feb 1816 Ohio County, Virginia estate appraisement. Unresolved conflict: a magistrate jurat dated 29 Apr 1815 and signed \"Lazarus Harris\" (Abel Van Seyor estate appraisal) is later than the headstone date. A family timeline gives 1818, which is also unresolved.\nEstate appraisement, Ohio County Settlement Record Vol. 2, pp. 301-302, total $633.30, margin \"Feby. 1816 ordered to be recorded\". No widow, administrator or heirs named.\nWife Phebe: they share one stone at Sherrods Chapel Cemetery. The enhanced photo reads \"LAZARUS HARRIS / DIED / Mar 15, 1815. / Aged 48 Years.\" and \"PHEBE, / HIS WIFE DIED / June 4, 1846. / Aged 76 Years.\" The stone does not show the surname Cary.\nLink to William Harris: supported by AncestryDNA ThruLines (19 collateral matches on Steve Harris's kit across Charlotte, Simeon D and Nelson Harris; Lazarus shown as Potential Ancestor above William on Todd's kit). No contemporary record yet found that names William's parents. Not proven by records.\nFamilySearch tree G9CY-KN9. Find a Grave memorial 58180959.",
+      "notes": "Added 25 Dec 2026 as father of William Harris (1801-1889), at Todd's request.\nBirth: no verified birth record found. Aged 48 years at death on the shared headstone implies birth c. 1766-1767.\nEarliest verified record: 24 Mar 1800, Lot No. 74, Elizabethtown (Grave Creek, now Moundsville), Ohio County, Virginia, Deed Book IV, p. 422.\nDeath: 15 Mar 1815, aged 48 years, as inscribed on the shared headstone with Phebe at Sherrods Chapel Cemetery (enhanced photo read 25 Dec 2026). This predates the Feb 1816 Ohio County, Virginia estate appraisement. Unresolved conflict: a magistrate jurat dated 29 Apr 1815 and signed \"Lazarus Harris\" (Abel Van Seyor estate appraisal) is later than the headstone date. A family timeline gives 1818, which is also unresolved.\nEstate appraisement, Ohio County Settlement Record Vol. 2, pp. 301-302, total $633.30, margin \"Feby. 1816 ordered to be recorded\". No widow, administrator or heirs named.\nWife Phebe: they share one stone at Sherrods Chapel Cemetery. The enhanced photo reads \"LAZARUS HARRIS / DIED / Mar 15, 1815. / Aged 48 Years.\" and \"PHEBE, / HIS WIFE DIED / June 4, 1846. / Aged 76 Years.\" The stone does not show the surname Cary.\nLink to William Harris: supported by AncestryDNA ThruLines (19 collateral matches on Steve Harris's kit across Charlotte, Simeon D and Nelson Harris; Lazarus shown as Potential Ancestor above William on Todd's kit). No contemporary record yet found that names William's parents. Not proven by records.\nFamilySearch tree G9CY-KN9. Find a Grave memorial 58180959.\nOhio County, Virginia attorney fee ledger (FamilySearch image https://www.familysearch.org/ark:/61903/3:1:3QS7-89K4-CL7) reads \"Lazarus Harris Dr… suit you agt Robt Green which abated by your death\". The ledger shows a suit abated by his death in 1815, and his estate was appraised in February 1816.\nY-DNA: a male-line descendant of Lazarus Harris tests as haplogroup R-Y48914 (FTDNA Discover, https://discover.familytreedna.com/y-dna/R-Y48914/story), a branch dated by FTDNA to about 1250 CE, within R-L21 > DF13. This does not name Lazarus's father.",
       "photos": [
         "photos/img41.jpg"
       ],
@@ -39719,6 +39730,26 @@
             "s-sutton-shelby-1883"
           ],
           "status": "LEAD"
+        },
+        {
+          "type": "Research lead",
+          "date": "1749-1750",
+          "place": "An Ezra Cary witnessed the Thompson wills of Mendham, Morris Co., New Jersey. Which Ezra is not identified.",
+          "confidence": "POSSIBLE",
+          "sourceIds": [
+            "s-nj-wills-vol2-thompson"
+          ],
+          "status": "LEAD"
+        },
+        {
+          "type": "Research lead",
+          "date": "Aug 1767",
+          "place": "An Ezra Cary was elected to represent the Mendham Presbyterian congregation. Which Ezra is not identified.",
+          "confidence": "POSSIBLE",
+          "sourceIds": [
+            "s-njhs-mendham-session-1767"
+          ],
+          "status": "LEAD"
         }
       ],
       "parents": [],
@@ -39734,7 +39765,7 @@
       "children": [
         "x-phebe-harris"
       ],
-      "notes": "Added 25 Dec 2026 as father of Phebe (Cary) Harris, at Todd's request.\nAll dates and places are from compiled sources: Cary Memorials (1874) p. 78 (born Morris County, N. J., 1735; married Lyda Thompson; to Western Pennsylvania 1777; thence to Marietta, Ohio; died Shelby County, Ohio, 1828, aged 93) and Sutton, History of Shelby County (1883) pp. 188-189, which follows the Memorials. Exact day dates given by the SAR patriot page are not entered.\nMilitary: Pennsylvania Archives, Sixth Series, vol. 2, pp. 200-201, 6th Class, Capt. James Craven's Company, 5th Battalion, Washington County militia.\n1803: \"Esra Cary\" in the Washington County, Ohio enumeration, Newton Township.\nDaughter Phebe: see her notes. The link is supported by circumstantial records and AncestryDNA ThruLines; formal proof report pending completion.",
+      "notes": "Added 25 Dec 2026 as father of Phebe (Cary) Harris, at Todd's request.\nAll dates and places are from compiled sources: Cary Memorials (1874) p. 78 (born Morris County, N. J., 1735; married Lyda Thompson; to Western Pennsylvania 1777; thence to Marietta, Ohio; died Shelby County, Ohio, 1828, aged 93) and Sutton, History of Shelby County (1883) pp. 188-189, which follows the Memorials. Exact day dates given by the SAR patriot page are not entered.\nMilitary: Pennsylvania Archives, Sixth Series, vol. 2, pp. 200-201, 6th Class, Capt. James Craven's Company, 5th Battalion, Washington County militia.\n1803: \"Esra Cary\" in the Washington County, Ohio enumeration, Newton Township.\nDaughter Phebe: see her notes. The link is supported by circumstantial records and AncestryDNA ThruLines; formal proof report pending completion.\nCalendar of New Jersey Wills, Vol. II, 1730-1750, pp. 478-479 (https://archive.org/details/calendarofnewjer02newj): an Ezra Cary witnessed the 4 July 1749 will of Joseph Thompson of Mendham, Morris County, and the 9 June 1750 will of Stephen Thompson of Morris County, which names daughters Phebe and Lydia. Stephen's inventory debtors include \"Ezra Carey\". This does not identify which Ezra witnessed, does not say Lydia married Ezra, and does not prove Lydia's parentage.\nMendham Presbyterian session book, Proceedings of the New Jersey Historical Society, vol. 67, no. 2 (April 1949), p. 153 (https://archive.org/details/new-jersey-history_1949-04_67_2): in August 1767 Ezra Cary was among five men elected to represent the congregation. It does not identify which Ezra and names no wife or daughter.",
       "photos": [],
       "confidence": "LIKELY",
       "parentConfidence": "UNPROVEN",
@@ -39755,7 +39786,18 @@
       ],
       "sex": "F",
       "isLiving": false,
-      "events": [],
+      "events": [
+        {
+          "type": "Research lead",
+          "date": "9 Jun 1750",
+          "place": "Stephen Thompson's will, Morris Co., New Jersey, names daughters Phebe and Lydia. Not proven to be this Lydia.",
+          "confidence": "POSSIBLE",
+          "sourceIds": [
+            "s-nj-wills-vol2-thompson"
+          ],
+          "status": "LEAD"
+        }
+      ],
       "parents": [],
       "spouses": [
         {
@@ -39769,7 +39811,7 @@
       "children": [
         "x-phebe-harris"
       ],
-      "notes": "Added 25 Dec 2026 as mother of Phebe (Cary) Harris, at Todd's request.\nNamed as Ezra Cary's wife (\"Lyda Thompson\") in Cary Memorials (1874) p. 78 and as Lydia Thompson in Sutton, History of Shelby County (1883) pp. 188-189. No verified birth or death date found in the research log, so none is entered. Tree dates (for example 1738 or 1747 to 1832) are unverified.\nDaughter Phebe: see her notes. The link is supported by circumstantial records and AncestryDNA ThruLines; formal proof report pending completion.",
+      "notes": "Added 25 Dec 2026 as mother of Phebe (Cary) Harris, at Todd's request.\nNamed as Ezra Cary's wife (\"Lyda Thompson\") in Cary Memorials (1874) p. 78 and as Lydia Thompson in Sutton, History of Shelby County (1883) pp. 188-189. No verified birth or death date found in the research log, so none is entered. Tree dates (for example 1738 or 1747 to 1832) are unverified.\nDaughter Phebe: see her notes. The link is supported by circumstantial records and AncestryDNA ThruLines; formal proof report pending completion.\nCalendar of New Jersey Wills, Vol. II, 1730-1750, pp. 478-479 (https://archive.org/details/calendarofnewjer02newj): an Ezra Cary witnessed the 4 July 1749 will of Joseph Thompson of Mendham, Morris County, and the 9 June 1750 will of Stephen Thompson of Morris County, which names daughters Phebe and Lydia. Stephen's inventory debtors include \"Ezra Carey\". This does not identify which Ezra witnessed, does not say Lydia married Ezra, and does not prove Lydia's parentage.",
       "photos": [],
       "confidence": "LIKELY",
       "parentConfidence": "UNPROVEN",
@@ -41123,6 +41165,34 @@
       "citation": "Photo shared by Todd W Harris, enhanced close-up read directly 25 Dec 2026. Inscription: \"LAZARUS HARRIS / DIED / Mar 15, 1815. / Aged 48 Years. / PHEBE, / HIS WIFE DIED / June 4, 1846. / Aged 76 Years.\" The stone names Phebe as the wife of Lazarus Harris. Lazarus aged 48 years implies birth c. 1766-1767; Phebe aged 76 years implies birth c. 1769-1770. The 15 Mar 1815 death date predates the Feb 1816 Ohio County, Virginia estate appraisement, but conflicts with the magistrate jurat dated 29 Apr 1815 and signed \"Lazarus Harris\"; that conflict is unresolved.",
       "url": "",
       "kind": "record"
+    },
+    {
+      "id": "s-ohco-attorney-fee-ledger-1815",
+      "title": "Ohio County, (West) Virginia, attorney fee ledger, 1815 - Lazarus Harris, suit abated by his death",
+      "citation": "FamilySearch image. Entry reads \"Lazarus Harris Dr… suit you agt Robt Green which abated by your death\". The ledger shows a suit abated by his death in 1815, and his estate was appraised in February 1816.",
+      "url": "https://www.familysearch.org/ark:/61903/3:1:3QS7-89K4-CL7",
+      "kind": "record"
+    },
+    {
+      "id": "s-nj-wills-vol2-thompson",
+      "title": "Calendar of New Jersey Wills, Vol. II, 1730-1750, pp. 478-479 - Thompson wills of Mendham, Morris County, witnessed by an Ezra Cary",
+      "citation": "An Ezra Cary witnessed the 4 July 1749 will of Joseph Thompson of Mendham, Morris County, and the 9 June 1750 will of Stephen Thompson of Morris County, which names daughters Phebe and Lydia. Stephen's inventory debtors include \"Ezra Carey\". This does not identify which Ezra witnessed, does not say Lydia married Ezra, and does not prove Lydia's parentage.",
+      "url": "https://archive.org/details/calendarofnewjer02newj",
+      "kind": "index"
+    },
+    {
+      "id": "s-njhs-mendham-session-1767",
+      "title": "Proceedings of the New Jersey Historical Society, vol. 67, no. 2 (April 1949), p. 153 - The Old Mendham Presbyterian Session Book",
+      "citation": "In August 1767 Ezra Cary was among five men elected to represent the congregation. It does not identify which Ezra and names no wife or daughter.",
+      "url": "https://archive.org/details/new-jersey-history_1949-04_67_2",
+      "kind": "index"
+    },
+    {
+      "id": "s-ftdna-discover-r-y48914",
+      "title": "FamilyTreeDNA Discover, Y-DNA haplogroup R-Y48914 (checked 27 Dec 2026)",
+      "citation": "FTDNA dates the R-Y48914 branch to about 1250 CE; it sits within R-L21 > DF13. A male-line descendant of Lazarus Harris tests as R-Y48914. This does not name Lazarus's father.",
+      "url": "https://discover.familytreedna.com/y-dna/R-Y48914/story",
+      "kind": "none"
     }
   ],
   "research": [
