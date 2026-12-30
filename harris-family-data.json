@@ -102,9 +102,43 @@
           "place": "Henry Co., Ohio",
           "confidence": "PROVEN",
           "sourceIds": [
-            "s-family"
+            "s-family",
+            "s-lillian-memoir-1990",
+            "s-todd-2026-12-30"
           ],
-          "status": "LEAD"
+          "status": "VERIFIED"
+        },
+        {
+          "type": "Residence",
+          "date": "",
+          "place": "Pandora, Putnam Co., Ohio - lived here for decades and raised his children here",
+          "confidence": "STRONG",
+          "sourceIds": [
+            "s-todd-2026-12-30"
+          ],
+          "status": "SUPPORTED"
+        },
+        {
+          "type": "Death",
+          "date": "19 Jul 2012",
+          "place": "Nursing home, Perrysburg, Wood Co., Ohio (death place per Todd W Harris, nephew; Ohio death record gives only \"Ohio\")",
+          "confidence": "STRONG",
+          "sourceIds": [
+            "s-ohio-death-andrew-2012",
+            "s-todd-2026-12-30"
+          ],
+          "status": "SUPPORTED"
+        },
+        {
+          "type": "Burial",
+          "date": "",
+          "place": "Pleasant Ridge Cemetery, Pandora, Putnam Co., Ohio (cremated)",
+          "confidence": "STRONG",
+          "sourceIds": [
+            "s-fag-andrew-rosebrook",
+            "s-ohio-death-andrew-2012"
+          ],
+          "status": "SUPPORTED"
         }
       ],
       "parents": [
@@ -113,7 +147,7 @@
       ],
       "spouses": [],
       "children": [],
-      "notes": "Charlotte's brother (delayed birth certificate, 1943). His 2012 obituary names parents Anna (Hoops) and Emil Rosebrook.",
+      "notes": "Charlotte's brother (delayed birth certificate, 1943). His 2012 obituary names parents Anna (Hoops) and Emil Rosebrook.\n30 Dec 2026: Birth date per the Lillian Massmann family memoir (May 1990), confirmed by Todd W Harris.",
       "photos": [],
       "confidence": "STRONG",
       "parentConfidence": "STRONG",
@@ -201,11 +235,22 @@
         },
         {
           "type": "Marriage",
+          "date": "10 Mar 1918",
+          "place": "Henry Co., Ohio, to Emil Rosebrook",
+          "confidence": "PROVEN",
+          "sourceIds": [
+            "s-marr-emil-anna-1918"
+          ],
+          "status": "VERIFIED"
+        },
+        {
+          "type": "Marriage",
           "date": "26 Jul 1946",
           "place": "Deshler, Ohio, to Roma Steffen",
           "confidence": "PROVEN",
           "sourceIds": [
-            "s-marr-steffen"
+            "s-marr-steffen",
+            "s-marr-anna-roma-1946"
           ],
           "status": "VERIFIED"
         },
@@ -222,13 +267,14 @@
         {
           "type": "Burial",
           "date": "",
-          "place": "Peace Lutheran Church cemetery, Deshler, Ohio",
-          "confidence": "STRONG",
+          "place": "Peace Evangelical Lutheran Cemetery, Deshler, Ohio",
+          "confidence": "PROVEN",
           "sourceIds": [
             "s-family",
-            "s-todd-photos"
+            "s-todd-photos",
+            "s-fag-anna-156822773"
           ],
-          "status": "SUPPORTED"
+          "status": "VERIFIED"
         },
         {
           "type": "Residence",
@@ -316,9 +362,9 @@
         {
           "id": "p1620823468",
           "marriageDate": "10 Mar 1918",
-          "place": "Henry , OH",
-          "confidence": "STRONG",
-          "status": "SUPPORTED"
+          "place": "Henry Co., Ohio",
+          "confidence": "PROVEN",
+          "status": "VERIFIED"
         },
         {
           "id": "x-roma-steffen",
@@ -329,13 +375,13 @@
         }
       ],
       "children": [
-        "p1620516312",
-        "p1631986575",
         "x-ellen-rosebrook",
+        "p1620516312",
+        "p24676994374",
         "x-andrew-rosebrook",
-        "p24676994374"
+        "p1631986575"
       ],
-      "notes": "Todd's maternal grandmother. Stone: \"ANNA LOUISE ROSEBROOK STEFFEN / NOVEMBER 9, 1899 / JULY 26, 1992 / THE LORD IS MY SHEPHERD\". Her parents are not yet proven (Henry Hoops, naturalized 1889, is a possible relative).",
+      "notes": "Todd's maternal grandmother. Stone: \"ANNA LOUISE ROSEBROOK STEFFEN / NOVEMBER 9, 1899 / JULY 26, 1992 / THE LORD IS MY SHEPHERD\". Her parents are not yet proven (Henry Hoops, naturalized 1889, is a possible relative).\n30 Dec 2026: Her second husband, Roma Steffen, is written \"Steffan\" in the record of their marriage on 26 Jul 1946 in Henry Co., Ohio.",
       "photos": [
         "photos/img09.jpg",
         "photos/img10.jpg",
@@ -347,7 +393,7 @@
       "curated": true,
       "parentStatus": "TREE ONLY",
       "status": "SUPPORTED",
-      "recordCount": 3,
+      "recordCount": 5,
       "nextStep": "Anna Hoops's birth or church baptism record naming her parents."
     },
     {
@@ -491,13 +537,35 @@
           "status": "VERIFIED"
         },
         {
+          "type": "Marriage",
+          "date": "8 Sep 1901",
+          "place": "Paulding Co., Ohio, to Bing Burkepile; both of Melrose",
+          "confidence": "PROVEN",
+          "sourceIds": [
+            "s-marr-bing-bessie-1901"
+          ],
+          "status": "VERIFIED"
+        },
+        {
+          "type": "Marriage",
+          "date": "Nov 1945",
+          "place": "to Dallas Mackling (second marriage)",
+          "confidence": "PROVEN",
+          "sourceIds": [
+            "s-obit-bessie-1962"
+          ],
+          "status": "VERIFIED"
+        },
+        {
           "type": "Death",
           "date": "21 May 1962",
-          "place": "Defiance, Defiance Co., Ohio",
+          "place": "Defiance Hospital, Defiance Co., Ohio",
           "confidence": "PROVEN",
           "sourceIds": [
             "s-todd-photos",
-            "s-scw-steve"
+            "s-scw-steve",
+            "s-ohio-death-bessie-1962",
+            "s-obit-bessie-1962"
           ],
           "status": "VERIFIED"
         },
@@ -576,9 +644,9 @@
         {
           "id": "p1631959862",
           "marriageDate": "8 Sep 1901",
-          "place": "",
-          "confidence": "STRONG",
-          "status": "SUPPORTED"
+          "place": "Paulding Co., Ohio",
+          "confidence": "PROVEN",
+          "status": "VERIFIED"
         }
       ],
       "children": [
@@ -586,7 +654,7 @@
         "p1631976701",
         "p1631942028"
       ],
-      "notes": "Nellie's mother (death index: Bessie Gillette). Later married Dallas Mackling (d. 1947). Link to Charles A. Gillette upgraded LIKELY->STRONG (SUPPORTED): Steve's SCW application cites her marriage certificate (as Bessie M. Gillet) and the 1900 census, Brown Twp - not yet viewed by us, so not VERIFIED.",
+      "notes": "Nellie's mother (death index: Bessie Gillette). Later married Dallas Mackling (d. 1947). Link to Charles A. Gillette upgraded LIKELY->STRONG (SUPPORTED): Steve's SCW application cites her marriage certificate (as Bessie M. Gillet) and the 1900 census, Brown Twp - not yet viewed by us, so not VERIFIED.\n30 Dec 2026: CONFLICT (birthplace): the 1901 marriage record gives Defiance Co.; her obituary gives Auglaize Co. The recorded birthplace is left unchanged. Shared headstone with Bing: \"BURKEPILE / BING W. 1875-1935 / BESSIE M. 1883-1962\".",
       "photos": [
         "photos/img03.jpg"
       ],
@@ -595,7 +663,7 @@
       "curated": true,
       "parentStatus": "SUPPORTED",
       "status": "SUPPORTED",
-      "recordCount": 1
+      "recordCount": 3
     },
     {
       "id": "p1631959862",
@@ -615,46 +683,62 @@
         {
           "type": "Birth",
           "date": "29 Dec 1875",
-          "place": "Royal Oak, Paulding Co., Ohio",
+          "place": "Royal Oak (an old name for Newberg), Paulding Co., Ohio",
           "confidence": "PROVEN",
           "sourceIds": [
             "s-todd-photos",
-            "s-scw-steve"
+            "s-scw-steve",
+            "s-obit-bing-2"
           ],
           "status": "VERIFIED"
         },
         {
           "type": "Marriage",
           "date": "8 Sep 1901",
-          "place": "Paulding Co., Ohio",
-          "confidence": "STRONG",
+          "place": "Paulding Co., Ohio, to Bessie M. Gillett; both of Melrose",
+          "confidence": "PROVEN",
           "sourceIds": [
             "s-scw-steve",
-            "src-ancestry-tree"
+            "src-ancestry-tree",
+            "s-marr-bing-bessie-1901"
           ],
-          "status": "SUPPORTED"
+          "status": "VERIFIED"
+        },
+        {
+          "type": "Census",
+          "date": "1910",
+          "place": "Park Street, Brown Twp, Paulding Co., Ohio - with wife Bessie and children Lynn and Nellie",
+          "confidence": "PROVEN",
+          "sourceIds": [
+            "s-1910-bing"
+          ],
+          "status": "VERIFIED"
         },
         {
           "type": "Death",
           "date": "10 Jan 1935",
-          "place": "Melrose, Paulding Co., Ohio",
+          "place": "At home, Melrose, Paulding Co., Ohio",
           "confidence": "PROVEN",
           "sourceIds": [
             "s-todd-photos",
-            "s-scw-steve"
+            "s-scw-steve",
+            "s-obit-bing-1",
+            "s-obit-bing-2"
           ],
           "status": "VERIFIED"
         },
         {
           "type": "Burial",
           "date": "",
-          "place": "Little Auglaize Cemetery, Melrose, Ohio (per tree)",
-          "confidence": "LIKELY",
+          "place": "Little Auglaize Cemetery, Melrose, Ohio",
+          "confidence": "PROVEN",
           "sourceIds": [
             "s-todd-photos",
-            "src-ancestry-tree"
+            "src-ancestry-tree",
+            "s-obit-bing-1",
+            "s-fag-bing-bessie-headstone"
           ],
-          "status": "LEAD"
+          "status": "VERIFIED"
         },
         {
           "type": "Residence",
@@ -709,9 +793,9 @@
         {
           "id": "p1631956645",
           "marriageDate": "8 Sep 1901",
-          "place": "",
-          "confidence": "STRONG",
-          "status": "SUPPORTED"
+          "place": "Paulding Co., Ohio",
+          "confidence": "PROVEN",
+          "status": "VERIFIED"
         }
       ],
       "children": [
@@ -719,7 +803,7 @@
         "p1631976701",
         "p1631942028"
       ],
-      "notes": "Nellie's father (\"Bing\" Burkiepile of Melrose in the 1922 wedding notice; death index). Stone: BING W. 1875-1935 / BESSIE M. 1883-1962.",
+      "notes": "Nellie's father (\"Bing\" Burkiepile of Melrose in the 1922 wedding notice; death index). Stone: BING W. 1875-1935 / BESSIE M. 1883-1962.\n30 Dec 2026: The 1901 marriage record names his parents as Jacob Burkepile and Lina Mackling, and Bessie's as Charles A. Gillett and Julia E. Biglow. Shared headstone: \"BURKEPILE / BING W. 1875-1935 / BESSIE M. 1883-1962\".",
       "photos": [
         "photos/img03.jpg"
       ],
@@ -728,7 +812,7 @@
       "curated": true,
       "parentStatus": "TREE ONLY",
       "status": "SUPPORTED",
-      "recordCount": 1,
+      "recordCount": 5,
       "nextStep": "Bing & Bessie Burkepile in the 1900-1930 census; Bing's death certificate."
     },
     {
@@ -1933,19 +2017,22 @@
           "place": "",
           "confidence": "PROVEN",
           "sourceIds": [
-            "s-feehan-ellen"
+            "s-feehan-ellen",
+            "s-lillian-memoir-1990",
+            "s-todd-2026-12-30"
           ],
           "status": "VERIFIED"
         },
         {
           "type": "Death",
           "date": "14 Apr 2018",
-          "place": "Deshler, Ohio",
-          "confidence": "STRONG",
+          "place": "Deshler, Henry Co., Ohio",
+          "confidence": "PROVEN",
           "sourceIds": [
-            "s-feehan-ellen"
+            "s-feehan-ellen",
+            "s-ohio-death-ellen-2018"
           ],
-          "status": "SUPPORTED"
+          "status": "VERIFIED"
         }
       ],
       "parents": [
@@ -1954,7 +2041,7 @@
       ],
       "spouses": [],
       "children": [],
-      "notes": "Charlotte's sister; her obituary names sisters Lillian Massmann and Charlotte Harris and brothers Oren and Andrew.",
+      "notes": "Charlotte's sister; her obituary names sisters Lillian Massmann and Charlotte Harris and brothers Oren and Andrew.\n30 Dec 2026: Birth date per the Lillian Massmann family memoir (May 1990), confirmed by Todd W Harris. Ellen is the oldest child of Emil Rosebrook and Anna Louise Hoops.",
       "photos": [],
       "confidence": "STRONG",
       "parentConfidence": "STRONG",
@@ -1984,7 +2071,28 @@
           "confidence": "PROVEN",
           "sourceIds": [
             "s-todd-photos",
-            "s-hc-death-emil"
+            "s-hc-death-emil",
+            "s-emil-headstone-caption"
+          ],
+          "status": "VERIFIED"
+        },
+        {
+          "type": "Marriage",
+          "date": "10 Mar 1918",
+          "place": "Henry Co., Ohio, to Anna Hoops",
+          "confidence": "PROVEN",
+          "sourceIds": [
+            "s-marr-emil-anna-1918"
+          ],
+          "status": "VERIFIED"
+        },
+        {
+          "type": "Occupation",
+          "date": "1927",
+          "place": "Farmer (death certificate)",
+          "confidence": "PROVEN",
+          "sourceIds": [
+            "s-dc-emil-1927"
           ],
           "status": "VERIFIED"
         },
@@ -1995,18 +2103,23 @@
           "confidence": "PROVEN",
           "sourceIds": [
             "s-hc-death-emil",
-            "s-bc-charlotte"
+            "s-bc-charlotte",
+            "s-dc-emil-1927",
+            "s-emil-headstone-caption"
           ],
           "status": "VERIFIED"
         },
         {
           "type": "Burial",
-          "date": "",
+          "date": "2 Apr 1927",
           "place": "Peace Evangelical Lutheran Cemetery, Richfield Twp (near Deshler), sec 10 row 13",
           "confidence": "PROVEN",
           "sourceIds": [
             "s-hc-death-emil",
-            "s-todd-photos"
+            "s-todd-photos",
+            "s-dc-emil-1927",
+            "s-emil-headstone-caption",
+            "s-todd-2026-12-30"
           ],
           "status": "VERIFIED"
         },
@@ -2052,19 +2165,19 @@
         {
           "id": "p1620822712",
           "marriageDate": "10 Mar 1918",
-          "place": "Henry , OH",
-          "confidence": "STRONG",
-          "status": "SUPPORTED"
+          "place": "Henry Co., Ohio",
+          "confidence": "PROVEN",
+          "status": "VERIFIED"
         }
       ],
       "children": [
-        "p1620516312",
-        "p1631986575",
-        "p24676994374",
         "x-ellen-rosebrook",
-        "x-andrew-rosebrook"
+        "p1620516312",
+        "p24676994374",
+        "x-andrew-rosebrook",
+        "p1631986575"
       ],
-      "notes": "Charlotte's father; he died about five months before she was born. Farmer. Stone in German: \"GEB. 13. MAR. 1897 / GEST. 30. MAR. 1927 / DER HERR IST MEIN HIRTE\" (The Lord is my shepherd). Parents William Rosebrook and Dora Lulfs (death index).",
+      "notes": "Charlotte's father; he died about five months before she was born. Farmer. Stone in German: \"GEB. 13. MAR. 1897 / GEST. 30. MAR. 1927 / DER HERR IST MEIN HIRTE\" (The Lord is my shepherd). Parents William Rosebrook and Dora Lulfs (death index).\n30 Dec 2026: Headstone: \"GEB. 13. MAR. 1897 / GEST. 30. MAR. 1927 / DER HERR IST MEIN HIRTE\". Buried 2 Apr 1927 at Peace Lutheran Cemetery, Deshler, per his death certificate, the headstone photo caption, and Todd W Harris.",
       "photos": [
         "photos/img04.jpg",
         "photos/img05.jpg"
@@ -2074,7 +2187,7 @@
       "curated": true,
       "parentStatus": "TREE ONLY",
       "status": "SUPPORTED",
-      "recordCount": 2,
+      "recordCount": 5,
       "nextStep": "Emil Rosebrook birth/baptism record naming William Rosebrook and Dora Lulfs."
     },
     {
@@ -2248,18 +2361,20 @@
           "confidence": "PROVEN",
           "sourceIds": [
             "s-birth-everett",
-            "s-dc-everett"
+            "s-dc-everett",
+            "s-everett-wwii-draft-1942"
           ],
           "status": "VERIFIED"
         },
         {
           "type": "Marriage",
           "date": "18 Oct 1922",
-          "place": "to Nellie I. Burkiepile, by Rev. H. H. Ladd",
+          "place": "to Nellie I. Burkiepile, by Rev. H. H. Ladd; Paulding Co., Ohio",
           "confidence": "PROVEN",
           "sourceIds": [
             "s-wedding-1922",
-            "s-everett-obits"
+            "s-everett-obits",
+            "s-marr-everett-nellie-1922"
           ],
           "status": "VERIFIED"
         },
@@ -2280,6 +2395,26 @@
           "confidence": "PROVEN",
           "sourceIds": [
             "s-1940-deshler"
+          ],
+          "status": "VERIFIED"
+        },
+        {
+          "type": "Military",
+          "date": "16 Feb 1942",
+          "place": "Henry Co., Ohio - World War II draft registration",
+          "confidence": "PROVEN",
+          "sourceIds": [
+            "s-everett-wwii-draft-1942"
+          ],
+          "status": "VERIFIED"
+        },
+        {
+          "type": "Residence",
+          "date": "16 Feb 1942",
+          "place": "Deshler, Ohio (World War II draft registration)",
+          "confidence": "PROVEN",
+          "sourceIds": [
+            "s-everett-wwii-draft-1942"
           ],
           "status": "VERIFIED"
         },
@@ -2311,7 +2446,8 @@
           "confidence": "PROVEN",
           "sourceIds": [
             "s-dc-everett",
-            "s-hc-cem-harris"
+            "s-hc-cem-harris",
+            "s-fag-everett-141158201"
           ],
           "status": "VERIFIED"
         },
@@ -2379,7 +2515,7 @@
         {
           "id": "p1631976701",
           "marriageDate": "18 Oct 1922",
-          "place": "",
+          "place": "Paulding Co., Ohio",
           "confidence": "PROVEN",
           "status": "VERIFIED"
         }
@@ -2389,7 +2525,7 @@
         "p1631930971",
         "p1631987418"
       ],
-      "notes": "Todd's grandfather. Former member of the Deshler Board of Education; member of the Deshler EUB church (1953 obituaries).\nSurvivors in 1953: wife Nellie; daughter Mrs. Harold Franz; sons Keith (North Baltimore) and Dale (Deshler); sister Mrs. Grace Burkey; mother Mrs. Della Harris; five grandchildren.\nFamily story: Everett and his father Frank went to Zanesville about 1933-36 to protest something, possibly about an Indian burial ground. Unverified.",
+      "notes": "Todd's grandfather. Former member of the Deshler Board of Education; member of the Deshler EUB church (1953 obituaries).\nSurvivors in 1953: wife Nellie; daughter Mrs. Harold Franz; sons Keith (North Baltimore) and Dale (Deshler); sister Mrs. Grace Burkey; mother Mrs. Della Harris; five grandchildren.\nFamily story: Everett and his father Frank went to Zanesville about 1933-36 to protest something, possibly about an Indian burial ground. Unverified.\n30 Dec 2026: Birth is kept as 11 May 1902, per his World War II draft card. CONFLICT: the Ridenour Family book gives 11 Apr 1902 (source s-ridenour-everett). Death on 22 Aug 1953 is per his Ohio death certificate; occupation at death, electrician. Shared headstone with Nellie at Woodlawn Cemetery, Deshler, gives years only: \"NELLIE I. 1905-1975, EVERETT B. 1902-1953\".",
       "photos": [
         "photos/img12.jpg",
         "photos/img21.jpg",
@@ -2401,7 +2537,7 @@
       "curated": true,
       "parentStatus": "SUPPORTED",
       "status": "SUPPORTED",
-      "recordCount": 6
+      "recordCount": 9
     },
     {
       "id": "p1631929827",
@@ -2839,10 +2975,11 @@
         {
           "type": "Marriage",
           "date": "11 Sep 1898",
-          "place": "Paulding Co., Ohio, to Lucy D. Kraft",
+          "place": "Paulding Co., Ohio, to Lucy D. Kraft (license 10 Sep 1898, married 11 Sep 1898)",
           "confidence": "PROVEN",
           "sourceIds": [
-            "s-marr-1898"
+            "s-marr-1898",
+            "s-marr-frank-della-1898"
           ],
           "status": "VERIFIED"
         },
@@ -2887,13 +3024,36 @@
           "status": "VERIFIED"
         },
         {
-          "type": "Death",
-          "date": "7 Jul 1936",
-          "place": "Findlay, Hancock Co., Ohio",
+          "type": "Occupation",
+          "date": "1936",
+          "place": "Elevator manager; managed the McComb cooperative elevator at Hancock Station",
           "confidence": "PROVEN",
           "sourceIds": [
             "s-dc-frank",
+            "s-courier-frank-2002"
+          ],
+          "status": "VERIFIED"
+        },
+        {
+          "type": "Event",
+          "date": "4 Jul 1936",
+          "place": "Riverside Park, Findlay, Ohio - mortally injured at the Independence Day fireworks display when an aerial bomb failed to rise and exploded in the crowd",
+          "confidence": "PROVEN",
+          "sourceIds": [
+            "s-courier-frank-2002",
             "s-oakwood-1936"
+          ],
+          "status": "VERIFIED"
+        },
+        {
+          "type": "Death",
+          "date": "7 Jul 1936",
+          "place": "Home Hospital, Findlay, Hancock Co., Ohio",
+          "confidence": "PROVEN",
+          "sourceIds": [
+            "s-dc-frank",
+            "s-oakwood-1936",
+            "s-courier-frank-2002"
           ],
           "status": "VERIFIED"
         },
@@ -2928,18 +3088,19 @@
         "p1631977704",
         "p1631900730"
       ],
-      "notes": "Todd's great-grandfather. Elevator manager (1936). Called \"Curley\" in an 1898 Oakwood item about his quiet wedding.\nHe died after a Fourth of July fireworks accident at Findlay: an aerial bomb failed to explode in the air and went off in the crowd near him (Oakwood News, 9 Jul 1936).\nShared stone with Della at McComb Union: \"The Eternal God Is Our Refuge.\"",
+      "notes": "Todd's great-grandfather. Elevator manager (1936). Called \"Curley\" in an 1898 Oakwood item about his quiet wedding.\nHe died after a Fourth of July fireworks accident at Findlay: an aerial bomb failed to explode in the air and went off in the crowd near him (Oakwood News, 9 Jul 1936).\nShared stone with Della at McComb Union: \"The Eternal God Is Our Refuge.\"\n30 Dec 2026: Died 7 Jul 1936 at the Home Hospital, Findlay. He was mortally injured 4 Jul 1936 when an aerial bomb failed to rise and exploded in the crowd at the Independence Day fireworks display at Riverside Park, Findlay. His injuries were a compound fracture of the jaw, deep lacerations of the neck, and cuts to the face. At least 15 others were injured, and the city then banned fireworks (R.L. Heminger, The Courier, posted 26 Apr 2002; source s-courier-frank-2002).",
       "photos": [
         "photos/img06.jpg",
         "photos/img07.jpg",
-        "photos/img35.jpg"
+        "photos/img35.jpg",
+        "photos/img42.jpg"
       ],
       "confidence": "STRONG",
       "parentConfidence": "STRONG",
       "curated": true,
       "parentStatus": "SUPPORTED",
       "status": "SUPPORTED",
-      "recordCount": 10
+      "recordCount": 12
     },
     {
       "id": "x-john-a-burkey",
@@ -4615,6 +4776,26 @@
           "status": "VERIFIED"
         },
         {
+          "type": "Marriage",
+          "date": "11 Sep 1898",
+          "place": "Paulding Co., Ohio, to James Francis \"Frank\" Harris (license 10 Sep 1898)",
+          "confidence": "PROVEN",
+          "sourceIds": [
+            "s-marr-frank-della-1898"
+          ],
+          "status": "VERIFIED"
+        },
+        {
+          "type": "Census",
+          "date": "1930",
+          "place": "Pleasant Twp, Hancock Co., Ohio - with J Frank Harris",
+          "confidence": "PROVEN",
+          "sourceIds": [
+            "s-1930-della"
+          ],
+          "status": "VERIFIED"
+        },
+        {
           "type": "Death",
           "date": "29 Oct 1974",
           "place": "142 E. Elm St., Deshler, Ohio (age 92)",
@@ -4709,7 +4890,7 @@
       "curated": true,
       "parentStatus": "SUPPORTED",
       "status": "SUPPORTED",
-      "recordCount": 2
+      "recordCount": 4
     },
     {
       "id": "p1631946844",
@@ -5579,12 +5760,33 @@
         {
           "type": "Birth",
           "date": "18 Oct 1905",
-          "place": "Ohio",
+          "place": "Melrose, Ohio",
           "confidence": "PROVEN",
           "sourceIds": [
-            "s-hc-deaths-harr"
+            "s-hc-deaths-harr",
+            "s-nellie-delayed-birth"
           ],
-          "status": "SUPPORTED"
+          "status": "VERIFIED"
+        },
+        {
+          "type": "Census",
+          "date": "1910",
+          "place": "Park Street, Brown Twp, Paulding Co., Ohio - with parents Bing and Bessie and brother Lynn",
+          "confidence": "PROVEN",
+          "sourceIds": [
+            "s-1910-burkepile-nellie"
+          ],
+          "status": "VERIFIED"
+        },
+        {
+          "type": "Marriage",
+          "date": "18 Oct 1922",
+          "place": "Paulding Co., Ohio, to Everett Berwin Harris",
+          "confidence": "PROVEN",
+          "sourceIds": [
+            "s-marr-everett-nellie-1922"
+          ],
+          "status": "VERIFIED"
         },
         {
           "type": "Death",
@@ -5592,18 +5794,21 @@
           "place": "Deshler, Ohio (age 69, widowed)",
           "confidence": "PROVEN",
           "sourceIds": [
-            "s-hc-deaths-harr"
+            "s-hc-deaths-harr",
+            "s-dc-nellie-1975"
           ],
-          "status": "SUPPORTED"
+          "status": "VERIFIED"
         },
         {
           "type": "Burial",
-          "date": "",
+          "date": "24 Apr 1975",
           "place": "Woodlawn Cemetery, C-05-42, Deshler (with Everett B.)",
           "confidence": "PROVEN",
           "sourceIds": [
             "s-hc-cem-harris",
-            "s-todd-photos"
+            "s-todd-photos",
+            "s-dc-nellie-1975",
+            "s-fag-everett-141158201"
           ],
           "status": "VERIFIED"
         },
@@ -5671,7 +5876,7 @@
         {
           "id": "p1631977704",
           "marriageDate": "18 Oct 1922",
-          "place": "",
+          "place": "Paulding Co., Ohio",
           "confidence": "PROVEN",
           "status": "VERIFIED"
         }
@@ -5681,7 +5886,7 @@
         "p1631930971",
         "p1631987418"
       ],
-      "notes": "Todd's grandmother. Daughter of \"Bing\" Burkiepile of Melrose (1922 wedding notice); death index names father Bing Burkpile and mother Bessie Gillette. The Burkeys were originally Burkepile and changed the name (family).",
+      "notes": "Todd's grandmother. Daughter of \"Bing\" Burkiepile of Melrose (1922 wedding notice); death index names father Bing Burkpile and mother Bessie Gillette. The Burkeys were originally Burkepile and changed the name (family).\n30 Dec 2026: Shared headstone with Everett at Woodlawn Cemetery, Deshler, gives years only: \"NELLIE I. 1905-1975, EVERETT B. 1902-1953\".",
       "photos": [
         "photos/img12.jpg",
         "photos/img21.jpg"
@@ -5691,7 +5896,7 @@
       "curated": true,
       "parentStatus": "SUPPORTED",
       "status": "SUPPORTED",
-      "recordCount": 1
+      "recordCount": 5
     },
     {
       "id": "p24676994374",
@@ -6096,7 +6301,8 @@
           "place": "Deshler, Ohio, to Mrs. Anna L. Rosebrook",
           "confidence": "PROVEN",
           "sourceIds": [
-            "s-marr-steffen"
+            "s-marr-steffen",
+            "s-marr-anna-roma-1946"
           ],
           "status": "VERIFIED"
         },
@@ -6143,7 +6349,7 @@
       "curated": true,
       "parentStatus": null,
       "status": "SUPPORTED",
-      "recordCount": 2
+      "recordCount": 3
     },
     {
       "id": "p1629251655",
@@ -41210,6 +41416,195 @@
       "citation": "Delaware County, Ohio Deed Record vol. 49, pp. 301-302. FamilySearch DGS 008332034, images 803-804 (https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSTZ-MYXB and https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSTZ-MYYL). Thomas J. Harris and \"Mary M. Harris wife of said Thos. J. Harris\" of Delaware County quitclaimed for $125 \"all our title interest and estate legal and equitable\" in 50 acres in the Irish Section, R. 19, T. 4, S. 2, U.S.M., to Andrew Hawkins. The tract \"is the same land purchased by Joseph Evans of M. D. Pettibone & wife by deed executed Jany 16, 1840,\" recorded vol. 22, pp. 31-32. Signed and acknowledged 9 Apr 1863 before W. T. Watson, J.P. Witnesses W. T. Watson and Wm D. Dunlap. Received 9 Nov 1863, recorded 19 Nov 1863. The deed states no relationship to Joseph Evans.",
       "url": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSTZ-MYXB",
       "kind": "record"
+    },
+    {
+      "id": "s-everett-wwii-draft-1942",
+      "title": "WWII draft registration - Everett Berwin Harris, 16 Feb 1942",
+      "citation": "Ancestry, collection 2238, record 199751891. Registered 16 Feb 1942, Henry Co., Ohio; residence Deshler. Gives birth as 11 May 1902. Consulted 30 Dec 2026 for Ancestry tree 4248514, \"Harris Family Tree\".",
+      "url": "https://www.ancestry.com/search/collections/2238/records/199751891",
+      "kind": "record"
+    },
+    {
+      "id": "s-ridenour-everett",
+      "title": "Genealogy of the Ridenour Family - Everett B. Harris",
+      "citation": "Ancestry, U.S., Family History Books, collection 62282, record 4355010819. Gives the birth of Everet Bervin Harris as 11 Apr 1902. Consulted 30 Dec 2026 for Ancestry tree 4248514, \"Harris Family Tree\".",
+      "url": "https://www.ancestry.com/search/collections/62282/records/4355010819",
+      "kind": "index"
+    },
+    {
+      "id": "s-marr-everett-nellie-1922",
+      "title": "Marriage record - Everett Berwin Harris and Nellie I. Burkepile, 18 Oct 1922",
+      "citation": "Ancestry, Ohio, U.S., County Marriage Records, 1774-1993, collection 61378, record 2746196. Married 18 Oct 1922, Paulding Co., Ohio. Consulted 30 Dec 2026 for Ancestry tree 4248514, \"Harris Family Tree\".",
+      "url": "https://www.ancestry.com/search/collections/61378/records/2746196",
+      "kind": "record"
+    },
+    {
+      "id": "s-fag-everett-141158201",
+      "title": "Find a Grave - Everett Berwin Harris #141158201",
+      "citation": "Shared headstone with Nellie at Woodlawn Cemetery, Deshler. The stone gives years only: \"NELLIE I. 1905-1975, EVERETT B. 1902-1953\". Checked 30 Dec 2026.",
+      "url": "https://www.findagrave.com/memorial/141158201/everett-berwin-harris",
+      "kind": "record"
+    },
+    {
+      "id": "s-1910-burkepile-nellie",
+      "title": "1910 U.S. Census - Nellie Burkepile, Brown Twp, Paulding Co.",
+      "citation": "Ancestry, 1910 United States Federal Census, collection 7884, record 131337625. Park Street, Brown Twp, Paulding Co., Ohio; with her parents Bing and Bessie and her brother Lynn. Consulted 30 Dec 2026 for Ancestry tree 4248514, \"Harris Family Tree\".",
+      "url": "https://www.ancestry.com/search/collections/7884/records/131337625",
+      "kind": "record"
+    },
+    {
+      "id": "s-1910-bing",
+      "title": "1910 U.S. Census - Bing Burkepile household, Brown Twp, Paulding Co.",
+      "citation": "Ancestry, 1910 United States Federal Census, collection 7884, record 22354057. Park Street, Brown Twp, Paulding Co., Ohio; indexed as Bing Bukefile, with wife Bessie and children Lynn and Nellie. Consulted 30 Dec 2026 for Ancestry tree 4248514, \"Harris Family Tree\".",
+      "url": "https://www.ancestry.com/search/collections/7884/records/22354057",
+      "kind": "record"
+    },
+    {
+      "id": "s-nellie-delayed-birth",
+      "title": "Delayed birth registration - Nellie Irene Burkepile",
+      "citation": "Delayed birth registration: born 18 Oct 1905, Melrose, Ohio. Ancestry tree 4248514, \"Harris Family Tree\"; checked 30 Dec 2026.",
+      "url": "https://www.ancestry.com/family-tree/person/tree/4248514/person/-1631976701/facts",
+      "kind": "record"
+    },
+    {
+      "id": "s-dc-nellie-1975",
+      "title": "Ohio death certificate - Nellie Irene (Burkepile) Harris (1975)",
+      "citation": "Died 21 Apr 1975, Deshler, Ohio; buried 24 Apr 1975, Woodlawn Cemetery. Ancestry tree 4248514, \"Harris Family Tree\"; checked 30 Dec 2026.",
+      "url": "https://www.ancestry.com/family-tree/person/tree/4248514/person/-1631976701/facts",
+      "kind": "record"
+    },
+    {
+      "id": "s-emil-headstone-caption",
+      "title": "Headstone photo and caption - Emil Rosebrook, Peace Lutheran Cemetery",
+      "citation": "Headstone photo in Emil Rosebrook's gallery reads \"GEB. 13. MAR. 1897 / GEST. 30. MAR. 1927 / DER HERR IST MEIN HIRTE\". The caption gives Peace Lutheran Church cemetery, Deshler, Ohio. Ancestry tree 4248514, \"Harris Family Tree\"; checked 30 Dec 2026.",
+      "url": "https://www.ancestry.com/family-tree/person/tree/4248514/person/-1620823468/facts",
+      "kind": "record"
+    },
+    {
+      "id": "s-dc-emil-1927",
+      "title": "Ohio death certificate - Emil Rosebrook (1927)",
+      "citation": "Died 30 Mar 1927, Bartlow Twp, Henry Co., Ohio; farmer; buried 2 Apr 1927, Peace Lutheran Cemetery, Deshler. Ancestry tree 4248514, \"Harris Family Tree\"; checked 30 Dec 2026.",
+      "url": "https://www.ancestry.com/family-tree/person/tree/4248514/person/-1620823468/facts",
+      "kind": "record"
+    },
+    {
+      "id": "s-marr-emil-anna-1918",
+      "title": "Marriage record - Emil Rosebrook and Anna Hoops, 10 Mar 1918",
+      "citation": "Ancestry, Ohio, U.S., County Marriage Records, 1774-1993, collection 61378, record 2950424. Married 10 Mar 1918, Henry Co., Ohio. Consulted 30 Dec 2026 for Ancestry tree 4248514, \"Harris Family Tree\".",
+      "url": "https://www.ancestry.com/search/collections/61378/records/2950424",
+      "kind": "record"
+    },
+    {
+      "id": "s-marr-anna-roma-1946",
+      "title": "Marriage record - Anna Rosebrook and Roma Steffan, 26 Jul 1946",
+      "citation": "Ancestry, Ohio, U.S., County Marriage Records, 1774-1993, collection 61378, record 903385979. Anna's second marriage, to Roma Steffen (written \"Steffan\" in the record), 26 Jul 1946, Henry Co., Ohio. Consulted 30 Dec 2026 for Ancestry tree 4248514, \"Harris Family Tree\".",
+      "url": "https://www.ancestry.com/search/collections/61378/records/903385979",
+      "kind": "record"
+    },
+    {
+      "id": "s-fag-anna-156822773",
+      "title": "Find a Grave - Anna Louise (Hoops) Rosebrook Steffen #156822773",
+      "citation": "Burial: Peace Evangelical Lutheran Cemetery, Deshler. Checked 30 Dec 2026.",
+      "url": "https://www.findagrave.com/memorial/156822773",
+      "kind": "index"
+    },
+    {
+      "id": "s-todd-2026-12-30",
+      "title": "Family information from Todd W Harris, 30 Dec 2026",
+      "citation": "Emil Rosebrook is buried at Peace Lutheran Cemetery. Confirmed Ellen Marie Rosebrook and Andrew Henry Rosebrook as children of Emil Rosebrook and Anna Louise Hoops and confirmed their birth dates; Ellen is the oldest. Andrew died in Perrysburg, Wood Co., Ohio; he and his wife lived in Pandora for decades and raised their children there.",
+      "url": "",
+      "kind": "none"
+    },
+    {
+      "id": "s-lillian-memoir-1990",
+      "title": "Lillian Massmann family memoir, May 1990",
+      "citation": "Gives the births of Ellen Marie Rosebrook (2 Jul 1918) and Andrew Henry Rosebrook (22 Oct 1925), children of Emil Rosebrook and Anna Hoops. Confirmed by Todd W Harris on 30 Dec 2026. Ancestry tree 4248514, \"Harris Family Tree\"; checked 30 Dec 2026.",
+      "url": "https://www.ancestry.com/family-tree/person/tree/4248514/person/-1620823468/facts",
+      "kind": "index"
+    },
+    {
+      "id": "s-ohio-death-ellen-2018",
+      "title": "Ohio death record - Ellen Marie Rosebrook (2018)",
+      "citation": "Ancestry, Ohio, U.S., Death Records, collection 5763, record 9932132. Died 14 Apr 2018, Deshler, Henry Co., Ohio. Consulted 30 Dec 2026 for Ancestry tree 4248514, \"Harris Family Tree\".",
+      "url": "https://www.ancestry.com/search/collections/5763/records/9932132",
+      "kind": "index"
+    },
+    {
+      "id": "s-ohio-death-andrew-2012",
+      "title": "Ohio death record - Andrew Henry Rosebrook (2012)",
+      "citation": "Ancestry, Ohio, U.S., Death Records, collection 5763, record 9155203. Died 19 Jul 2012 in a nursing home; the record gives the place only as \"Ohio\". Cremated. Consulted 30 Dec 2026 for Ancestry tree 4248514, \"Harris Family Tree\".",
+      "url": "https://www.ancestry.com/search/collections/5763/records/9155203",
+      "kind": "index"
+    },
+    {
+      "id": "s-fag-andrew-rosebrook",
+      "title": "Find a Grave - Andrew Henry Rosebrook, Pleasant Ridge Cemetery",
+      "citation": "Burial: Pleasant Ridge Cemetery, Pandora, Putnam Co., Ohio. Checked 30 Dec 2026.",
+      "url": "",
+      "kind": "index"
+    },
+    {
+      "id": "s-courier-frank-2002",
+      "title": "R.L. Heminger, \"Riverside Park fireworks tragedy recalled,\" The Courier (Findlay), posted 26 Apr 2002",
+      "citation": "R.L. Heminger, \"Riverside Park fireworks tragedy recalled,\" The Courier (Findlay), posted 26 Apr 2002; reprint from Heminger's 1959-1974 series. Image in Frank Harris's gallery. Ancestry tree 4248514, \"Harris Family Tree\"; checked 30 Dec 2026. App image: photos/img42.jpg.",
+      "url": "",
+      "kind": "record"
+    },
+    {
+      "id": "s-marr-frank-della-1898",
+      "title": "Marriage record - James F. Harris and Lucy D. Kraft, 11 Sep 1898",
+      "citation": "Ancestry, Ohio, U.S., County Marriage Records, 1774-1993, collection 61378, record 2270987. License 10 Sep 1898; married 11 Sep 1898, Paulding Co., Ohio. Consulted 30 Dec 2026 for Ancestry tree 4248514, \"Harris Family Tree\".",
+      "url": "https://www.ancestry.com/search/collections/61378/records/2270987",
+      "kind": "record"
+    },
+    {
+      "id": "s-1930-della",
+      "title": "1930 U.S. Census - Lucy Della Harris, Pleasant Twp, Hancock Co.",
+      "citation": "Ancestry, 1930 United States Federal Census, collection 6224, record 71783172. Pleasant Twp, Hancock Co., Ohio; indexed as Lucy I Harris, with J Frank Harris. Consulted 30 Dec 2026 for Ancestry tree 4248514, \"Harris Family Tree\".",
+      "url": "https://www.ancestry.com/search/collections/6224/records/71783172",
+      "kind": "record"
+    },
+    {
+      "id": "s-marr-bing-bessie-1901",
+      "title": "Marriage record - Bing Burkepile and Bessie M. Gillett, 8 Sep 1901",
+      "citation": "Ancestry, Ohio, U.S., County Marriage Records, 1774-1993, collection 61378, record 2494650. Married 8 Sep 1901; both of Melrose. Names Bing's parents as Jacob Burkepile and Lina Mackling, and Bessie's as Charles A. Gillett and Julia E. Biglow. Gives Bessie's birthplace as Defiance Co. Consulted 30 Dec 2026 for Ancestry tree 4248514, \"Harris Family Tree\".",
+      "url": "https://www.ancestry.com/search/collections/61378/records/2494650",
+      "kind": "record"
+    },
+    {
+      "id": "s-obit-bing-1",
+      "title": "Bing Burkepile obituary (1935), shared story 1",
+      "citation": "Died 10 Jan 1935 at home in Melrose; buried at Melrose cemetery. Shared story. Ancestry tree 4248514, \"Harris Family Tree\"; checked 30 Dec 2026.",
+      "url": "https://www.ancestry.com/mediaui-viewer/tree/191347016/person/242481070329/media/4f0c0fec-fb5a-42d1-a944-ce7e40ac4fc2",
+      "kind": "record"
+    },
+    {
+      "id": "s-obit-bing-2",
+      "title": "Bing Burkepile obituary (1935), shared story 2",
+      "citation": "Born Royal Oak, Ohio, 29 Dec 1875; died Melrose, 10 Jan 1935. Royal Oak was an old name for Newberg, Paulding Co. Shared story. Ancestry tree 4248514, \"Harris Family Tree\"; checked 30 Dec 2026.",
+      "url": "https://www.ancestry.com/mediaui-viewer/tree/191347016/person/242481070329/media/83c1d61a-55ac-42cd-ae02-b9496f39c4db",
+      "kind": "record"
+    },
+    {
+      "id": "s-fag-bing-bessie-headstone",
+      "title": "Shared headstone photo - Bing W. and Bessie M. Burkepile",
+      "citation": "Headstone reads \"BURKEPILE / BING W. 1875-1935 / BESSIE M. 1883-1962\". Photo caption: Little Auglaize cemetery, Melrose. Ancestry tree 4248514, \"Harris Family Tree\"; checked 30 Dec 2026.",
+      "url": "https://www.ancestry.com/mediaui-viewer/tree/4215041/person/24452763900/media/fa9b010a-fe3e-4762-9d95-a7b572d3fdd3",
+      "kind": "record"
+    },
+    {
+      "id": "s-obit-bessie-1962",
+      "title": "Bessie (Gillette) Mackling obituary (1962)",
+      "citation": "Died 21 May 1962 at Defiance Hospital; born Auglaize Co.; married Dallas Mackling in Nov 1945. Shared story. Ancestry tree 4248514, \"Harris Family Tree\"; checked 30 Dec 2026.",
+      "url": "https://www.ancestry.com/mediaui-viewer/tree/191347016/person/242481070390/media/d220c48e-789c-4150-80bd-a4699d6f42e2",
+      "kind": "record"
+    },
+    {
+      "id": "s-ohio-death-bessie-1962",
+      "title": "Ohio death record - Bessie M. Mackling (1962)",
+      "citation": "Ancestry, Ohio, U.S., Death Records, collection 5763, record 2843917. Died 21 May 1962, Defiance Hospital, Defiance Co., Ohio. Consulted 30 Dec 2026 for Ancestry tree 4248514, \"Harris Family Tree\".",
+      "url": "https://www.ancestry.com/search/collections/5763/records/2843917",
+      "kind": "index"
     }
   ],
   "research": [
@@ -41647,6 +42042,14 @@
         "x-phebe-harris"
       ],
       "kind": "gravestone"
+    },
+    {
+      "file": "photos/img42.jpg",
+      "caption": "R.L. Heminger, \"Riverside Park fireworks tragedy recalled,\" The Courier (Findlay), posted 26 Apr 2002 - Frank Harris, injured in the Riverside Park fireworks, 4 Jul 1936",
+      "people": [
+        "p1631973288"
+      ],
+      "kind": "clipping"
     }
   ]
 }
