@@ -1205,11 +1205,12 @@
         {
           "type": "Burial",
           "date": "",
-          "place": "Little Auglaize Cemetery, Paulding Co., Ohio",
+          "place": "Little Auglaize Cemetery, Melrose, Paulding Co., Ohio",
           "confidence": "PROVEN",
           "sourceIds": [
             "s-todd-photos",
-            "s-scw-steve"
+            "s-scw-steve",
+            "s-gillette-shared-headstone"
           ],
           "status": "VERIFIED"
         },
@@ -1311,7 +1312,7 @@
         "p1599454069",
         "p1599454445"
       ],
-      "notes": "Stone: GILLETTE / JULIA E. 1862-1948 / CHARLES A. 1858-1934. Father of Bessie May. Son of Andrew A. Gillet and Lucy Ann Wheeler per Steve's SCW application (cites Andrew's D/C, 1860 census Marlboro Twp, JGF pp. 63, 66) - corrects the tree's \"Andrew and Laura\".",
+      "notes": "Stone: GILLETTE / JULIA E. 1862-1948 / CHARLES A. 1858-1934. Father of Bessie May. Son of Andrew A. Gillet and Lucy Ann Wheeler per Steve's SCW application (cites Andrew's D/C, 1860 census Marlboro Twp, JGF pp. 63, 66) - corrects the tree's \"Andrew and Laura\".\n30 Dec 2026: Shared headstone at Little Auglaize Cemetery, Melrose: \"CHARLES A. 1858-1934, JULIA E. 1862-1948\".",
       "photos": [
         "photos/img11.jpg"
       ],
@@ -1320,7 +1321,7 @@
       "curated": true,
       "parentStatus": "SUPPORTED",
       "status": "SUPPORTED",
-      "recordCount": 1,
+      "recordCount": 2,
       "nextStep": "Charles A. Gillette death certificate (names parents) and 1860 census Marlboro Twp."
     },
     {
@@ -1984,14 +1985,14 @@
       "spouses": [
         {
           "id": "p1631908126",
-          "marriageDate": "20 Dec 1906",
+          "marriageDate": "24 Dec 1906",
           "place": "Delaware Twp, Delaware Co., Ohio",
-          "confidence": "STRONG",
-          "status": "SUPPORTED"
+          "confidence": "PROVEN",
+          "status": "VERIFIED"
         }
       ],
       "children": [],
-      "notes": "Second wife of Thomas J. Harris (m. 1906); widow of Perry J. Jones (d. 1900). Her daughter Susie Holly was Thomas's stepdaughter.",
+      "notes": "Second wife of Thomas J. Harris (m. 1906); widow of Perry J. Jones (d. 1900). Her daughter Susie Holly was Thomas's stepdaughter.\n30 Dec 2026: Marriage to Thomas J. Harris: application sworn 20 Dec 1906; married 24 Dec 1906, Delaware Co., Ohio. The previously recorded marriage date, 20 Dec 1906, was the application date.",
       "photos": [],
       "confidence": "STRONG",
       "parentConfidence": "UNPROVEN",
@@ -3211,13 +3212,14 @@
       "events": [
         {
           "type": "Birth",
-          "date": "Feb 1842",
+          "date": "9 Feb 1842",
           "place": "Ohio",
-          "confidence": "LIKELY",
+          "confidence": "PROVEN",
           "sourceIds": [
-            "s-todd-photos"
+            "s-todd-photos",
+            "s-dc-john-kraft-1931"
           ],
-          "status": "LEAD"
+          "status": "VERIFIED"
         },
         {
           "type": "Military",
@@ -3255,11 +3257,12 @@
         {
           "type": "Death",
           "date": "16 Apr 1931",
-          "place": "Home and Hospital, Thursday evening at 9:15",
+          "place": "Findlay Home & Hospital, Findlay, Ohio (Thursday evening at 9:15)",
           "confidence": "PROVEN",
           "sourceIds": [
             "s-todd-photos",
-            "s-mccomb-1931-0423-obit"
+            "s-mccomb-1931-0423-obit",
+            "s-dc-john-kraft-1931"
           ],
           "status": "VERIFIED"
         },
@@ -3275,13 +3278,15 @@
         },
         {
           "type": "Burial",
-          "date": "",
-          "place": "Probably Sherman Cemetery (not confirmed)",
-          "confidence": "POSSIBLE",
+          "date": "20 Apr 1931",
+          "place": "Sherman Cemetery, Paulding Co., Ohio",
+          "confidence": "PROVEN",
           "sourceIds": [
-            "s-todd-photos"
+            "s-todd-photos",
+            "s-dc-john-kraft-1931",
+            "s-kraft-sherman-headstone"
           ],
-          "status": "LEAD"
+          "status": "VERIFIED"
         },
         {
           "type": "Residence",
@@ -3403,7 +3408,7 @@
         "p1629251655",
         "p1631965714"
       ],
-      "notes": "Della's father - STRONG (named on her 1974 death certificate). Stone: \"KRAFT / J. H. KRAFT / Co. B 68 O.V.I. / 1842-1931 / ELIZA C. HIS WIFE / 1848-1923\". Next lead: his Civil War pension file.\nMcComb Herald, 23 Apr 1931, p. 1, obituary \"Mr. John H. Kraft Passed Away At The Home And Hospital\": he \"passed away at the Home and Hospital Thursday evening at 9:15 o'clock\"; \"Before going to the hospital he spent several months at the home of his daughter, Mrs. Frank Harris, near McComb\"; funeral \"from ... the M. E. church at Oakwood ... Monday\". The paper is dated Thursday 23 Apr 1931, so that Thursday evening is 16 Apr and the Monday is 20 Apr 1931.\nMcComb Herald, 9 Apr 1931, p. 4: taken from the home of his daughter, Mrs. Frank Harris, at Hancock Station, to the Home and Hospital in Ellis Jones ambulance.\nMcComb Herald, 23 Apr 1931, p. 8: card of thanks signed \"Mr. and Mrs. Frank Harris. Hugh Kraft and family\".\nChurch: transferred earlier to the U. B. church at Prairie Chapel, later to the M. E. church at Oakwood.",
+      "notes": "Della's father - STRONG (named on her 1974 death certificate). Stone: \"KRAFT / J. H. KRAFT / Co. B 68 O.V.I. / 1842-1931 / ELIZA C. HIS WIFE / 1848-1923\". Next lead: his Civil War pension file.\nMcComb Herald, 23 Apr 1931, p. 1, obituary \"Mr. John H. Kraft Passed Away At The Home And Hospital\": he \"passed away at the Home and Hospital Thursday evening at 9:15 o'clock\"; \"Before going to the hospital he spent several months at the home of his daughter, Mrs. Frank Harris, near McComb\"; funeral \"from ... the M. E. church at Oakwood ... Monday\". The paper is dated Thursday 23 Apr 1931, so that Thursday evening is 16 Apr and the Monday is 20 Apr 1931.\nMcComb Herald, 9 Apr 1931, p. 4: taken from the home of his daughter, Mrs. Frank Harris, at Hancock Station, to the Home and Hospital in Ellis Jones ambulance.\nMcComb Herald, 23 Apr 1931, p. 8: card of thanks signed \"Mr. and Mrs. Frank Harris. Hugh Kraft and family\".\nChurch: transferred earlier to the U. B. church at Prairie Chapel, later to the M. E. church at Oakwood.\n30 Dec 2026: Birth 9 Feb 1842, death 16 Apr 1931 at the Findlay Home & Hospital, and burial 20 Apr 1931 are per his death certificate. The certificate records the burial place as Oakwood, Ohio; his headstone photo identifies Sherman Cemetery, Paulding Co.",
       "photos": [
         "photos/img02.jpg"
       ],
@@ -3412,7 +3417,7 @@
       "curated": true,
       "parentStatus": "TREE ONLY",
       "status": "SUPPORTED",
-      "recordCount": 3,
+      "recordCount": 5,
       "nextStep": "J. H. Kraft's Civil War pension file (Co. B, 68th OVI) - names wife and children."
     },
     {
@@ -3931,11 +3936,12 @@
         {
           "type": "Burial",
           "date": "",
-          "place": "Little Auglaize Cemetery, Paulding Co., Ohio",
+          "place": "Little Auglaize Cemetery, Melrose, Paulding Co., Ohio",
           "confidence": "PROVEN",
           "sourceIds": [
             "s-todd-photos",
-            "s-scw-steve"
+            "s-scw-steve",
+            "s-gillette-shared-headstone"
           ],
           "status": "VERIFIED"
         },
@@ -4004,7 +4010,7 @@
         "p1599454069",
         "p1599454445"
       ],
-      "notes": "",
+      "notes": "30 Dec 2026: Shared headstone at Little Auglaize Cemetery, Melrose: \"CHARLES A. 1858-1934, JULIA E. 1862-1948\".",
       "photos": [
         "photos/img11.jpg"
       ],
@@ -4013,7 +4019,7 @@
       "curated": true,
       "parentStatus": "TREE ONLY",
       "status": "SUPPORTED",
-      "recordCount": 1
+      "recordCount": 2
     },
     {
       "id": "p1631930971",
@@ -6636,13 +6642,14 @@
           "type": "Birth",
           "date": "17 Dec 1838",
           "place": "Ohio (1906 marriage: Muskingum Co.)",
-          "confidence": "STRONG",
+          "confidence": "PROVEN",
           "sourceIds": [
             "s-todd-photos",
             "s-fag-thomas",
-            "s-mi-death-1923"
+            "s-mi-death-1923",
+            "s-dc-thomas-harris-1923"
           ],
-          "status": "SUPPORTED"
+          "status": "VERIFIED"
         },
         {
           "type": "Census",
@@ -6696,25 +6703,28 @@
         },
         {
           "type": "Marriage",
-          "date": "20 Dec 1906",
-          "place": "Delaware Twp, Delaware Co., to Ellen (Murfield) Jones",
-          "confidence": "STRONG",
+          "date": "24 Dec 1906",
+          "place": "Delaware Twp, Delaware Co., to Ellen (Murfield) Jones (application sworn 20 Dec 1906; married 24 Dec 1906)",
+          "confidence": "PROVEN",
           "sourceIds": [
             "s-marr-1906",
-            "s-lytle-1908"
+            "s-lytle-1908",
+            "s-marr-thomas-ellen-1906"
           ],
-          "status": "SUPPORTED"
+          "status": "VERIFIED"
         },
         {
           "type": "Death",
           "date": "12 Jan 1923",
-          "place": "Michigan (index: Columbia Twp, Jackson Co. / Mount Pleasant, Isabella Co.)",
-          "confidence": "STRONG",
+          "place": "Clark Lake, Columbia Twp., Jackson Co., Michigan, at the home of his son J. W. Harris",
+          "confidence": "PROVEN",
           "sourceIds": [
             "s-mi-death-1923",
-            "s-todd-photos"
+            "s-todd-photos",
+            "s-dc-thomas-harris-1923",
+            "s-obit-thomas-harris-1923"
           ],
-          "status": "SUPPORTED"
+          "status": "VERIFIED"
         },
         {
           "type": "Probate",
@@ -6754,10 +6764,10 @@
         },
         {
           "id": "p1598080362",
-          "marriageDate": "20 Dec 1906",
+          "marriageDate": "24 Dec 1906",
           "place": "Delaware Twp, Delaware Co., Ohio",
-          "confidence": "STRONG",
-          "status": "SUPPORTED"
+          "confidence": "PROVEN",
+          "status": "VERIFIED"
         }
       ],
       "children": [
@@ -6769,7 +6779,7 @@
         "x-peter-harris",
         "x-ellen-harris"
       ],
-      "notes": "Todd's 2x great-grandfather. Brown Twp trustee 1895 (resigned by October). The \"Thomas J Harris ditch\" (1883) was named for his petition.\nBirth year conflicts: stone 1838; 1880 age 41 (~1839); 1900 census Dec 1840. The Ancestry tree's death \"1 Dec 1923\" is wrong.\nBy spring 1923 he was under a probate guardianship \"as an incompetent\" (guardian Wilford V. Kretzinger), who then administered his estate and sold 74.06 acres in Brown Twp.\nHe probably died at the home of his son J. W. Harris at Clarks Lake (Columbia Twp), Michigan - an inference, not proven.\nShared stone with Mary: \"Earthly home adieu adieu, earthly friends farewell to you; here I breathe my last good bye, Jesus calls me let me die.\"",
+      "notes": "Todd's 2x great-grandfather. Brown Twp trustee 1895 (resigned by October). The \"Thomas J Harris ditch\" (1883) was named for his petition.\nBirth year conflicts: stone 1838; 1880 age 41 (~1839); 1900 census Dec 1840. The Ancestry tree's death \"1 Dec 1923\" is wrong.\nBy spring 1923 he was under a probate guardianship \"as an incompetent\" (guardian Wilford V. Kretzinger), who then administered his estate and sold 74.06 acres in Brown Twp.\nHe died at the home of his son J. W. Harris at Clark Lake (Columbia Twp), Jackson Co., Michigan. His Michigan death certificate gives the place and county; his obituary gives the home of his son.\nShared stone with Mary: \"Earthly home adieu adieu, earthly friends farewell to you; here I breathe my last good bye, Jesus calls me let me die.\"\n30 Dec 2026: His Michigan death certificate names his parents as Wm Harris and Maria James; the 1906 marriage application names William Harris and Maria A. James. His second marriage to Ellen took place on 24 Dec 1906 in Delaware Co.; 20 Dec 1906, previously recorded as the marriage date, is the date the application was sworn.",
       "photos": [
         "photos/img01.jpg",
         "photos/img19.jpg",
@@ -6782,7 +6792,7 @@
       "curated": true,
       "parentStatus": "SUPPORTED",
       "status": "SUPPORTED",
-      "recordCount": 9,
+      "recordCount": 12,
       "nextStep": "Confirm death place/date: the 1923 Michigan death record image or Paulding Co. probate notices."
     },
     {
@@ -13372,6 +13382,16 @@
           "status": "TREE ONLY"
         },
         {
+          "type": "Marriage",
+          "date": "9 Apr 1891",
+          "place": "Fulton Co., Ohio, to Wilhelm 'William' Rosebrock (license No. 2157)",
+          "confidence": "PROVEN",
+          "sourceIds": [
+            "s-marr-rosebrock-lulfs-1891"
+          ],
+          "status": "VERIFIED"
+        },
+        {
           "type": "Death",
           "date": "March 5, 1956",
           "place": "Richfield, Henry, Ohio, United States",
@@ -13380,6 +13400,26 @@
             "src-ancestry-tree"
           ],
           "status": "TREE ONLY"
+        },
+        {
+          "type": "Burial",
+          "date": "",
+          "place": "Peace Evangelical Lutheran Church Cemetery, Deshler, Ohio",
+          "confidence": "STRONG",
+          "sourceIds": [
+            "s-fag-dora-bremer-134695621"
+          ],
+          "status": "SUPPORTED"
+        },
+        {
+          "type": "Marriage",
+          "date": "",
+          "place": "to Fred Bremer (second husband; marriage date not recorded)",
+          "confidence": "PROVEN",
+          "sourceIds": [
+            "s-1930-fred-dora-bremer"
+          ],
+          "status": "VERIFIED"
         }
       ],
       "parents": [
@@ -13389,10 +13429,10 @@
       "spouses": [
         {
           "id": "p1620817659",
-          "marriageDate": "4/9/1891",
-          "place": "Defiance, Ohio, United States",
-          "confidence": "UNPROVEN",
-          "status": "TREE ONLY"
+          "marriageDate": "9 Apr 1891",
+          "place": "Fulton Co., Ohio",
+          "confidence": "PROVEN",
+          "status": "VERIFIED"
         }
       ],
       "children": [
@@ -13403,13 +13443,13 @@
         "p632667852",
         "p632667850"
       ],
-      "notes": "",
+      "notes": "30 Dec 2026: Marriage on 9 Apr 1891 was in Fulton Co., Ohio, license No. 2157, per the original marriage record. The previously recorded place was Defiance Co.\n30 Dec 2026: Her second husband was Fred Bremer. The 1930 census lists Dora Bremer as the wife of Fred Bremer in Richfield Twp, Henry Co., Ohio.",
       "photos": [],
-      "confidence": "UNPROVEN",
+      "confidence": "STRONG",
       "parentConfidence": "UNPROVEN",
       "parentStatus": "TREE ONLY",
-      "status": "TREE ONLY",
-      "recordCount": 0,
+      "status": "SUPPORTED",
+      "recordCount": 2,
       "curated": false
     },
     {
@@ -20346,6 +20386,16 @@
           "status": "TREE ONLY"
         },
         {
+          "type": "Marriage",
+          "date": "17 Jan 1875",
+          "place": "Paulding Co., Ohio, to Malinda Mackling",
+          "confidence": "PROVEN",
+          "sourceIds": [
+            "s-marr-burkepile-machling-1875"
+          ],
+          "status": "VERIFIED"
+        },
+        {
           "type": "Death",
           "date": "June 13,1889",
           "place": "Paulding County Ohio",
@@ -20363,10 +20413,10 @@
       "spouses": [
         {
           "id": "p1631955064",
-          "marriageDate": "",
-          "place": "",
-          "confidence": "UNPROVEN",
-          "status": "TREE ONLY"
+          "marriageDate": "17 Jan 1875",
+          "place": "Paulding Co., Ohio",
+          "confidence": "PROVEN",
+          "status": "VERIFIED"
         }
       ],
       "children": [
@@ -20377,11 +20427,11 @@
       ],
       "notes": "",
       "photos": [],
-      "confidence": "UNPROVEN",
+      "confidence": "STRONG",
       "parentConfidence": "UNPROVEN",
       "parentStatus": "TREE ONLY",
-      "status": "TREE ONLY",
-      "recordCount": 0,
+      "status": "SUPPORTED",
+      "recordCount": 1,
       "curated": false
     },
     {
@@ -22241,14 +22291,36 @@
           "status": "TREE ONLY"
         },
         {
-          "type": "Death",
-          "date": "February 20, 1943",
-          "place": "Henry County, Ohio, USA",
-          "confidence": "UNPROVEN",
+          "type": "Marriage",
+          "date": "27 Feb 1890",
+          "place": "Defiance Co., Ohio, to Louisa Harris",
+          "confidence": "PROVEN",
           "sourceIds": [
-            "src-ancestry-tree"
+            "s-marr-hoops-harris-1890"
           ],
-          "status": "TREE ONLY"
+          "status": "VERIFIED"
+        },
+        {
+          "type": "Death",
+          "date": "11 Nov 1943",
+          "place": "Deshler, Ohio",
+          "confidence": "STRONG",
+          "sourceIds": [
+            "src-ancestry-tree",
+            "s-ohio-death-johann-hoops-1943"
+          ],
+          "status": "SUPPORTED"
+        },
+        {
+          "type": "Burial",
+          "date": "",
+          "place": "St. John's Lutheran Church Cemetery, Deshler, Ohio",
+          "confidence": "PROVEN",
+          "sourceIds": [
+            "s-hoops-shared-headstone",
+            "s-fag-johann-hoops-126603785"
+          ],
+          "status": "VERIFIED"
         }
       ],
       "parents": [
@@ -22258,10 +22330,10 @@
       "spouses": [
         {
           "id": "p1620821288",
-          "marriageDate": "February 20, 1890",
-          "place": "Defiance County, OH",
-          "confidence": "UNPROVEN",
-          "status": "TREE ONLY"
+          "marriageDate": "27 Feb 1890",
+          "place": "Defiance Co., Ohio",
+          "confidence": "PROVEN",
+          "status": "VERIFIED"
         }
       ],
       "children": [
@@ -22274,13 +22346,13 @@
         "p971160170",
         "p971160167"
       ],
-      "notes": "",
+      "notes": "30 Dec 2026: Previously recorded as died 20 Feb 1943; corrected to 11 Nov 1943, Deshler, per the Ohio death index. Previous marriage date 20 Feb 1890 corrected to 27 Feb 1890, Defiance Co., per the original marriage record.",
       "photos": [],
-      "confidence": "UNPROVEN",
+      "confidence": "STRONG",
       "parentConfidence": "UNPROVEN",
       "parentStatus": "TREE ONLY",
-      "status": "TREE ONLY",
-      "recordCount": 0,
+      "status": "SUPPORTED",
+      "recordCount": 2,
       "curated": false
     },
     {
@@ -27022,26 +27094,39 @@
           "status": "TREE ONLY"
         },
         {
+          "type": "Marriage",
+          "date": "27 Feb 1890",
+          "place": "Defiance Co., Ohio, to Henry Hoops",
+          "confidence": "PROVEN",
+          "sourceIds": [
+            "s-marr-hoops-harris-1890"
+          ],
+          "status": "VERIFIED"
+        },
+        {
           "type": "Death",
-          "date": "April 4, 1913",
-          "place": "Toledo, Lucas, Ohio, USA",
-          "confidence": "UNPROVEN",
+          "date": "14 Apr 1913",
+          "place": "Toledo, Lucas Co., Ohio",
+          "confidence": "STRONG",
           "sourceIds": [
             "src-ancestry-tree",
-            "gS_1073381171"
+            "gS_1073381171",
+            "s-ohio-death-louise-hoops-1913"
           ],
-          "status": "TREE ONLY"
+          "status": "SUPPORTED"
         },
         {
           "type": "Burial",
           "date": "",
-          "place": "Deshler, Henry County, Ohio, USA",
-          "confidence": "UNPROVEN",
+          "place": "St. John's Lutheran Church Cemetery, Deshler, Ohio",
+          "confidence": "PROVEN",
           "sourceIds": [
             "src-ancestry-tree",
-            "gS_1073381171"
+            "gS_1073381171",
+            "s-hoops-shared-headstone",
+            "s-fag-johann-hoops-126603785"
           ],
-          "status": "TREE ONLY"
+          "status": "VERIFIED"
         }
       ],
       "parents": [
@@ -27051,10 +27136,10 @@
       "spouses": [
         {
           "id": "p1620821248",
-          "marriageDate": "February 20, 1890",
-          "place": "Defiance County, OH",
-          "confidence": "UNPROVEN",
-          "status": "TREE ONLY"
+          "marriageDate": "27 Feb 1890",
+          "place": "Defiance Co., Ohio",
+          "confidence": "PROVEN",
+          "status": "VERIFIED"
         }
       ],
       "children": [
@@ -27067,13 +27152,13 @@
         "p971160170",
         "p971160167"
       ],
-      "notes": "",
+      "notes": "30 Dec 2026: Previously recorded as died 4 Apr 1913; corrected to 14 Apr 1913, Toledo, Lucas Co., per the Ohio death index (indexed as Lucy Hoops). Previous marriage date 20 Feb 1890 corrected to 27 Feb 1890, Defiance Co., per the original marriage record.",
       "photos": [],
-      "confidence": "UNPROVEN",
+      "confidence": "STRONG",
       "parentConfidence": "UNPROVEN",
       "parentStatus": "TREE ONLY",
-      "status": "TREE ONLY",
-      "recordCount": 0,
+      "status": "SUPPORTED",
+      "recordCount": 2,
       "curated": false
     },
     {
@@ -27528,6 +27613,16 @@
           "status": "TREE ONLY"
         },
         {
+          "type": "Marriage",
+          "date": "17 Jan 1875",
+          "place": "Paulding Co., Ohio, to Jacob Burkeypile",
+          "confidence": "PROVEN",
+          "sourceIds": [
+            "s-marr-burkepile-machling-1875"
+          ],
+          "status": "VERIFIED"
+        },
+        {
           "type": "Death",
           "date": "September 17, 1937",
           "place": "",
@@ -27545,10 +27640,10 @@
       "spouses": [
         {
           "id": "p1631955498",
-          "marriageDate": "",
-          "place": "",
-          "confidence": "UNPROVEN",
-          "status": "TREE ONLY"
+          "marriageDate": "17 Jan 1875",
+          "place": "Paulding Co., Ohio",
+          "confidence": "PROVEN",
+          "status": "VERIFIED"
         },
         {
           "id": "p1631953951",
@@ -27566,11 +27661,11 @@
       ],
       "notes": "",
       "photos": [],
-      "confidence": "UNPROVEN",
+      "confidence": "STRONG",
       "parentConfidence": "UNPROVEN",
       "parentStatus": "TREE ONLY",
-      "status": "TREE ONLY",
-      "recordCount": 0,
+      "status": "SUPPORTED",
+      "recordCount": 1,
       "curated": false
     },
     {
@@ -38133,6 +38228,16 @@
           "status": "TREE ONLY"
         },
         {
+          "type": "Marriage",
+          "date": "9 Apr 1891",
+          "place": "Fulton Co., Ohio, to Dora Lulfs (license No. 2157)",
+          "confidence": "PROVEN",
+          "sourceIds": [
+            "s-marr-rosebrock-lulfs-1891"
+          ],
+          "status": "VERIFIED"
+        },
+        {
           "type": "Death",
           "date": "7/3/1921",
           "place": "Bartlow, Henry, Ohio",
@@ -38150,10 +38255,10 @@
       "spouses": [
         {
           "id": "p1620817567",
-          "marriageDate": "4/9/1891",
-          "place": "Defiance, Ohio, United States",
-          "confidence": "UNPROVEN",
-          "status": "TREE ONLY"
+          "marriageDate": "9 Apr 1891",
+          "place": "Fulton Co., Ohio",
+          "confidence": "PROVEN",
+          "status": "VERIFIED"
         }
       ],
       "children": [
@@ -38164,13 +38269,13 @@
         "p632667852",
         "p632667850"
       ],
-      "notes": "",
+      "notes": "30 Dec 2026: Marriage on 9 Apr 1891 was in Fulton Co., Ohio, license No. 2157, per the original marriage record. The previously recorded place was Defiance Co.",
       "photos": [],
-      "confidence": "UNPROVEN",
+      "confidence": "STRONG",
       "parentConfidence": "UNPROVEN",
       "parentStatus": "TREE ONLY",
-      "status": "TREE ONLY",
-      "recordCount": 0,
+      "status": "SUPPORTED",
+      "recordCount": 1,
       "curated": false
     },
     {
@@ -39861,6 +39966,16 @@
             "s-lazarus-phebe-headstone-photo"
           ],
           "status": "VERIFIED"
+        },
+        {
+          "type": "Research lead",
+          "date": "",
+          "place": "Compiled DAR roster names Phebe among the children who came to Ohio with Ezra Cary",
+          "confidence": "LIKELY",
+          "sourceIds": [
+            "s-dar-ezra-cary-roster"
+          ],
+          "status": "LEAD"
         }
       ],
       "parents": [
@@ -39879,7 +39994,7 @@
       "children": [
         "p1598080962"
       ],
-      "notes": "Added 25 Dec 2026 as mother of William Harris (1801-1889), at Todd's request.\nBirth: abt 1771 is from Cary Memorials (1874) p. 79, an unsourced compiled genealogy that lists Phebe as daughter of Ezra Cary. Find a Grave also gives 1771. Aged 76 years at death on the shared headstone implies birth c. 1769-1770.\nDeath: 4 June 1846, aged 76 years, read on the shared stone at Sherrods Chapel Cemetery (enhanced photo read 25 Dec 2026: \"PHEBE, / HIS WIFE DIED / June 4, 1846. / Aged 76 Years.\"). The Cary books and Find a Grave say she died in Coshocton County, Ohio; no Coshocton death or estate record found.\nWife of Lazarus: the stone reads \"PHEBE, / HIS WIFE DIED\", directly below the Lazarus Harris inscription, so it names her as the wife of Lazarus Harris. The stone does not show the surname Cary.\nParents Ezra Cary & Lydia Thompson: SUPPORTED by circumstantial records, not proven by a record that names her parents. Circumstantial records: Cary Memorials (1874) pp. 78-79 and 129-130 (Phebe listed first among Ezra's children, \"m. Harris\"; Cephas's stop near Wheeling); Ohio County, (W)VA grantor index, Calvin Cary (Ezra's brother) deeds 1796 and 1800; 1803 Washington County, Ohio enumeration, \"Esra Cary\", Newton Township. AncestryDNA ThruLines on Steve Harris's kit: 42 collateral matches across three other sons of Ezra (Ephraim 34, Rufus 5, Elias 3). Formal proof report pending completion. No primary record found that calls the Phebe who married Lazarus by the surname Cary.\nFamilySearch tree G6YZ-9DD. Find a Grave memorial 58180961.",
+      "notes": "Added 25 Dec 2026 as mother of William Harris (1801-1889), at Todd's request.\nBirth: abt 1771 is from Cary Memorials (1874) p. 79, an unsourced compiled genealogy that lists Phebe as daughter of Ezra Cary. Find a Grave also gives 1771. Aged 76 years at death on the shared headstone implies birth c. 1769-1770.\nDeath: 4 June 1846, aged 76 years, read on the shared stone at Sherrods Chapel Cemetery (enhanced photo read 25 Dec 2026: \"PHEBE, / HIS WIFE DIED / June 4, 1846. / Aged 76 Years.\"). The Cary books and Find a Grave say she died in Coshocton County, Ohio; no Coshocton death or estate record found.\nWife of Lazarus: the stone reads \"PHEBE, / HIS WIFE DIED\", directly below the Lazarus Harris inscription, so it names her as the wife of Lazarus Harris. The stone does not show the surname Cary.\nParents Ezra Cary & Lydia Thompson: SUPPORTED by circumstantial records, not proven by a record that names her parents. Circumstantial records: Cary Memorials (1874) pp. 78-79 and 129-130 (Phebe listed first among Ezra's children, \"m. Harris\"; Cephas's stop near Wheeling); Ohio County, (W)VA grantor index, Calvin Cary (Ezra's brother) deeds 1796 and 1800; 1803 Washington County, Ohio enumeration, \"Esra Cary\", Newton Township. AncestryDNA ThruLines on Steve Harris's kit: 42 collateral matches across three other sons of Ezra (Ephraim 34, Rufus 5, Elias 3). Formal proof report pending completion. No primary record found that calls the Phebe who married Lazarus by the surname Cary.\nFamilySearch tree G6YZ-9DD. Find a Grave memorial 58180961.\n30 Dec 2026: The compiled DAR roster, Vol. II, p. 390 (contributed by family), names \"Children who came to O with him: Phebe; Rufus; and Cephas\" and records Ezra Cary's marriage to Lydia Thompson in 1771.",
       "photos": [
         "photos/img41.jpg"
       ],
@@ -39919,12 +40034,12 @@
         {
           "type": "Military",
           "date": "",
-          "place": "6th Class, Capt. James Craven's Company, 5th Battalion, Washington County, Pennsylvania militia (PA Archives 6th Ser. vol. 2, pp. 200-201)",
-          "confidence": "STRONG",
+          "place": "Revolutionary War militia service: private, 6th Class, Capt. James Craven's Company, 5th Battalion, Washington Co., Pennsylvania militia (undated roll; PA Archives, 6th Ser., Vol. II, 1906, pp. 200-201)",
+          "confidence": "PROVEN",
           "sourceIds": [
             "s-pa-arch-6s2-militia"
           ],
-          "status": "SUPPORTED"
+          "status": "VERIFIED"
         },
         {
           "type": "Residence",
@@ -39933,6 +40048,16 @@
           "confidence": "LIKELY",
           "sourceIds": [
             "s-washco-oh-1803-enum"
+          ],
+          "status": "LEAD"
+        },
+        {
+          "type": "Marriage",
+          "date": "1771",
+          "place": "to Lydia Thompson (DAR compiled roster)",
+          "confidence": "LIKELY",
+          "sourceIds": [
+            "s-dar-ezra-cary-roster"
           ],
           "status": "LEAD"
         },
@@ -39966,6 +40091,16 @@
             "s-njhs-mendham-session-1767"
           ],
           "status": "LEAD"
+        },
+        {
+          "type": "Research lead",
+          "date": "",
+          "place": "Compiled DAR roster names Phebe, Rufus, and Cephas among the children who came to Ohio with Ezra Cary",
+          "confidence": "LIKELY",
+          "sourceIds": [
+            "s-dar-ezra-cary-roster"
+          ],
+          "status": "LEAD"
         }
       ],
       "parents": [],
@@ -39981,7 +40116,7 @@
       "children": [
         "x-phebe-harris"
       ],
-      "notes": "Added 25 Dec 2026 as father of Phebe (Cary) Harris, at Todd's request.\nAll dates and places are from compiled sources: Cary Memorials (1874) p. 78 (born Morris County, N. J., 1735; married Lyda Thompson; to Western Pennsylvania 1777; thence to Marietta, Ohio; died Shelby County, Ohio, 1828, aged 93) and Sutton, History of Shelby County (1883) pp. 188-189, which follows the Memorials. Exact day dates given by the SAR patriot page are not entered.\nMilitary: Pennsylvania Archives, Sixth Series, vol. 2, pp. 200-201, 6th Class, Capt. James Craven's Company, 5th Battalion, Washington County militia.\n1803: \"Esra Cary\" in the Washington County, Ohio enumeration, Newton Township.\nDaughter Phebe: see her notes. The link is supported by circumstantial records and AncestryDNA ThruLines; formal proof report pending completion.\nCalendar of New Jersey Wills, Vol. II, 1730-1750, pp. 478-479 (https://archive.org/details/calendarofnewjer02newj): an Ezra Cary witnessed the 4 July 1749 will of Joseph Thompson of Mendham, Morris County, and the 9 June 1750 will of Stephen Thompson of Morris County, which names daughters Phebe and Lydia. Stephen's inventory debtors include \"Ezra Carey\". This does not identify which Ezra witnessed, does not say Lydia married Ezra, and does not prove Lydia's parentage.\nMendham Presbyterian session book, Proceedings of the New Jersey Historical Society, vol. 67, no. 2 (April 1949), p. 153 (https://archive.org/details/new-jersey-history_1949-04_67_2): in August 1767 Ezra Cary was among five men elected to represent the congregation. It does not identify which Ezra and names no wife or daughter.",
+      "notes": "Added 25 Dec 2026 as father of Phebe (Cary) Harris, at Todd's request.\nAll dates and places are from compiled sources: Cary Memorials (1874) p. 78 (born Morris County, N. J., 1735; married Lyda Thompson; to Western Pennsylvania 1777; thence to Marietta, Ohio; died Shelby County, Ohio, 1828, aged 93) and Sutton, History of Shelby County (1883) pp. 188-189, which follows the Memorials. Exact day dates given by the SAR patriot page are not entered.\nMilitary: Pennsylvania Archives, Sixth Series, vol. 2, pp. 200-201, 6th Class, Capt. James Craven's Company, 5th Battalion, Washington County militia.\n1803: \"Esra Cary\" in the Washington County, Ohio enumeration, Newton Township.\nDaughter Phebe: see her notes. The link is supported by circumstantial records and AncestryDNA ThruLines; formal proof report pending completion.\nCalendar of New Jersey Wills, Vol. II, 1730-1750, pp. 478-479 (https://archive.org/details/calendarofnewjer02newj): an Ezra Cary witnessed the 4 July 1749 will of Joseph Thompson of Mendham, Morris County, and the 9 June 1750 will of Stephen Thompson of Morris County, which names daughters Phebe and Lydia. Stephen's inventory debtors include \"Ezra Carey\". This does not identify which Ezra witnessed, does not say Lydia married Ezra, and does not prove Lydia's parentage.\nMendham Presbyterian session book, Proceedings of the New Jersey Historical Society, vol. 67, no. 2 (April 1949), p. 153 (https://archive.org/details/new-jersey-history_1949-04_67_2): in August 1767 Ezra Cary was among five men elected to represent the congregation. It does not identify which Ezra and names no wife or daughter.\n30 Dec 2026: The Pennsylvania Archives militia roll and the DAR roster excerpt were contributed by family. The militia roll is undated and lists Ezra Cary as a private in the 6th Class and Calvin Cary in the 8th Class. The DAR roster is a compiled source; it gives Ezra's death year as 1828, which conflicts with the 1830 census and the 1836 deed.",
       "photos": [],
       "confidence": "LIKELY",
       "parentConfidence": "UNPROVEN",
@@ -41266,7 +41401,7 @@
     {
       "id": "s-pa-arch-6s2-militia",
       "title": "Pennsylvania Archives, Sixth Series, vol. 2 (1906), pp. 200-201 - class roll of Capt. James Craven's Company, 5th Battalion, Washington County militia",
-      "citation": "Ezra Cary in the 6th Class; Luther Cary in the 7th Class; Calvin Cary in the 8th Class; Benjamin Harris in the 2d Class of the same company. The roll states no relationship.",
+      "citation": "Ezra Cary in the 6th Class; Luther Cary in the 7th Class; Calvin Cary in the 8th Class; Benjamin Harris in the 2d Class of the same company. The roll states no relationship. The roll is undated. Ezra Cary is listed as a private in the 6th Class; Calvin Cary in the 8th Class. Contributed by family.",
       "url": "https://archive.org/details/pennsylvaniaarch0002thom",
       "kind": "record"
     },
@@ -41604,6 +41739,125 @@
       "title": "Ohio death record - Bessie M. Mackling (1962)",
       "citation": "Ancestry, Ohio, U.S., Death Records, collection 5763, record 2843917. Died 21 May 1962, Defiance Hospital, Defiance Co., Ohio. Consulted 30 Dec 2026 for Ancestry tree 4248514, \"Harris Family Tree\".",
       "url": "https://www.ancestry.com/search/collections/5763/records/2843917",
+      "kind": "index"
+    },
+    {
+      "id": "s-marr-rosebrock-lulfs-1891",
+      "title": "Marriage record - William Rosebrock and Dora Lulfs, 9 Apr 1891",
+      "citation": "Ancestry, Ohio, U.S., County Marriage Records, 1774-1993, collection 61378, record 1964016; original record image. Fulton Co., Ohio, license No. 2157. Married 9 Apr 1891. Checked 30 Dec 2026.",
+      "url": "https://www.ancestry.com/search/collections/61378/records/1964016",
+      "kind": "record"
+    },
+    {
+      "id": "s-marr-hoops-harris-1890",
+      "title": "Marriage record - Henry Hoops and Louisa Harris, 27 Feb 1890",
+      "citation": "Ancestry, Ohio, U.S., County Marriage Records, 1774-1993, collection 61378, record 2581317; original record image. Defiance Co., Ohio. Henry Hoops and Louisa Harris married 27 Feb 1890. Checked 30 Dec 2026.",
+      "url": "https://www.ancestry.com/search/collections/61378/records/2581317",
+      "kind": "record"
+    },
+    {
+      "id": "s-ohio-death-johann-hoops-1943",
+      "title": "Ohio death index - Johann H. L. Hoops (1943)",
+      "citation": "Ancestry, Ohio, U.S., Death Records, collection 5763, record 5200752. Died 11 Nov 1943, Deshler, Ohio. Checked 30 Dec 2026.",
+      "url": "https://www.ancestry.com/search/collections/5763/records/5200752",
+      "kind": "index"
+    },
+    {
+      "id": "s-ohio-death-louise-hoops-1913",
+      "title": "Ohio death index - Louise (Harris) Hoops (1913)",
+      "citation": "Ohio death index vol. 1057, cert. 23151, indexed as Lucy Hoops. Ancestry, Ohio Deaths, collection 5763, record 7059345. Died 14 Apr 1913, Toledo, Lucas Co., Ohio. Checked 30 Dec 2026.",
+      "url": "https://www.ancestry.com/search/collections/5763/records/7059345",
+      "kind": "index"
+    },
+    {
+      "id": "s-hoops-shared-headstone",
+      "title": "Shared headstone - Johann H. L. and Louise Hoops, St. John's Lutheran",
+      "citation": "Shared headstone photo. Inscription: \"HOOPS / LOUISE 1867-1913 / J. HENRY L. 1866-1943\". The photo description gives St. John's Lutheran Church Cemetery. Checked 30 Dec 2026.",
+      "url": "https://www.ancestry.com/mediaui-viewer/tree/191347016/person/242481076575/media/deb1126e-b662-4c8e-afcc-24dcbc72027b",
+      "kind": "record"
+    },
+    {
+      "id": "s-fag-johann-hoops-126603785",
+      "title": "Find a Grave - John Henry L. Hoops #126603785",
+      "citation": "Burial: Saint John Lutheran Cemetery, Deshler. Checked 30 Dec 2026.",
+      "url": "https://www.findagrave.com/memorial/126603785/john-henry_l-hoops",
+      "kind": "index"
+    },
+    {
+      "id": "s-fag-dora-bremer-134695621",
+      "title": "Find a Grave - Dora Rosebrook Bremer #134695621",
+      "citation": "Burial: Peace Evangelical Lutheran Church Cemetery, Deshler. Lists spouses William Rosebrook and Fred Bremer. Checked 30 Dec 2026.",
+      "url": "https://www.findagrave.com/memorial/134695621/dora-rosebrook_bremer",
+      "kind": "index"
+    },
+    {
+      "id": "s-dora-bremer-headstone",
+      "title": "Headstone - Dora Rosebrook Bremer",
+      "citation": "Headstone photo reads \"DORA ROSEBROOK BREMER 1872-1956\". Checked 30 Dec 2026.",
+      "url": "https://www.ancestry.com/mediaui-viewer/tree/15766928/person/374576848/media/e99f756b-05c3-4568-a6c9-85a40aef3ccc",
+      "kind": "record"
+    },
+    {
+      "id": "s-1930-fred-dora-bremer",
+      "title": "1930 U.S. Census - Fred and Dora Bremer, Richfield Twp, Henry Co.",
+      "citation": "Ancestry, 1930 United States Federal Census, collection 6224, record 71712094. Richfield Twp, Henry Co., Ohio: Fred Bremer, head; Dora Bremer, wife. Checked 30 Dec 2026.",
+      "url": "https://www.ancestry.com/search/collections/6224/records/71712094",
+      "kind": "record"
+    },
+    {
+      "id": "s-dc-thomas-harris-1923",
+      "title": "Michigan death certificate - Thomas James Harris (1923)",
+      "citation": "Ancestry, Michigan, U.S., Death Records, 1867-2025, collection 60872, record 2602120; original image, indexed as F J Harris. Born Dec. 17, 1838, Ohio; died Jan. 12, 1923, Columbia Twp, Jackson Co., Michigan. Father Wm Harris; mother Maria James. Informant Joseph W. Harris, Clark Lake, Mich. Checked 30 Dec 2026.",
+      "url": "https://www.ancestry.com/search/collections/60872/records/2602120",
+      "kind": "record"
+    },
+    {
+      "id": "s-obit-thomas-harris-1923",
+      "title": "Obituary - Thomas James Harris (1923)",
+      "citation": "Shared obituary on Ancestry. Thomas James Harris died Jan. 12, 1923, at the home of his son J. W. Harris at Clark Lake, Michigan. Checked 30 Dec 2026.",
+      "url": "https://www.ancestry.com/mediaui-viewer/tree/191347016/person/242482151734/media/b2da66e4-ec57-4c1d-85c0-5dd29f8a41cf",
+      "kind": "record"
+    },
+    {
+      "id": "s-marr-thomas-ellen-1906",
+      "title": "Marriage record - T. J. Harris and Ellen Jones, 24 Dec 1906",
+      "citation": "Ancestry, Ohio, U.S., County Marriage Records, 1774-1993, collection 61378, record 2094586; original record image. Delaware Co., Ohio. Application sworn 20 Dec 1906; marriage solemnized 24 Dec 1906. Names his parents as William Harris and Maria A. James. Checked 30 Dec 2026.",
+      "url": "https://www.ancestry.com/search/collections/61378/records/2094586",
+      "kind": "record"
+    },
+    {
+      "id": "s-dc-john-kraft-1931",
+      "title": "Ohio death certificate - John H. Kraft (1931)",
+      "citation": "Ohio certificate of death, shared image on Ancestry. John H. Kraft, born Feb. 9, 1842, Ohio; died 16 Apr 1931 at Findlay Home & Hospital, Findlay, Hancock Co., Ohio. Burial 20 Apr 1931, recorded as Oakwood, Ohio. Checked 30 Dec 2026.",
+      "url": "https://www.ancestry.com/mediaui-viewer/tree/191347016/person/242481070606/media/df6dbf36-2bc5-4952-9d54-d3a959ff5c77",
+      "kind": "record"
+    },
+    {
+      "id": "s-kraft-sherman-headstone",
+      "title": "Headstone - John H. Kraft, Sherman Cemetery",
+      "citation": "Headstone photo shared from Find a Grave, identifying Sherman Cemetery, Paulding Co., Ohio. Checked 30 Dec 2026.",
+      "url": "https://www.ancestry.com/mediaui-viewer/tree/191347016/person/242481070606/media/6b30f945-d4bc-4e5f-923b-72a030160d8b",
+      "kind": "record"
+    },
+    {
+      "id": "s-marr-burkepile-machling-1875",
+      "title": "Marriage record - Jacob Burkepile and Malinda Machling, 17 Jan 1875",
+      "citation": "Ancestry, Ohio, U.S., County Marriage Records, 1774-1993, collection 61378, record 1891581; original record image. Paulding Co., Ohio, p. 100. Jacob Burkeypile and Malinda Mackling married 17 Jan 1875. Checked 30 Dec 2026.",
+      "url": "https://www.ancestry.com/search/collections/61378/records/1891581",
+      "kind": "record"
+    },
+    {
+      "id": "s-gillette-shared-headstone",
+      "title": "Shared headstone - Charles A. and Julia E. Gillette, Little Auglaize Cemetery",
+      "citation": "Shared headstone photo: \"CHARLES A. 1858-1934, JULIA E. 1862-1948\". The surname on the stone is inscribed GILETTE. The photo caption places it at Little Auglaize Cemetery, Melrose. Checked 30 Dec 2026.",
+      "url": "https://www.ancestry.com/mediaui-viewer/tree/4215041/person/24452793644/media/bd91bc11-c9d4-4d57-adfb-01713b3f5bc3",
+      "kind": "record"
+    },
+    {
+      "id": "s-dar-ezra-cary-roster",
+      "title": "Compiled source - DAR, Official Roster of the Soldiers of the American Revolution Buried in the State of Ohio, Vol. II, p. 390",
+      "citation": "COMPILED SOURCE, contributed by family. DAR, Official Roster of the Soldiers of the American Revolution Buried in the State of Ohio, Vol. II, p. 390. Records Ezra Cary's marriage to Lydia Thompson in 1771 and names \"Children who came to O with him: Phebe; Rufus; and Cephas\". Its death year of 1828 conflicts with the 1830 census and the 1836 deed. Checked 30 Dec 2026.",
+      "url": "",
       "kind": "index"
     }
   ],
