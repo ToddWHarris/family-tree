@@ -13144,71 +13144,6 @@
       "curated": false
     },
     {
-      "id": "p24678971983",
-      "name": "Dora Harras",
-      "given": "Dora",
-      "surname": "Harras",
-      "maiden": "",
-      "nickname": "",
-      "altNames": [],
-      "sex": "F",
-      "isLiving": false,
-      "events": [
-        {
-          "type": "Birth",
-          "date": "Aug 1840",
-          "place": "Germany",
-          "confidence": "UNPROVEN",
-          "sourceIds": [
-            "src-ancestry-tree",
-            "gS_1073378635"
-          ],
-          "status": "TREE ONLY"
-        },
-        {
-          "type": "Arrival",
-          "date": "1858",
-          "place": "",
-          "confidence": "UNPROVEN",
-          "sourceIds": [
-            "src-ancestry-tree",
-            "gS_1073378635"
-          ],
-          "status": "TREE ONLY"
-        },
-        {
-          "type": "Residence",
-          "date": "1900",
-          "place": "Adams, Defiance, Ohio, USA",
-          "confidence": "UNPROVEN",
-          "sourceIds": [
-            "src-ancestry-tree",
-            "gS_1073378635"
-          ],
-          "status": "TREE ONLY"
-        }
-      ],
-      "parents": [],
-      "spouses": [
-        {
-          "id": "p971367103",
-          "marriageDate": "1858",
-          "place": "",
-          "confidence": "UNPROVEN",
-          "status": "TREE ONLY"
-        }
-      ],
-      "children": [],
-      "notes": "",
-      "photos": [],
-      "confidence": "UNPROVEN",
-      "parentConfidence": "UNPROVEN",
-      "parentStatus": null,
-      "status": "TREE ONLY",
-      "recordCount": 0,
-      "curated": false
-    },
-    {
       "id": "p1596259873",
       "name": "Dora Rosebrook Wachman",
       "given": "Dora",
@@ -13247,12 +13182,16 @@
     },
     {
       "id": "p971362750",
-      "name": "Dora Wendt Gusscha?",
-      "given": "Dora Wendt",
-      "surname": "Gusscha?",
-      "maiden": "",
+      "name": "Dora (Wendt) Harris",
+      "given": "Dora",
+      "surname": "Harris",
+      "maiden": "Wendt",
       "nickname": "",
-      "altNames": [],
+      "altNames": [
+        "Dora Harras",
+        "Dora Wendt Gusscha?",
+        "Dora Wint"
+      ],
       "sex": "F",
       "isLiving": false,
       "events": [
@@ -13281,10 +13220,46 @@
         {
           "type": "Death",
           "date": "October 30, 1909",
+          "place": "Sherwood, Defiance, Ohio, USA",
+          "confidence": "PROVEN",
+          "sourceIds": [
+            "src-ancestry-tree",
+            "s-ohio-death-dora-harris-1909"
+          ],
+          "status": "VERIFIED"
+        },
+        {
+          "type": "Birth",
+          "date": "Aug 1840",
+          "place": "Germany",
+          "confidence": "UNPROVEN",
+          "sourceIds": [
+            "src-ancestry-tree",
+            "gS_1073378635"
+          ],
+          "status": "TREE ONLY"
+        },
+        {
+          "type": "Arrival",
+          "date": "1858",
           "place": "",
           "confidence": "UNPROVEN",
           "sourceIds": [
-            "src-ancestry-tree"
+            "src-ancestry-tree",
+            "gS_1073378635",
+            "s-1900-dora-harras"
+          ],
+          "status": "TREE ONLY"
+        },
+        {
+          "type": "Residence",
+          "date": "1900",
+          "place": "Adams, Defiance, Ohio, USA",
+          "confidence": "UNPROVEN",
+          "sourceIds": [
+            "src-ancestry-tree",
+            "gS_1073378635",
+            "s-1900-dora-harras"
           ],
           "status": "TREE ONLY"
         }
@@ -13302,14 +13277,14 @@
       "children": [
         "p1620821288"
       ],
-      "notes": "",
+      "notes": "One person, Dora (Wendt) Harris. Maiden name Wendt; the family says \"Wint\" (per Todd W. Harris, 30 Dec 2026). Also known as Harras. The earlier separate record Dora Harras was combined into this one, and its sources were kept.",
       "photos": [],
       "confidence": "UNPROVEN",
       "parentConfidence": "UNPROVEN",
       "parentStatus": null,
       "status": "TREE ONLY",
       "recordCount": 0,
-      "curated": false
+      "curated": true
     },
     {
       "id": "p1620817567",
@@ -15835,9 +15810,50 @@
           "place": "Henry County, Ohio, USA",
           "confidence": "UNPROVEN",
           "sourceIds": [
-            "src-ancestry-tree"
+            "src-ancestry-tree",
+            "s-probate-engel-rosebrook-1899"
           ],
           "status": "TREE ONLY"
+        },
+        {
+          "type": "Arrival",
+          "date": "Nov 1869",
+          "place": "Baltimore, Maryland, on the steamer Leipzig from Bremen, traveling with Peter Rosebrock",
+          "confidence": "PROVEN",
+          "sourceIds": [
+            "s-leipzig-1869-engel"
+          ],
+          "status": "VERIFIED"
+        },
+        {
+          "type": "Departure",
+          "date": "1869",
+          "place": "Bremen, Germany, on the steamer Leipzig",
+          "confidence": "PROVEN",
+          "sourceIds": [
+            "s-leipzig-1869-engel"
+          ],
+          "status": "VERIFIED"
+        },
+        {
+          "type": "Residence",
+          "date": "1880",
+          "place": "Freedom, Henry, Ohio, USA",
+          "confidence": "PROVEN",
+          "sourceIds": [
+            "s-1880-engel-rosebrook"
+          ],
+          "status": "VERIFIED"
+        },
+        {
+          "type": "Residence",
+          "date": "abt 1899",
+          "place": "Ridgeville Township, Henry County, Ohio",
+          "confidence": "PROVEN",
+          "sourceIds": [
+            "s-probate-engel-rosebrook-1899"
+          ],
+          "status": "VERIFIED"
         }
       ],
       "parents": [],
@@ -15856,14 +15872,14 @@
         "p1596260261",
         "p1596259873"
       ],
-      "notes": "",
+      "notes": "The 1899 probate application supports death on or about 22 Feb 1899. The tree arrival of 1872 is retained; the Leipzig list shows arrival in November 1869.",
       "photos": [],
       "confidence": "UNPROVEN",
       "parentConfidence": "UNPROVEN",
       "parentStatus": null,
       "status": "TREE ONLY",
       "recordCount": 0,
-      "curated": false
+      "curated": true
     },
     {
       "id": "p1608421763",
@@ -16604,7 +16620,11 @@
       "surname": "Harris",
       "maiden": "",
       "nickname": "",
-      "altNames": [],
+      "altNames": [
+        "Fred Harra",
+        "Frederick Harras",
+        "Frederick Harris"
+      ],
       "sex": "M",
       "isLiving": false,
       "events": [
@@ -16636,12 +16656,13 @@
           "type": "Arrival",
           "date": "1858",
           "place": "",
-          "confidence": "UNPROVEN",
+          "confidence": "STRONG",
           "sourceIds": [
             "src-ancestry-tree",
-            "gS_1073378635"
+            "gS_1073378635",
+            "s-1900-frederick-harras"
           ],
-          "status": "TREE ONLY"
+          "status": "SUPPORTED"
         },
         {
           "type": "Residence",
@@ -16685,6 +16706,86 @@
             "src-ancestry-tree"
           ],
           "status": "TREE ONLY"
+        },
+        {
+          "type": "Also known as",
+          "date": "1880",
+          "place": "Fred Harra - 1880 census, Adams, Defiance, Ohio",
+          "confidence": "PROVEN",
+          "sourceIds": [
+            "s-1880-fred-harra"
+          ],
+          "status": "VERIFIED"
+        },
+        {
+          "type": "Also known as",
+          "date": "1880",
+          "place": "Fred Harra - 1880 agricultural schedule",
+          "confidence": "PROVEN",
+          "sourceIds": [
+            "s-1880-ag-fred-harra"
+          ],
+          "status": "VERIFIED"
+        },
+        {
+          "type": "Also known as",
+          "date": "1890",
+          "place": "Fred Harra - 1890 land ownership map index",
+          "confidence": "PROVEN",
+          "sourceIds": [
+            "s-1890-land-fred-harra"
+          ],
+          "status": "VERIFIED"
+        },
+        {
+          "type": "Also known as",
+          "date": "1900",
+          "place": "Frederick Harras - 1900 census, Adams, Defiance, Ohio",
+          "confidence": "PROVEN",
+          "sourceIds": [
+            "s-1900-frederick-harras"
+          ],
+          "status": "VERIFIED"
+        },
+        {
+          "type": "Also known as",
+          "date": "1910",
+          "place": "Fred Harris - 1910 census, Jackson, Paulding, Ohio",
+          "confidence": "PROVEN",
+          "sourceIds": [
+            "s-1910-fred-harris"
+          ],
+          "status": "VERIFIED"
+        },
+        {
+          "type": "Also known as",
+          "date": "",
+          "place": "Harris - family tombstone, Live Oak Cemetery, Paulding County, and 1914 obituary (Frederick Harris)",
+          "confidence": "PROVEN",
+          "sourceIds": [
+            "s-fag-fred-harris-tombstone"
+          ],
+          "status": "VERIFIED"
+        },
+        {
+          "type": "Marriage",
+          "date": "1858",
+          "place": "to Dora (Wendt) Harris; year from the 1900 census. The tree also has 1859.",
+          "confidence": "LIKELY",
+          "sourceIds": [
+            "s-1900-dora-harras"
+          ],
+          "status": "LEAD"
+        },
+        {
+          "type": "Marriage",
+          "date": "1859",
+          "place": "to Dora (Wendt) Harris; tree date",
+          "confidence": "UNPROVEN",
+          "sourceIds": [
+            "src-ancestry-tree"
+          ],
+          "status": "TREE ONLY"
         }
       ],
       "parents": [],
@@ -16695,26 +16796,19 @@
           "place": "",
           "confidence": "UNPROVEN",
           "status": "TREE ONLY"
-        },
-        {
-          "id": "p24678971983",
-          "marriageDate": "1858",
-          "place": "",
-          "confidence": "UNPROVEN",
-          "status": "TREE ONLY"
         }
       ],
       "children": [
         "p1620821288"
       ],
-      "notes": "",
+      "notes": "Immigration year is 1858 per the 1900 census. The tree also has an arrival of 1853, which is an alternate index reading on the 1910 census.",
       "photos": [],
       "confidence": "UNPROVEN",
       "parentConfidence": "UNPROVEN",
       "parentStatus": null,
       "status": "TREE ONLY",
       "recordCount": 0,
-      "curated": false
+      "curated": true
     },
     {
       "id": "p1562529545",
@@ -18882,6 +18976,36 @@
             "src-ancestry-tree"
           ],
           "status": "TREE ONLY"
+        },
+        {
+          "type": "Residence",
+          "date": "1880",
+          "place": "Freedom, Henry, Ohio, USA",
+          "confidence": "PROVEN",
+          "sourceIds": [
+            "s-1880-heinrich-lulfs"
+          ],
+          "status": "VERIFIED"
+        },
+        {
+          "type": "Probate",
+          "date": "9 Jul 1900",
+          "place": "Henry, Ohio, USA",
+          "confidence": "PROVEN",
+          "sourceIds": [
+            "s-probate-heinrich-lulfs-1900"
+          ],
+          "status": "VERIFIED"
+        },
+        {
+          "type": "Record",
+          "date": "Oct 1902",
+          "place": "Daughter Mary Lulfs's marriage application names her father Henry Lulfs",
+          "confidence": "PROVEN",
+          "sourceIds": [
+            "s-marr-mary-lulfs-1902"
+          ],
+          "status": "VERIFIED"
         }
       ],
       "parents": [],
@@ -18907,14 +19031,14 @@
         "p632670724",
         "p632670720"
       ],
-      "notes": "",
+      "notes": "Daughter Mary Lulfs's 1902 marriage application names her father as Henry Lulfs and her mother as Mary Glanz. The 1900 probate application says Henry Christof Lulfs of Bartlow Township died on or about 5 June 1900.",
       "photos": [],
       "confidence": "UNPROVEN",
       "parentConfidence": "UNPROVEN",
       "parentStatus": null,
       "status": "TREE ONLY",
       "recordCount": 0,
-      "curated": false
+      "curated": true
     },
     {
       "id": "p1608354849",
@@ -28378,6 +28502,46 @@
             "src-ancestry-tree"
           ],
           "status": "TREE ONLY"
+        },
+        {
+          "type": "Residence",
+          "date": "1880",
+          "place": "Freedom, Henry, Ohio, USA",
+          "confidence": "PROVEN",
+          "sourceIds": [
+            "s-1880-maria-lulfs"
+          ],
+          "status": "VERIFIED"
+        },
+        {
+          "type": "Residence",
+          "date": "1910",
+          "place": "Bartlow, Henry, Ohio, USA",
+          "confidence": "PROVEN",
+          "sourceIds": [
+            "s-1910-maria-lulfs"
+          ],
+          "status": "VERIFIED"
+        },
+        {
+          "type": "Residence",
+          "date": "1920",
+          "place": "Bartlow, Henry, Ohio, USA",
+          "confidence": "PROVEN",
+          "sourceIds": [
+            "s-1920-maria-lulfs"
+          ],
+          "status": "VERIFIED"
+        },
+        {
+          "type": "Record",
+          "date": "Oct 1902",
+          "place": "Daughter Mary Lulfs's marriage application names her mother Mary Glanz",
+          "confidence": "PROVEN",
+          "sourceIds": [
+            "s-marr-mary-lulfs-1902-mother"
+          ],
+          "status": "VERIFIED"
         }
       ],
       "parents": [],
@@ -28410,7 +28574,7 @@
       "parentStatus": null,
       "status": "TREE ONLY",
       "recordCount": 0,
-      "curated": false
+      "curated": true
     },
     {
       "id": "p1378561605",
@@ -32347,11 +32511,13 @@
           "type": "Immigration",
           "date": "November 5, 1869",
           "place": "",
-          "confidence": "UNPROVEN",
+          "confidence": "PROVEN",
           "sourceIds": [
-            "src-ancestry-tree"
+            "src-ancestry-tree",
+            "s-baltimore-passenger-peter-1869",
+            "s-leipzig-1869-peter"
           ],
-          "status": "TREE ONLY"
+          "status": "VERIFIED"
         },
         {
           "type": "Death",
@@ -32362,6 +32528,38 @@
             "src-ancestry-tree"
           ],
           "status": "TREE ONLY"
+        },
+        {
+          "type": "Arrival",
+          "date": "Nov 1869",
+          "place": "Baltimore, Maryland, on the steamer Leipzig from Bremen",
+          "confidence": "PROVEN",
+          "sourceIds": [
+            "s-leipzig-1869-peter",
+            "s-baltimore-passenger-peter-1869"
+          ],
+          "status": "VERIFIED"
+        },
+        {
+          "type": "Departure",
+          "date": "1869",
+          "place": "Bremen, Germany, on the steamer Leipzig",
+          "confidence": "PROVEN",
+          "sourceIds": [
+            "s-leipzig-1869-peter"
+          ],
+          "status": "VERIFIED"
+        },
+        {
+          "type": "Residence",
+          "date": "1880",
+          "place": "Freedom, Henry, Ohio, USA",
+          "confidence": "PROVEN",
+          "sourceIds": [
+            "s-1880-peter-rosebrock",
+            "s-1880-ag-peter-rosebrock"
+          ],
+          "status": "VERIFIED"
         }
       ],
       "parents": [
@@ -32389,7 +32587,7 @@
       "parentStatus": "TREE ONLY",
       "status": "TREE ONLY",
       "recordCount": 0,
-      "curated": false
+      "curated": true
     },
     {
       "id": "p970824463",
@@ -40101,6 +40299,16 @@
             "s-dar-ezra-cary-roster"
           ],
           "status": "LEAD"
+        },
+        {
+          "type": "Background reference",
+          "date": "",
+          "place": "A. B. C. Hitchcock, History of Shelby County, Ohio (1913). Does not name Ezra. Lists the Careys among the first settlers from 1805 (p. 21); Rufus Carey's land and rope works and Elias Carey's house on the Mill Creek road petition (p. 114); Cephas Carey as a grand juror (pp. 91, 102, 134, 138, 142) and wolf bounties, 1819-1821 (pp. 155-156).",
+          "confidence": "LIKELY",
+          "sourceIds": [
+            "s-hitchcock-shelby-1913"
+          ],
+          "status": "LEAD"
         }
       ],
       "parents": [],
@@ -41859,6 +42067,167 @@
       "citation": "COMPILED SOURCE, contributed by family. DAR, Official Roster of the Soldiers of the American Revolution Buried in the State of Ohio, Vol. II, p. 390. Records Ezra Cary's marriage to Lydia Thompson in 1771 and names \"Children who came to O with him: Phebe; Rufus; and Cephas\". Its death year of 1828 conflicts with the 1830 census and the 1836 deed. Checked 30 Dec 2026.",
       "url": "",
       "kind": "index"
+    },
+    {
+      "id": "s-1880-peter-rosebrock",
+      "title": "1880 U.S. Census - Peter Rosenbrook household, Freedom, Henry Co., Ohio",
+      "citation": "Ancestry, 1880 United States Federal Census, collection 6742, record 17927006. Freedom, Henry, Ohio; roll 1032, p. 18d, ED 108; dwelling 92. Indexed Peter Rosenbrook, 56, farmer, Hanover; wife Angel, 50; son William, 26; daughter Dora, 17. Checked 30 Dec 2026.",
+      "url": "https://www.ancestry.com/search/collections/6742/records/17927006",
+      "kind": "record"
+    },
+    {
+      "id": "s-1880-ag-peter-rosebrock",
+      "title": "1880 agricultural schedule - Peter Rosenbrook, Freedom, Henry Co., Ohio",
+      "citation": "Ancestry, U.S., Selected Federal Census Non-Population Schedules, 1850-1880, collection 1276, record 5648577. Agriculture schedule, 8 Jun 1880, Freedom, Henry, Ohio, line 7. Indexed Peter Rosenbrook. Checked 30 Dec 2026.",
+      "url": "https://www.ancestry.com/search/collections/1276/records/5648577",
+      "kind": "record"
+    },
+    {
+      "id": "s-baltimore-passenger-peter-1869",
+      "title": "Baltimore passenger index - Peter Rosebrock, arrived 5 Nov 1869",
+      "citation": "Ancestry, Baltimore, Maryland, U.S., Passenger and Immigration Lists, 1820-1872, collection 7480, record 160776. Peter Rosebrock, 45, farmer, from Hanover; departed Bremen on steamer Leipzig; arrived Baltimore 5 Nov 1869. M255, roll 17, list 91. Checked 30 Dec 2026.",
+      "url": "https://www.ancestry.com/search/collections/7480/records/160776",
+      "kind": "index"
+    },
+    {
+      "id": "s-leipzig-1869-peter",
+      "title": "Baltimore passenger list - steamer Leipzig, Nov 1869, Peter Rosebrock",
+      "citation": "Ancestry, Baltimore, Maryland, U.S., Passenger Lists, 1820-1964, collection 8679, record 1374461. Ship Leipzig, Bremen to Baltimore, Nov 1869. Image lines 367-373: Peter Rosebrock, 45, farmer; Marie Rosebrock, 40; and children William, Marie, Friedr., Heinr., and Dorothea; all from Hannover. The index residence Preussen was not used, because the original list reads Hannover. Checked 30 Dec 2026.",
+      "url": "https://www.ancestry.com/search/collections/8679/records/1374461",
+      "kind": "record"
+    },
+    {
+      "id": "s-leipzig-1869-engel",
+      "title": "Baltimore passenger list - steamer Leipzig, Nov 1869, Marie Rosebrock",
+      "citation": "Ancestry, Baltimore, Maryland, U.S., Passenger Lists, 1820-1964, collection 8679, record 1374462. Marie Rosebrock, 40, Hannover; Bremen to Baltimore, Nov 1869, Leipzig. Line 368, immediately after Peter Rosebrock and before the children. Checked 30 Dec 2026.",
+      "url": "https://www.ancestry.com/search/collections/8679/records/1374462",
+      "kind": "record"
+    },
+    {
+      "id": "s-1880-engel-rosebrook",
+      "title": "1880 U.S. Census - Angel Rosenbrook, Freedom, Henry Co., Ohio",
+      "citation": "Ancestry, 1880 United States Federal Census, collection 6742, record 17926685. Angel Rosenbrook, 50, wife of Peter Rosenbrook, housekeeper, born Hanover; Freedom, Henry, Ohio. Children William, 26, and Dora, 17. Checked 30 Dec 2026.",
+      "url": "https://www.ancestry.com/search/collections/6742/records/17926685",
+      "kind": "record"
+    },
+    {
+      "id": "s-probate-engel-rosebrook-1899",
+      "title": "Henry County probate - Engel Rosebrook (1899)",
+      "citation": "Ancestry, Ohio, U.S., Wills and Probate Records, 1786-1998, collection 8801, record 14678281. Will Records, pp. 434-435, Henry County. Application sworn 4 Mar 1899 states Engel Rosebrook of Ridgeville Township died on or about 22 February 1899. The indexed probate date, 22 Feb 1899, is the death date in the application. Checked 30 Dec 2026.",
+      "url": "https://www.ancestry.com/search/collections/8801/records/14678281",
+      "kind": "record"
+    },
+    {
+      "id": "s-1880-heinrich-lulfs",
+      "title": "1880 U.S. Census - Henry Luffs, Freedom, Henry Co., Ohio",
+      "citation": "Ancestry, 1880 United States Federal Census, collection 6742, record 45127017. Residence 1880, Freedom, Henry, Ohio. Indexed Henry Luffs. Checked 30 Dec 2026.",
+      "url": "https://www.ancestry.com/search/collections/6742/records/45127017",
+      "kind": "record"
+    },
+    {
+      "id": "s-marr-mary-lulfs-1902",
+      "title": "Marriage record - Mary Lulfs and Henry Behrman, Oct 1902",
+      "citation": "Ancestry, Ohio, U.S., County Marriage Records, 1774-1993, collection 61378, record 1353003677. Henry County marriage no. 824. Mary Lulfs, daughter of Henry Lulfs and Mary Glanz. Application 14 Oct 1902. Checked 30 Dec 2026.",
+      "url": "https://www.ancestry.com/search/collections/61378/records/1353003677",
+      "kind": "record"
+    },
+    {
+      "id": "s-marr-mary-lulfs-1902-mother",
+      "title": "Marriage record - Mary Lulfs, mother Mary Glanz, Oct 1902",
+      "citation": "Ancestry, Ohio, U.S., County Marriage Records, 1774-1993, collection 61378, record 1503003677. Same 1902 marriage application: Mary Glanz named as mother of Mary Lulfs; spouse Henry Lulfs. Checked 30 Dec 2026.",
+      "url": "https://www.ancestry.com/search/collections/61378/records/1503003677",
+      "kind": "record"
+    },
+    {
+      "id": "s-probate-heinrich-lulfs-1900",
+      "title": "Henry County probate - Henry Christof Lulfs (1900)",
+      "citation": "Ancestry, Ohio, U.S., Wills and Probate Records, 1786-1998, collection 8801, record 14940953. Will Record vol. 8, p. 79. Application: Henry Christof Lulfs of Bartlow Township died on or about the 5[?] day of June, A.D. 1900. Widow Mary Anna Lulfs. Indexed probate date 9 Jul 1900. Checked 30 Dec 2026.",
+      "url": "https://www.ancestry.com/search/collections/8801/records/14940953",
+      "kind": "record"
+    },
+    {
+      "id": "s-1880-maria-lulfs",
+      "title": "1880 U.S. Census - Marial Luffs, Freedom, Henry Co., Ohio",
+      "citation": "Ancestry, 1880 United States Federal Census, collection 6742, record 17927045. Residence 1880, Freedom, Henry, Ohio. Indexed Marial Luffs. Checked 30 Dec 2026.",
+      "url": "https://www.ancestry.com/search/collections/6742/records/17927045",
+      "kind": "record"
+    },
+    {
+      "id": "s-1910-maria-lulfs",
+      "title": "1910 U.S. Census - Anna Lulfs, Bartlow, Henry Co., Ohio",
+      "citation": "Ancestry, 1910 United States Federal Census, collection 7884, record 128074192. Bartlow, Henry, Ohio. Anna Lulfs, 61, widowed mother of Charles, born Germany 1849. Checked 30 Dec 2026.",
+      "url": "https://www.ancestry.com/search/collections/7884/records/128074192",
+      "kind": "record"
+    },
+    {
+      "id": "s-1920-maria-lulfs",
+      "title": "1920 U.S. Census - Mary Lulfs, Bartlow, Henry Co., Ohio",
+      "citation": "Ancestry, 1920 United States Federal Census, collection 6061, record 21099011. Mary Lulfs, 71, widowed, born Hannover, living with William and Dora Rosebrook in Bartlow, Henry, Ohio, recorded as Mother. The census gives immigration 1872; the tree arrival of 1876 was retained. Checked 30 Dec 2026.",
+      "url": "https://www.ancestry.com/search/collections/6061/records/21099011",
+      "kind": "record"
+    },
+    {
+      "id": "s-1880-fred-harra",
+      "title": "1880 U.S. Census - Fred Harra, Adams, Defiance, Ohio",
+      "citation": "1880 United States Federal Census, Adams, Defiance, Ohio. Records him as Fred Harra. Already attached to his Ancestry profile. Checked 30 Dec 2026.",
+      "url": "",
+      "kind": "record"
+    },
+    {
+      "id": "s-1880-ag-fred-harra",
+      "title": "1880 agricultural schedule - Fred Harra",
+      "citation": "1880 agricultural schedule. Records him as Fred Harra. Checked 30 Dec 2026.",
+      "url": "",
+      "kind": "record"
+    },
+    {
+      "id": "s-1890-land-fred-harra",
+      "title": "1890 land ownership map index - Fred Harra",
+      "citation": "1890 land ownership map index. Records him as Fred Harra. Checked 30 Dec 2026.",
+      "url": "",
+      "kind": "index"
+    },
+    {
+      "id": "s-1900-frederick-harras",
+      "title": "1900 U.S. Census - Frederick Harras, Adams, Defiance, Ohio",
+      "citation": "Ancestry, 1900 United States Federal Census, collection 7602, record 39733689. Frederick Harras immigrated in 1858; 42 years in the U.S. Wife Dora Harras. Checked 30 Dec 2026.",
+      "url": "https://www.ancestry.com/search/collections/7602/records/39733689",
+      "kind": "record"
+    },
+    {
+      "id": "s-1910-fred-harris",
+      "title": "1910 U.S. Census - Fred Harris, Jackson, Paulding, Ohio",
+      "citation": "Ancestry, 1910 United States Federal Census, collection 7884, record 22356656. Fred Harris. Immigration year 1858, with an alternate index reading of 1853. Checked 30 Dec 2026.",
+      "url": "https://www.ancestry.com/search/collections/7884/records/22356656",
+      "kind": "record"
+    },
+    {
+      "id": "s-fag-fred-harris-tombstone",
+      "title": "Tombstone and obituary - Fred Harris, Live Oak Cemetery",
+      "citation": "Find a Grave memorial 162115215. Fred Harris, born 15 Aug 1833, died 10 Jan 1914; Live Oak Cemetery, Paulding, Paulding County, Ohio. The memorial transcribes the Paulding Democrat, 15 Jan 1914: Frederick Harris died at the home of his daughter Mrs. Charles Westendorf in Sherwood, Michigan. Ancestry Find a Grave index: collection 60525, record 132657188. Checked 30 Dec 2026.",
+      "url": "https://www.findagrave.com/memorial/162115215/fred-harris",
+      "kind": "record"
+    },
+    {
+      "id": "s-1900-dora-harras",
+      "title": "1900 U.S. Census - Dora Harras, Adams, Defiance, Ohio",
+      "citation": "Ancestry, 1900 United States Federal Census, collection 7602, record 39733690. Dora Harras, 59, born Aug 1840, Germany; wife of Frederick Harras, Adams, Defiance, Ohio. Immigration 1858; married 1858. Checked 30 Dec 2026.",
+      "url": "https://www.ancestry.com/search/collections/7602/records/39733690",
+      "kind": "record"
+    },
+    {
+      "id": "s-ohio-death-dora-harris-1909",
+      "title": "Ohio death record - Dora Harris (1909)",
+      "citation": "Ancestry, Ohio, U.S., Death Records, 1908-1932, 1938-2022, collection 5763, record 6190307. Dora Harris, died 30 Oct 1909, Sherwood, Defiance, Ohio. Checked 30 Dec 2026.",
+      "url": "https://www.ancestry.com/search/collections/5763/records/6190307",
+      "kind": "record"
+    },
+    {
+      "id": "s-hitchcock-shelby-1913",
+      "title": "A. B. C. Hitchcock, History of Shelby County, Ohio (1913)",
+      "citation": "Background reference. A. B. C. Hitchcock, History of Shelby County, Ohio (1913). Does not name Ezra Cary. Lists the Careys among the first settlers from 1805 (p. 21). George Carey petition to alter the Mill Creek road mentions Rufus Carey's land and rope works and Elias Carey's house (p. 114). Cephas Carey served as a grand juror (pp. 91, 102, 134, 138, 142) and received wolf bounties in 1819 and 1821 (pp. 155-156). Checked 30 Dec 2026.",
+      "url": "https://archive.org/details/historyofshelbyc00hitc",
+      "kind": "book"
     }
   ],
   "research": [
@@ -41946,6 +42315,16 @@
       "title": "View the records behind a family member's SCW application",
       "status": "Open",
       "body": "The application cites Bessie M. Gillet's marriage certificate, the 1900 census (Brown Twp), death certificates of Charles, Julia and Andrew, and JGF. Seeing these would upgrade the Gillette links from SUPPORTED to VERIFIED."
+    },
+    {
+      "title": "Fred Harris's death place",
+      "status": "Open",
+      "body": "Open question, not a fact. The tree gives Fred Harris's death place as Defiance County, Ohio. A Michigan death record gives 10 Jan 1914 at Sherwood, Branch, Michigan, and his obituary places his death in Sherwood, Michigan. The Michigan record is not confirmed to be him. Held for Todd."
+    },
+    {
+      "title": "Fred Harris passenger-list candidates",
+      "status": "Open",
+      "body": "Open question, not a fact. No passenger record is confirmed as Fred Harris. Unconfirmed candidates: Frederick Harris, 17, born about 1833, Hull, England, on the Ross, arrived New York 22 May 1850 (https://www.ancestry.com/search/collections/7488/records/1023732772); and Frederich Harras, 16, German, born about 1835, Hamburg on the Eller, arrived New York 14 Jul 1851 (https://www.ancestry.com/search/collections/7488/records/60318)."
     }
   ],
   "photos": [
