@@ -24,7 +24,8 @@
           "confidence": "STRONG",
           "sourceIds": [
             "s-scw-family",
-            "s-jgf-thomas"
+            "s-jgf-thomas",
+            "s-gen6-44-7602-41033693"
           ],
           "status": "SUPPORTED"
         },
@@ -54,9 +55,51 @@
           "place": "Waldo, Marion Co., Ohio",
           "confidence": "STRONG",
           "sourceIds": [
-            "s-scw-family"
+            "s-scw-family",
+            "s-gen6-44-media-4",
+            "s-gen6-44-5763-5980068"
           ],
           "status": "SUPPORTED"
+        },
+        {
+          "type": "Record",
+          "date": "",
+          "place": "Military marker: Andrew A. Gillett, Co. I, 174 Ohio Inf.",
+          "confidence": "PROVEN",
+          "sourceIds": [
+            "s-gen6-44-media-10"
+          ],
+          "status": "VERIFIED"
+        },
+        {
+          "type": "Residence",
+          "date": "1880",
+          "place": "Waldo, Marion, Ohio, USA; carpenter",
+          "confidence": "PROVEN",
+          "sourceIds": [
+            "s-gen6-44-6742-18171538"
+          ],
+          "status": "VERIFIED"
+        },
+        {
+          "type": "Residence",
+          "date": "1900",
+          "place": "Waldo, Marion, Ohio, USA; farm laborer",
+          "confidence": "PROVEN",
+          "sourceIds": [
+            "s-gen6-44-7602-41033693"
+          ],
+          "status": "VERIFIED"
+        },
+        {
+          "type": "Residence",
+          "date": "1870",
+          "place": "Waldo, Waldo, Marion, Ohio, USA; farm laborer",
+          "confidence": "PROVEN",
+          "sourceIds": [
+            "s-gen6-44-7163-38618317"
+          ],
+          "status": "VERIFIED"
         }
       ],
       "parents": [
@@ -1072,6 +1115,16 @@
             "s-fag-catharine-edelblute"
           ],
           "status": "LEAD"
+        },
+        {
+          "type": "Residence",
+          "date": "1840",
+          "place": "Liberty, Licking, Ohio, USA",
+          "confidence": "PROVEN",
+          "sourceIds": [
+            "s-gen7b-71-8057-3321313"
+          ],
+          "status": "VERIFIED"
         }
       ],
       "parents": [],
@@ -5063,6 +5116,36 @@
             "s-marr-william-maria-1832"
           ],
           "status": "VERIFIED"
+        },
+        {
+          "type": "Residence",
+          "date": "1850",
+          "place": "Concord, Delaware, Ohio, USA",
+          "confidence": "PROVEN",
+          "sourceIds": [
+            "s-gen6-33-8054-13516204"
+          ],
+          "status": "VERIFIED"
+        },
+        {
+          "type": "Residence",
+          "date": "1860",
+          "place": "Concord, Dublin, Delaware, Ohio, USA",
+          "confidence": "PROVEN",
+          "sourceIds": [
+            "s-gen6-33-7667-42995113"
+          ],
+          "status": "VERIFIED"
+        },
+        {
+          "type": "Record",
+          "date": "",
+          "place": "Thomas J. Harris marriage record names Maria A. James and William Harris as his parents",
+          "confidence": "PROVEN",
+          "sourceIds": [
+            "s-gen6-33-61378-1202094586"
+          ],
+          "status": "VERIFIED"
         }
       ],
       "parents": [],
@@ -6059,7 +6142,18 @@
           "confidence": "PROVEN",
           "sourceIds": [
             "s-reb-admin-bond-1864",
-            "s-reb-probate-file-1400"
+            "s-reb-probate-file-1400",
+            "s-gen6-35-8801-13499955"
+          ],
+          "status": "VERIFIED"
+        },
+        {
+          "type": "Residence",
+          "date": "Jun 1860",
+          "place": "Delaware, Delaware, Ohio, USA",
+          "confidence": "PROVEN",
+          "sourceIds": [
+            "s-gen6-35-1276-5763321"
           ],
           "status": "VERIFIED"
         }
@@ -6840,6 +6934,46 @@
             "gS_2132977660"
           ],
           "status": "TREE ONLY"
+        },
+        {
+          "type": "Record",
+          "date": "",
+          "place": "Headstones: William Mechling buried between his first and second wives in St. Paul’s Cemetery, Glenford, Ohio; 23 Oct 1784–18 Apr 1855",
+          "confidence": "PROVEN",
+          "sourceIds": [
+            "s-gen7b-76-media-1"
+          ],
+          "status": "VERIFIED"
+        },
+        {
+          "type": "Residence",
+          "date": "1830",
+          "place": "Hopewell, Perry, Ohio, USA",
+          "confidence": "PROVEN",
+          "sourceIds": [
+            "s-gen7b-76-8058-356605"
+          ],
+          "status": "VERIFIED"
+        },
+        {
+          "type": "Probate",
+          "date": "27 Apr 1855",
+          "place": "Perry, Ohio, USA",
+          "confidence": "PROVEN",
+          "sourceIds": [
+            "s-gen7b-76-8801-1179255"
+          ],
+          "status": "VERIFIED"
+        },
+        {
+          "type": "Residence",
+          "date": "abt 1855",
+          "place": "Perry County, Ohio",
+          "confidence": "PROVEN",
+          "sourceIds": [
+            "s-gen7b-76-8801-1179255"
+          ],
+          "status": "VERIFIED"
         }
       ],
       "parents": [
@@ -6955,7 +7089,9 @@
           "place": "Concord Twp, Delaware Co. (49, b. VA)",
           "confidence": "PROVEN",
           "sourceIds": [
-            "s-1850-concord"
+            "s-1850-concord",
+            "s-gen6-32-8054-13516203",
+            "s-gen6-32-1276-5737779"
           ],
           "status": "VERIFIED"
         },
@@ -6987,7 +7123,8 @@
           "confidence": "PROVEN",
           "sourceIds": [
             "s-fag-william-stone",
-            "s-fag-william"
+            "s-fag-william",
+            "s-gen6-32-media-4"
           ],
           "status": "VERIFIED"
         },
@@ -6998,6 +7135,26 @@
           "confidence": "PROVEN",
           "sourceIds": [
             "s-marr-william-maria-1832"
+          ],
+          "status": "VERIFIED"
+        },
+        {
+          "type": "Residence",
+          "date": "1870",
+          "place": "Concord, Bellepoint, Delaware, Ohio, USA; farmer",
+          "confidence": "PROVEN",
+          "sourceIds": [
+            "s-gen6-32-7163-40647833"
+          ],
+          "status": "VERIFIED"
+        },
+        {
+          "type": "Residence",
+          "date": "1880",
+          "place": "Delaware, Delaware, Ohio, USA; retired farmer, widower",
+          "confidence": "PROVEN",
+          "sourceIds": [
+            "s-gen6-32-6742-23243128"
           ],
           "status": "VERIFIED"
         }
@@ -10603,6 +10760,26 @@
             "gS_2121982128"
           ],
           "status": "TREE ONLY"
+        },
+        {
+          "type": "Record",
+          "date": "",
+          "place": "Son Martin L. Burkepile's marriage record names Catherine Benson (as indexed), wife of Jacob Burkepile, as his mother",
+          "confidence": "PROVEN",
+          "sourceIds": [
+            "s-gen6-41-61378-1201949575"
+          ],
+          "status": "VERIFIED"
+        },
+        {
+          "type": "Residence",
+          "date": "1860",
+          "place": "Saville, Perry, Pennsylvania, USA",
+          "confidence": "PROVEN",
+          "sourceIds": [
+            "s-gen6-41-7667-4309122"
+          ],
+          "status": "VERIFIED"
         }
       ],
       "parents": [],
@@ -11022,6 +11199,26 @@
             "src-ancestry-tree"
           ],
           "status": "TREE ONLY"
+        },
+        {
+          "type": "Residence",
+          "date": "1880",
+          "place": "Highland, Defiance, Ohio, USA",
+          "confidence": "PROVEN",
+          "sourceIds": [
+            "s-gen6-37-6742-44943073"
+          ],
+          "status": "VERIFIED"
+        },
+        {
+          "type": "Record",
+          "date": "1944",
+          "place": "Son George M. Kraft's death certificate names his mother as Catherine White",
+          "confidence": "PROVEN",
+          "sourceIds": [
+            "s-gen6-37-60716-752729354"
+          ],
+          "status": "VERIFIED"
         }
       ],
       "parents": [],
@@ -11371,6 +11568,26 @@
             "gS_1794821491"
           ],
           "status": "TREE ONLY"
+        },
+        {
+          "type": "Record",
+          "date": "1935",
+          "place": "Daughter Elmira D Golden's death record names Lottie Harrie (as indexed), spouse David Bieglow (as indexed)",
+          "confidence": "PROVEN",
+          "sourceIds": [
+            "s-gen6-47-60872-753066882"
+          ],
+          "status": "VERIFIED"
+        },
+        {
+          "type": "Marriage",
+          "date": "23 Aug 1876",
+          "place": "Auglaize, Ohio, to John Fisher",
+          "confidence": "PROVEN",
+          "sourceIds": [
+            "s-gen6-47-61378-901252014"
+          ],
+          "status": "VERIFIED"
         }
       ],
       "parents": [
@@ -11382,8 +11599,8 @@
           "id": "p971412356",
           "marriageDate": "23 Aug 1876",
           "place": ", Auglaize, Ohio, USA",
-          "confidence": "UNPROVEN",
-          "status": "TREE ONLY"
+          "confidence": "PROVEN",
+          "status": "VERIFIED"
         },
         {
           "id": "p970978577",
@@ -12402,6 +12619,16 @@
             "src-ancestry-tree"
           ],
           "status": "TREE ONLY"
+        },
+        {
+          "type": "Record",
+          "date": "1935",
+          "place": "Daughter Elmira D Golden's death certificate names David Bigelow as her father",
+          "confidence": "PROVEN",
+          "sourceIds": [
+            "s-gen6-46-60872-603066882"
+          ],
+          "status": "VERIFIED"
         }
       ],
       "parents": [
@@ -14114,6 +14341,16 @@
             "gS_2121947589"
           ],
           "status": "TREE ONLY"
+        },
+        {
+          "type": "Marriage",
+          "date": "28 Apr 1842",
+          "place": "Perry County, OH, to John Mechling",
+          "confidence": "PROVEN",
+          "sourceIds": [
+            "s-gen6-39-61378-901326839"
+          ],
+          "status": "VERIFIED"
         }
       ],
       "parents": [
@@ -14125,8 +14362,8 @@
           "id": "p1629283278",
           "marriageDate": "28 APR 1842",
           "place": "Perry County, OH",
-          "confidence": "UNPROVEN",
-          "status": "TREE ONLY"
+          "confidence": "PROVEN",
+          "status": "VERIFIED"
         }
       ],
       "children": [
@@ -14415,6 +14652,36 @@
             "src-ancestry-tree"
           ],
           "status": "TREE ONLY"
+        },
+        {
+          "type": "Residence",
+          "date": "1840",
+          "place": "Canaan, Madison, Ohio, USA",
+          "confidence": "PROVEN",
+          "sourceIds": [
+            "s-gen7b-95-8057-2672768"
+          ],
+          "status": "VERIFIED"
+        },
+        {
+          "type": "Residence",
+          "date": "1850",
+          "place": "Moulton, Auglaize, Ohio, USA",
+          "confidence": "PROVEN",
+          "sourceIds": [
+            "s-gen7b-95-8054-13207057"
+          ],
+          "status": "VERIFIED"
+        },
+        {
+          "type": "Marriage",
+          "date": "5 Apr 1832",
+          "place": "Franklin, Ohio, to Jonathan Harris",
+          "confidence": "PROVEN",
+          "sourceIds": [
+            "s-gen7b-95-61378-902265248"
+          ],
+          "status": "VERIFIED"
         }
       ],
       "parents": [
@@ -14426,8 +14693,8 @@
           "id": "p970978583",
           "marriageDate": "5 Apr 1832",
           "place": ", Franklin, Ohio, USA",
-          "confidence": "UNPROVEN",
-          "status": "TREE ONLY"
+          "confidence": "PROVEN",
+          "status": "VERIFIED"
         }
       ],
       "children": [
@@ -14623,6 +14890,16 @@
             "src-ancestry-tree"
           ],
           "status": "TREE ONLY"
+        },
+        {
+          "type": "Residence",
+          "date": "1850",
+          "place": "Moulton, Auglaize, Ohio, USA",
+          "confidence": "PROVEN",
+          "sourceIds": [
+            "s-gen9-191-8054-13207046"
+          ],
+          "status": "VERIFIED"
         }
       ],
       "parents": [],
@@ -15599,6 +15876,47 @@
             "src-ancestry-tree"
           ],
           "status": "TREE ONLY"
+        },
+        {
+          "type": "Residence",
+          "date": "1870",
+          "place": "Leesburg, Pharisburg, Union, Ohio, USA; farmer",
+          "confidence": "PROVEN",
+          "sourceIds": [
+            "s-gen6-42-7163-37728478",
+            "s-gen6-42-1276-6115865"
+          ],
+          "status": "VERIFIED"
+        },
+        {
+          "type": "Residence",
+          "date": "1880",
+          "place": "Washington, Paulding, Ohio, USA; farmer",
+          "confidence": "PROVEN",
+          "sourceIds": [
+            "s-gen6-42-6742-26470757"
+          ],
+          "status": "VERIFIED"
+        },
+        {
+          "type": "Residence",
+          "date": "1850",
+          "place": "McKean, Licking, Ohio, USA; laborer",
+          "confidence": "PROVEN",
+          "sourceIds": [
+            "s-gen6-42-8054-14073168"
+          ],
+          "status": "VERIFIED"
+        },
+        {
+          "type": "Residence",
+          "date": "1 Jul 1863",
+          "place": "Union, Ohio, USA",
+          "confidence": "PROVEN",
+          "sourceIds": [
+            "s-gen6-42-1666-1416815"
+          ],
+          "status": "VERIFIED"
         }
       ],
       "parents": [],
@@ -16943,6 +17261,66 @@
             "src-ancestry-tree"
           ],
           "status": "TREE ONLY"
+        },
+        {
+          "type": "Marriage",
+          "date": "14 Dec 1788",
+          "place": "Dummerston, Vermont, to Susanna Kathan",
+          "confidence": "PROVEN",
+          "sourceIds": [
+            "s-gen9-184-4661-46844"
+          ],
+          "status": "VERIFIED"
+        },
+        {
+          "type": "Residence",
+          "date": "1840",
+          "place": "Brown, Franklin, Ohio, USA",
+          "confidence": "PROVEN",
+          "sourceIds": [
+            "s-gen9-184-8057-1699634"
+          ],
+          "status": "VERIFIED"
+        },
+        {
+          "type": "Residence",
+          "date": "1800",
+          "place": "Charlton, Saratoga, New York",
+          "confidence": "PROVEN",
+          "sourceIds": [
+            "s-gen9-184-7590-289538"
+          ],
+          "status": "VERIFIED"
+        },
+        {
+          "type": "Residence",
+          "date": "6 Aug 1810",
+          "place": "Stillwater, Saratoga, New York, USA",
+          "confidence": "PROVEN",
+          "sourceIds": [
+            "s-gen9-184-7613-324950"
+          ],
+          "status": "VERIFIED"
+        },
+        {
+          "type": "Probate",
+          "date": "28 May 1842",
+          "place": "Franklin, Ohio, USA",
+          "confidence": "PROVEN",
+          "sourceIds": [
+            "s-gen9-184-8801-7366285"
+          ],
+          "status": "VERIFIED"
+        },
+        {
+          "type": "Residence",
+          "date": "1802",
+          "place": "New York, USA",
+          "confidence": "PROVEN",
+          "sourceIds": [
+            "s-gen9-184-6771-293902"
+          ],
+          "status": "VERIFIED"
         }
       ],
       "parents": [],
@@ -16951,8 +17329,8 @@
           "id": "p948572103",
           "marriageDate": "",
           "place": "",
-          "confidence": "UNPROVEN",
-          "status": "TREE ONLY"
+          "confidence": "PROVEN",
+          "status": "VERIFIED"
         }
       ],
       "children": [
@@ -20636,6 +21014,36 @@
             "gS_2121947589"
           ],
           "status": "TREE ONLY"
+        },
+        {
+          "type": "Residence",
+          "date": "1850",
+          "place": "Centre, Perry, Pennsylvania, USA; stone mason",
+          "confidence": "PROVEN",
+          "sourceIds": [
+            "s-gen6-40-8054-4824122"
+          ],
+          "status": "VERIFIED"
+        },
+        {
+          "type": "Burial",
+          "date": "",
+          "place": "Asbury Cemetery (death notice, 21 Apr 1886, Marysville, Ohio)",
+          "confidence": "PROVEN",
+          "sourceIds": [
+            "s-gen6-40-media-8"
+          ],
+          "status": "VERIFIED"
+        },
+        {
+          "type": "Record",
+          "date": "",
+          "place": "Son Martin L. Burkepile's marriage record names Jacob Burkepile as a parent",
+          "confidence": "PROVEN",
+          "sourceIds": [
+            "s-gen6-40-61378-1051949575"
+          ],
+          "status": "VERIFIED"
         }
       ],
       "parents": [
@@ -20816,12 +21224,13 @@
           "type": "Residence",
           "date": "1860",
           "place": "Highland, Defiance, Ohio",
-          "confidence": "UNPROVEN",
+          "confidence": "PROVEN",
           "sourceIds": [
             "src-ancestry-tree",
-            "gS_2121982462"
+            "gS_2121982462",
+            "s-gen6-36-1276-5761945"
           ],
-          "status": "TREE ONLY"
+          "status": "VERIFIED"
         },
         {
           "type": "Residence",
@@ -24388,6 +24797,46 @@
             "src-ancestry-tree"
           ],
           "status": "TREE ONLY"
+        },
+        {
+          "type": "Residence",
+          "date": "1850",
+          "place": "Perry, Allen, Ohio, USA; farmer",
+          "confidence": "PROVEN",
+          "sourceIds": [
+            "s-gen6-38-8054-13123320"
+          ],
+          "status": "VERIFIED"
+        },
+        {
+          "type": "Record",
+          "date": "",
+          "place": "Family headstone: John Mechling 1820-1866",
+          "confidence": "PROVEN",
+          "sourceIds": [
+            "s-gen6-38-media-9"
+          ],
+          "status": "VERIFIED"
+        },
+        {
+          "type": "Marriage",
+          "date": "28 Apr 1842",
+          "place": "Perry County, OH, to Elizabeth Ridenhour",
+          "confidence": "PROVEN",
+          "sourceIds": [
+            "s-gen6-38-61378-1326839"
+          ],
+          "status": "VERIFIED"
+        },
+        {
+          "type": "Record",
+          "date": "",
+          "place": "Will of John Michling, Allen County, Ohio, Will Record, Vol. B",
+          "confidence": "PROVEN",
+          "sourceIds": [
+            "s-gen6-38-8801-15465712"
+          ],
+          "status": "VERIFIED"
         }
       ],
       "parents": [
@@ -24406,8 +24855,8 @@
           "id": "p1629282915",
           "marriageDate": "28 APR 1842",
           "place": "Perry County, OH",
-          "confidence": "UNPROVEN",
-          "status": "TREE ONLY"
+          "confidence": "PROVEN",
+          "status": "VERIFIED"
         }
       ],
       "children": [
@@ -25777,12 +26226,13 @@
           "type": "Residence",
           "date": "1870",
           "place": "Logan, Auglaize, Ohio",
-          "confidence": "UNPROVEN",
+          "confidence": "PROVEN",
           "sourceIds": [
             "src-ancestry-tree",
-            "gS_2122003003"
+            "gS_2122003003",
+            "s-gen7b-92-1276-5632659"
           ],
-          "status": "TREE ONLY"
+          "status": "VERIFIED"
         },
         {
           "type": "Death",
@@ -25795,6 +26245,46 @@
             "gS_2133407593"
           ],
           "status": "TREE ONLY"
+        },
+        {
+          "type": "Marriage",
+          "date": "12 Jul 1827",
+          "place": "Madison, Ohio, to Polly Hines",
+          "confidence": "PROVEN",
+          "sourceIds": [
+            "s-gen7b-92-61378-1916948"
+          ],
+          "status": "VERIFIED"
+        },
+        {
+          "type": "Residence",
+          "date": "1830",
+          "place": "Canaan, Madison, Ohio, USA",
+          "confidence": "PROVEN",
+          "sourceIds": [
+            "s-gen7b-92-8058-1614775"
+          ],
+          "status": "VERIFIED"
+        },
+        {
+          "type": "Residence",
+          "date": "1840",
+          "place": "Brown, Franklin, Ohio, USA",
+          "confidence": "PROVEN",
+          "sourceIds": [
+            "s-gen7b-92-8057-1699635"
+          ],
+          "status": "VERIFIED"
+        },
+        {
+          "type": "Probate",
+          "date": "8 Apr 1876",
+          "place": "Auglaize, Ohio, USA",
+          "confidence": "PROVEN",
+          "sourceIds": [
+            "s-gen7b-92-8801-15351538"
+          ],
+          "status": "VERIFIED"
         }
       ],
       "parents": [
@@ -25806,8 +26296,8 @@
           "id": "p950250252",
           "marriageDate": "12 Jul 1827",
           "place": ", Madison, Ohio, USA",
-          "confidence": "UNPROVEN",
-          "status": "TREE ONLY"
+          "confidence": "PROVEN",
+          "status": "VERIFIED"
         }
       ],
       "children": [
@@ -26015,6 +26505,16 @@
             "gS_1073639802"
           ],
           "status": "TREE ONLY"
+        },
+        {
+          "type": "Marriage",
+          "date": "5 Apr 1832",
+          "place": "Franklin, Ohio, to Elizabeth Bradford",
+          "confidence": "PROVEN",
+          "sourceIds": [
+            "s-gen7b-94-61378-2265248"
+          ],
+          "status": "VERIFIED"
         }
       ],
       "parents": [
@@ -26026,8 +26526,8 @@
           "id": "p970978580",
           "marriageDate": "5 Apr 1832",
           "place": ", Franklin, Ohio, USA",
-          "confidence": "UNPROVEN",
-          "status": "TREE ONLY"
+          "confidence": "PROVEN",
+          "status": "VERIFIED"
         }
       ],
       "children": [
@@ -26118,6 +26618,16 @@
             "src-ancestry-tree"
           ],
           "status": "TREE ONLY"
+        },
+        {
+          "type": "Residence",
+          "date": "7 Aug 1820",
+          "place": "Newcastle, Coshocton, Ohio, USA",
+          "confidence": "PROVEN",
+          "sourceIds": [
+            "s-gen9-190-7734-1344745"
+          ],
+          "status": "VERIFIED"
         }
       ],
       "parents": [
@@ -32803,6 +33313,56 @@
             "src-ancestry-tree"
           ],
           "status": "TREE ONLY"
+        },
+        {
+          "type": "Residence",
+          "date": "1860",
+          "place": "Logan, Wapakoneta, Auglaize, Ohio, USA",
+          "confidence": "PROVEN",
+          "sourceIds": [
+            "s-gen7b-93-7667-42908361"
+          ],
+          "status": "VERIFIED"
+        },
+        {
+          "type": "Residence",
+          "date": "1850",
+          "place": "Brown, Franklin, Ohio, USA",
+          "confidence": "PROVEN",
+          "sourceIds": [
+            "s-gen7b-93-8054-19508193"
+          ],
+          "status": "VERIFIED"
+        },
+        {
+          "type": "Residence",
+          "date": "1870",
+          "place": "Logan, Auglaize, Ohio, USA; Keeping House",
+          "confidence": "PROVEN",
+          "sourceIds": [
+            "s-gen7b-93-7163-39474211"
+          ],
+          "status": "VERIFIED"
+        },
+        {
+          "type": "Residence",
+          "date": "1830",
+          "place": "Canaan, Madison, Ohio, USA",
+          "confidence": "PROVEN",
+          "sourceIds": [
+            "s-gen7b-93-8058-1614775"
+          ],
+          "status": "VERIFIED"
+        },
+        {
+          "type": "Marriage",
+          "date": "12 Jul 1827",
+          "place": "Madison, Ohio, to Jonathan Bigelow",
+          "confidence": "PROVEN",
+          "sourceIds": [
+            "s-gen7b-93-61378-901916948"
+          ],
+          "status": "VERIFIED"
         }
       ],
       "parents": [],
@@ -32811,8 +33371,8 @@
           "id": "p950250253",
           "marriageDate": "12 Jul 1827",
           "place": ", Madison, Ohio, USA",
-          "confidence": "UNPROVEN",
-          "status": "TREE ONLY"
+          "confidence": "PROVEN",
+          "status": "VERIFIED"
         }
       ],
       "children": [
@@ -35106,6 +35666,36 @@
             "src-ancestry-tree"
           ],
           "status": "TREE ONLY"
+        },
+        {
+          "type": "Residence",
+          "date": "1850",
+          "place": "McKean, Licking, Ohio, USA",
+          "confidence": "PROVEN",
+          "sourceIds": [
+            "s-gen6-43-8054-14073169"
+          ],
+          "status": "VERIFIED"
+        },
+        {
+          "type": "Residence",
+          "date": "1870",
+          "place": "Leesburg, Pharisburg, Union, Ohio, USA; keeping house",
+          "confidence": "PROVEN",
+          "sourceIds": [
+            "s-gen6-43-7163-37728479"
+          ],
+          "status": "VERIFIED"
+        },
+        {
+          "type": "Residence",
+          "date": "1880",
+          "place": "Washington, Paulding, Ohio, USA; housekeeper",
+          "confidence": "PROVEN",
+          "sourceIds": [
+            "s-gen6-43-6742-45344621"
+          ],
+          "status": "VERIFIED"
         }
       ],
       "parents": [],
@@ -36885,6 +37475,46 @@
             "src-ancestry-tree"
           ],
           "status": "TREE ONLY"
+        },
+        {
+          "type": "Residence",
+          "date": "1800",
+          "place": "Charlton, Saratoga, New York",
+          "confidence": "PROVEN",
+          "sourceIds": [
+            "s-gen9-185-7590-289538"
+          ],
+          "status": "VERIFIED"
+        },
+        {
+          "type": "Residence",
+          "date": "7 Aug 1820",
+          "place": "Darby, Madison, Ohio, USA",
+          "confidence": "PROVEN",
+          "sourceIds": [
+            "s-gen9-185-7734-94370"
+          ],
+          "status": "VERIFIED"
+        },
+        {
+          "type": "Residence",
+          "date": "1830",
+          "place": "Canaan, Madison, Ohio, USA",
+          "confidence": "PROVEN",
+          "sourceIds": [
+            "s-gen9-185-8058-1614771"
+          ],
+          "status": "VERIFIED"
+        },
+        {
+          "type": "Residence",
+          "date": "6 Aug 1810",
+          "place": "Stillwater, Saratoga, New York, USA",
+          "confidence": "PROVEN",
+          "sourceIds": [
+            "s-gen9-185-7613-324950"
+          ],
+          "status": "VERIFIED"
         }
       ],
       "parents": [],
@@ -40161,7 +40791,8 @@
           "confidence": "PROVEN",
           "sourceIds": [
             "s-fag-phebe-harris",
-            "s-lazarus-phebe-headstone-photo"
+            "s-lazarus-phebe-headstone-photo",
+            "s-gen7b-65-media-4"
           ],
           "status": "VERIFIED"
         },
@@ -40235,7 +40866,9 @@
           "place": "Revolutionary War militia service: private, 6th Class, Capt. James Craven's Company, 5th Battalion, Washington Co., Pennsylvania militia (undated roll; PA Archives, 6th Ser., Vol. II, 1906, pp. 200-201)",
           "confidence": "PROVEN",
           "sourceIds": [
-            "s-pa-arch-6s2-militia"
+            "s-pa-arch-6s2-militia",
+            "s-gen9-130-63651-122466",
+            "s-gen9-130-media-5"
           ],
           "status": "VERIFIED"
         },
@@ -42228,6 +42861,517 @@
       "citation": "Background reference. A. B. C. Hitchcock, History of Shelby County, Ohio (1913). Does not name Ezra Cary. Lists the Careys among the first settlers from 1805 (p. 21). George Carey petition to alter the Mill Creek road mentions Rufus Carey's land and rope works and Elias Carey's house (p. 114). Cephas Carey served as a grand juror (pp. 91, 102, 134, 138, 142) and received wolf bounties in 1819 and 1821 (pp. 155-156). Checked 30 Dec 2026.",
       "url": "https://archive.org/details/historyofshelbyc00hitc",
       "kind": "book"
+    },
+    {
+      "id": "s-gen6-32-media-4",
+      "title": "William Harris Headstone",
+      "citation": "Shared media on Ancestry. Headstone reads \"Wm Harris, died Jan. 3, 1889, aged 87 Y. 8 M. 28 D.\" Checked 30 Dec 2026.",
+      "url": "https://www.ancestry.com/mediaui-viewer/tree/191347016/person/242493277692/media/b5ce9c42-ba99-450f-9fdc-a5b32d7fe954?destTreeId=4248514&destPersonId=-1598080962",
+      "kind": "record"
+    },
+    {
+      "id": "s-gen6-32-8054-13516203",
+      "title": "1850 United States Federal Census - William Harris",
+      "citation": "Ancestry, 1850 United States Federal Census, collection 8054, record 13516203. Concord, Delaware, Ohio: Wm Harris, 49, farmer, born Virginia; with Mariah N Harris and children including Thomas. Checked 30 Dec 2026.",
+      "url": "https://www.ancestry.com/search/collections/8054/records/13516203",
+      "kind": "record"
+    },
+    {
+      "id": "s-gen6-32-7163-40647833",
+      "title": "1870 United States Federal Census - William Harris",
+      "citation": "Ancestry, 1870 United States Federal Census, collection 7163, record 40647833. Concord, Delaware, Ohio: William Harris (indexed William Hains [William Harris]), 69, farmer, born Virginia; Mariah and Phebie. Checked 30 Dec 2026.",
+      "url": "https://www.ancestry.com/search/collections/7163/records/40647833",
+      "kind": "record"
+    },
+    {
+      "id": "s-gen6-32-6742-23243128",
+      "title": "1880 United States Federal Census - William Harris",
+      "citation": "Ancestry, 1880 United States Federal Census, collection 6742, record 23243128. Delaware, Delaware, Ohio: William Harris, 79, widower, retired farmer, born Virginia; living with daughter Pheba Harris. Checked 30 Dec 2026.",
+      "url": "https://www.ancestry.com/search/collections/6742/records/23243128",
+      "kind": "record"
+    },
+    {
+      "id": "s-gen6-32-1276-5737779",
+      "title": "U.S., Selected Federal Census Non-Population Schedules, 1850-1880 - William Harris",
+      "citation": "Ancestry, U.S., Selected Federal Census Non-Population Schedules, 1850-1880, collection 1276, record 5737779. Agricultural schedule, 2 Sep 1850, Concord, Delaware, Ohio: Wm Harris, line 18. Checked 30 Dec 2026.",
+      "url": "https://www.ancestry.com/search/collections/1276/records/5737779",
+      "kind": "record"
+    },
+    {
+      "id": "s-gen6-33-8054-13516204",
+      "title": "1850 United States Federal Census - Maria A. James",
+      "citation": "Ancestry, 1850 United States Federal Census, collection 8054, record 13516204. Concord, Delaware, Ohio: Mariah N Harris in the household of Wm Harris, with children including Thomas. Checked 30 Dec 2026.",
+      "url": "https://www.ancestry.com/search/collections/8054/records/13516204",
+      "kind": "record"
+    },
+    {
+      "id": "s-gen6-33-7667-42995113",
+      "title": "1860 United States Federal Census - Maria A. James",
+      "citation": "Ancestry, 1860 United States Federal Census, collection 7667, record 42995113. Concord, Dublin, Delaware, Ohio, p. 254: Mariah Hains in the household of William Hains. Checked 30 Dec 2026.",
+      "url": "https://www.ancestry.com/search/collections/7667/records/42995113",
+      "kind": "record"
+    },
+    {
+      "id": "s-gen6-33-61378-1202094586",
+      "title": "Ohio, U.S., County Marriage Records, 1774-1993 - Maria A. James",
+      "citation": "Ancestry, Ohio, U.S., County Marriage Records, 1774-1993, collection 61378, record 1202094586. Marriage record of Thomas J. Harris names him as child of William Harris and Maria A. James. Checked 30 Dec 2026.",
+      "url": "https://www.ancestry.com/search/collections/61378/records/1202094586",
+      "kind": "record"
+    },
+    {
+      "id": "s-gen6-36-1276-5761945",
+      "title": "U.S., Selected Federal Census Non-Population Schedules, 1850-1880 - Jacob Kraft",
+      "citation": "Ancestry, U.S., Selected Federal Census Non-Population Schedules, 1850-1880, collection 1276, record 5761945. Agricultural schedule, 20 Jun 1860, Highlands, Defiance, Ohio: Jacob Kraft, line 8. Checked 30 Dec 2026.",
+      "url": "https://www.ancestry.com/search/collections/1276/records/5761945",
+      "kind": "record"
+    },
+    {
+      "id": "s-gen6-37-6742-44943073",
+      "title": "1880 United States Federal Census - Catherine White",
+      "citation": "Ancestry, 1880 United States Federal Census, collection 6742, record 44943073. Highland, Defiance, Ohio: Katey Kraft, 58, wife of Jacob, born Pennsylvania. Checked 30 Dec 2026.",
+      "url": "https://www.ancestry.com/search/collections/6742/records/44943073",
+      "kind": "record"
+    },
+    {
+      "id": "s-gen6-37-60716-752729354",
+      "title": "Indiana, U.S., Death Certificates, 1899-2017 - Catherine White",
+      "citation": "Ancestry, Indiana, U.S., Death Certificates, 1899-2017, collection 60716, record 752729354. 1944 Indiana death certificate of George M. Kraft, born Ohio to Jacob Kraft and Catherine White. Checked 30 Dec 2026.",
+      "url": "https://www.ancestry.com/search/collections/60716/records/752729354",
+      "kind": "record"
+    },
+    {
+      "id": "s-gen6-38-8054-13123320",
+      "title": "1850 United States Federal Census - John Mechling",
+      "citation": "Ancestry, 1850 United States Federal Census, collection 8054, record 13123320. Perry, Allen, Ohio: John Mechlin [Mechling], 30, farmer, born Ohio; Elisabeth and children. Checked 30 Dec 2026.",
+      "url": "https://www.ancestry.com/search/collections/8054/records/13123320",
+      "kind": "record"
+    },
+    {
+      "id": "s-gen6-38-media-9",
+      "title": "John Mechling",
+      "citation": "Shared media on Ancestry. Family headstone: John Mechling 1820-1866; Elizabeth Mechling 1823-1858; Mary Mechling, with partly unclear dates. Checked 30 Dec 2026.",
+      "url": "https://www.ancestry.com/mediaui-viewer/tree/79917084/person/38404644418/media/81afeedf-d9e8-437b-ae34-024e6633eac6?destTreeId=4248514&destPersonId=-1629283278",
+      "kind": "record"
+    },
+    {
+      "id": "s-gen6-38-61378-1326839",
+      "title": "Ohio, U.S., County Marriage Records, 1774-1993 - John Mechling",
+      "citation": "Ancestry, Ohio, U.S., County Marriage Records, 1774-1993, collection 61378, record 1326839. John Mechling married Elizabeth Ridenhour, 28 Apr 1842, Perry, Ohio. Checked 30 Dec 2026.",
+      "url": "https://www.ancestry.com/search/collections/61378/records/1326839",
+      "kind": "record"
+    },
+    {
+      "id": "s-gen6-38-8801-15465712",
+      "title": "Ohio, U.S., Wills and Probate Records, 1786-1998 - John Mechling",
+      "citation": "Ancestry, Ohio, U.S., Wills and Probate Records, 1786-1998, collection 8801, record 15465712. Will of John Michling, Allen, Ohio; Will Record, Vol. B; wife Ann Mary Michling. The indexed probate date, 20 Sep 1866, precedes his recorded death on 23 Sep 1866 and is not used. Checked 30 Dec 2026.",
+      "url": "https://www.ancestry.com/search/collections/8801/records/15465712",
+      "kind": "record"
+    },
+    {
+      "id": "s-gen6-39-61378-901326839",
+      "title": "Ohio, U.S., County Marriage Records, 1774-1993 - Elisabeth Ridenour",
+      "citation": "Ancestry, Ohio, U.S., County Marriage Records, 1774-1993, collection 61378, record 901326839. Elizabeth Ridenhour married John Mechling, 28 Apr 1842, Perry, Ohio. Checked 30 Dec 2026.",
+      "url": "https://www.ancestry.com/search/collections/61378/records/901326839",
+      "kind": "record"
+    },
+    {
+      "id": "s-gen6-40-8054-4824122",
+      "title": "1850 United States Federal Census - Jacob C. Burkepile",
+      "citation": "Ancestry, 1850 United States Federal Census, collection 8054, record 4824122. Centre, Perry, Pennsylvania: Jacob Burkepile, stone mason; Catharine and children. Checked 30 Dec 2026.",
+      "url": "https://www.ancestry.com/search/collections/8054/records/4824122",
+      "kind": "record"
+    },
+    {
+      "id": "s-gen6-40-media-8",
+      "title": "Jacob Burkepile Death Notice",
+      "citation": "Shared media on Ancestry. Newspaper death notice, 21 Apr 1886, Marysville, Ohio: Jacob Burkepile died suddenly, aged about 71; buried Asbury Cemetery. Checked 30 Dec 2026.",
+      "url": "https://www.ancestry.com/mediaui-viewer/tree/7951912/person/-190149328/media/f35f5d50-c86e-40bd-8923-33eacafbec52?destTreeId=4248514&destPersonId=-1599442962",
+      "kind": "record"
+    },
+    {
+      "id": "s-gen6-40-61378-1051949575",
+      "title": "Ohio, U.S., County Marriage Records, 1774-1993 - Jacob C. Burkepile",
+      "citation": "Ancestry, Ohio, U.S., County Marriage Records, 1774-1993, collection 61378, record 1051949575. Marriage record of Martin L. Burkepile names his parents as Jacob Burkepile and Catherine Benson (as indexed). Checked 30 Dec 2026.",
+      "url": "https://www.ancestry.com/search/collections/61378/records/1051949575",
+      "kind": "record"
+    },
+    {
+      "id": "s-gen6-41-61378-1201949575",
+      "title": "Ohio, U.S., County Marriage Records, 1774-1993 - Catherine Bowersman",
+      "citation": "Ancestry, Ohio, U.S., County Marriage Records, 1774-1993, collection 61378, record 1201949575. Marriage record of Martin L. Burkepile indexes his mother as Catherine Benson [Catherine Bowersman or Bowserman], spouse Jacob Burkepile. Checked 30 Dec 2026.",
+      "url": "https://www.ancestry.com/search/collections/61378/records/1201949575",
+      "kind": "record"
+    },
+    {
+      "id": "s-gen6-41-7667-4309122",
+      "title": "1860 United States Federal Census - Catherine Bowersman",
+      "citation": "Ancestry, 1860 United States Federal Census, collection 7667, record 4309122. Saville, Roseburg, Perry, Pennsylvania: Catharine, in the Jacob Burkepile household. Checked 30 Dec 2026.",
+      "url": "https://www.ancestry.com/search/collections/7667/records/4309122",
+      "kind": "record"
+    },
+    {
+      "id": "s-gen6-42-7163-37728478",
+      "title": "1870 United States Federal Census - Emanuel Mackling",
+      "citation": "Ancestry, 1870 United States Federal Census, collection 7163, record 37728478. Leesburg, Union, Ohio: Emanuel Mading [Mackling], 44, farmer, born Pennsylvania; Rhoda and children. Checked 30 Dec 2026.",
+      "url": "https://www.ancestry.com/search/collections/7163/records/37728478",
+      "kind": "record"
+    },
+    {
+      "id": "s-gen6-42-6742-26470757",
+      "title": "1880 United States Federal Census - Emanuel Mackling",
+      "citation": "Ancestry, 1880 United States Federal Census, collection 6742, record 26470757. Washington, Paulding, Ohio: Emanuel Mechling, 54, farmer, born Pennsylvania; Roda and William. Checked 30 Dec 2026.",
+      "url": "https://www.ancestry.com/search/collections/6742/records/26470757",
+      "kind": "record"
+    },
+    {
+      "id": "s-gen6-42-8054-14073168",
+      "title": "1850 United States Federal Census - Emanuel Mackling",
+      "citation": "Ancestry, 1850 United States Federal Census, collection 8054, record 14073168. McKean, Licking, Ohio: Emanuel Mackling, 24, laborer, born Pennsylvania; Roda and children. Checked 30 Dec 2026.",
+      "url": "https://www.ancestry.com/search/collections/8054/records/14073168",
+      "kind": "record"
+    },
+    {
+      "id": "s-gen6-42-1666-1416815",
+      "title": "U.S., Civil War Draft Registrations Records, 1863-1865 - Emanuel Mackling",
+      "citation": "Ancestry, U.S., Civil War Draft Registrations Records, 1863-1865, collection 1666, record 1416815. Civil War draft registration: Emanuel Mackling, 38, born Pennsylvania; 1 Jul 1863, Union, Ohio; 8th Congressional District, Class 2. Checked 30 Dec 2026.",
+      "url": "https://www.ancestry.com/search/collections/1666/records/1416815",
+      "kind": "record"
+    },
+    {
+      "id": "s-gen6-42-1276-6115865",
+      "title": "U.S., Selected Federal Census Non-Population Schedules, 1850-1880 - Emanuel Mackling",
+      "citation": "Ancestry, U.S., Selected Federal Census Non-Population Schedules, 1850-1880, collection 1276, record 6115865. Agricultural schedule, 3 Aug 1870, Leesburg, Union, Ohio: Emanuel C Mackling, line 14. Checked 30 Dec 2026.",
+      "url": "https://www.ancestry.com/search/collections/1276/records/6115865",
+      "kind": "record"
+    },
+    {
+      "id": "s-gen6-43-8054-14073169",
+      "title": "1850 United States Federal Census - Roda Tuttle",
+      "citation": "Ancestry, 1850 United States Federal Census, collection 8054, record 14073169. McKean, Licking, Ohio: Roda Mackling, with husband Emanuel and children. Checked 30 Dec 2026.",
+      "url": "https://www.ancestry.com/search/collections/8054/records/14073169",
+      "kind": "record"
+    },
+    {
+      "id": "s-gen6-43-7163-37728479",
+      "title": "1870 United States Federal Census - Roda Tuttle",
+      "citation": "Ancestry, 1870 United States Federal Census, collection 7163, record 37728479. Leesburg, Union, Ohio: Rhoda Mading, keeping house; husband Emanuel and children. Checked 30 Dec 2026.",
+      "url": "https://www.ancestry.com/search/collections/7163/records/37728479",
+      "kind": "record"
+    },
+    {
+      "id": "s-gen6-43-6742-45344621",
+      "title": "1880 United States Federal Census - Roda Tuttle",
+      "citation": "Ancestry, 1880 United States Federal Census, collection 6742, record 45344621. Washington, Paulding, Ohio: Roda Mechling, housekeeper; husband Emanuel and son William. Checked 30 Dec 2026.",
+      "url": "https://www.ancestry.com/search/collections/6742/records/45344621",
+      "kind": "record"
+    },
+    {
+      "id": "s-gen6-44-media-4",
+      "title": "Andrew A. Gillette obituary",
+      "citation": "Shared media on Ancestry. Newspaper obituary: Andrew A. Gillett, aged 82, died at Waldo on Friday from pneumonia; Civil War veteran. Names sons John and Charles of Paulding County and daughter Mrs. George McClellan. Checked 30 Dec 2026.",
+      "url": "https://www.ancestry.com/mediaui-viewer/tree/23066983/person/1398707321/media/e3a82bc3-6bd3-4213-8bb0-7a195624783a?destTreeId=4248514&destPersonId=24678905196",
+      "kind": "record"
+    },
+    {
+      "id": "s-gen6-44-media-10",
+      "title": "Andrew Gillette military marker",
+      "citation": "Shared media on Ancestry. Military marker for Andrew A. Gillett, Co. I, 174 Ohio Inf. The uploader says it was erected in 1935. Checked 30 Dec 2026.",
+      "url": "https://www.ancestry.com/mediaui-viewer/tree/23066983/person/1398707321/media/e19b79d3-b9e4-4035-aeb2-9a5c4a924b2a?destTreeId=4248514&destPersonId=24678905196",
+      "kind": "record"
+    },
+    {
+      "id": "s-gen6-44-6742-18171538",
+      "title": "1880 United States Federal Census - Andrew Gillette",
+      "citation": "Ancestry, 1880 United States Federal Census, collection 6742, record 18171538. Waldo, Marion, Ohio: Andrew Gillet, 51, carpenter, born Ohio. Checked 30 Dec 2026.",
+      "url": "https://www.ancestry.com/search/collections/6742/records/18171538",
+      "kind": "record"
+    },
+    {
+      "id": "s-gen6-44-7602-41033693",
+      "title": "1900 United States Federal Census - Andrew Gillette",
+      "citation": "Ancestry, 1900 United States Federal Census, collection 7602, record 41033693. Waldo, Marion, Ohio: Andrew A Gillett, born Feb 1830, Ohio; farm laborer. Checked 30 Dec 2026.",
+      "url": "https://www.ancestry.com/search/collections/7602/records/41033693",
+      "kind": "record"
+    },
+    {
+      "id": "s-gen6-44-7163-38618317",
+      "title": "1870 United States Federal Census - Andrew Gillette",
+      "citation": "Ancestry, 1870 United States Federal Census, collection 7163, record 38618317. Waldo, Marion, Ohio: Andrew A Gillott, 40, born Ohio; farm laborer. Checked 30 Dec 2026.",
+      "url": "https://www.ancestry.com/search/collections/7163/records/38618317",
+      "kind": "record"
+    },
+    {
+      "id": "s-gen6-44-5763-5980068",
+      "title": "Ohio, U.S., Death Records, 1908-1932, 1938-2022 - Andrew Gillette",
+      "citation": "Ancestry, Ohio, U.S., Death Records, 1908-1932, 1938-2022, collection 5763, record 5980068. Andru A Gillet, died 8 Mar 1912, Waldo, Marion, Ohio. Checked 30 Dec 2026.",
+      "url": "https://www.ancestry.com/search/collections/5763/records/5980068",
+      "kind": "record"
+    },
+    {
+      "id": "s-gen6-46-60872-603066882",
+      "title": "Michigan, U.S., Death Records, 1867-2025 - David Bigelow",
+      "citation": "Ancestry, Michigan, U.S., Death Records, 1867-2025, collection 60872, record 603066882. Death certificate of Elmira D Golden, 1935: father David Bigelow, born Ohio; mother Lottie Harris, born Ohio. Checked 30 Dec 2026.",
+      "url": "https://www.ancestry.com/search/collections/60872/records/603066882",
+      "kind": "record"
+    },
+    {
+      "id": "s-gen6-47-60872-753066882",
+      "title": "Michigan, U.S., Death Records, 1867-2025 - Charlotte Harris",
+      "citation": "Ancestry, Michigan, U.S., Death Records, 1867-2025, collection 60872, record 753066882. Death record of Elmira D Golden: Lottie Harrie; spouse David Bieglow; child Elmira D Golden. Checked 30 Dec 2026.",
+      "url": "https://www.ancestry.com/search/collections/60872/records/753066882",
+      "kind": "record"
+    },
+    {
+      "id": "s-gen6-47-61378-901252014",
+      "title": "Ohio, U.S., County Marriage Records, 1774-1993 - Charlotte Harris",
+      "citation": "Ancestry, Ohio, U.S., County Marriage Records, 1774-1993, collection 61378, record 901252014. Charlotte Harris married John Fisher, 23 Aug 1876, Auglaize, Ohio. Checked 30 Dec 2026.",
+      "url": "https://www.ancestry.com/search/collections/61378/records/901252014",
+      "kind": "record"
+    },
+    {
+      "id": "s-gen6-35-8801-13499955",
+      "title": "Ohio, U.S., Wills and Probate Records, 1786-1998 - Rebecca Edelblute",
+      "citation": "Ancestry, Ohio, U.S., Wills and Probate Records, 1786-1998, collection 8801, record 13499955. Probate, 16 Nov 1864, Delaware, Ohio, USA; Rebecca Edelblute. Checked 30 Dec 2026.",
+      "url": "https://www.ancestry.com/search/collections/8801/records/13499955",
+      "kind": "record"
+    },
+    {
+      "id": "s-gen6-35-1276-5763321",
+      "title": "U.S., Selected Federal Census Non-Population Schedules, 1850-1880 - Rebecca Edelblute",
+      "citation": "Ancestry, U.S., Selected Federal Census Non-Population Schedules, 1850-1880, collection 1276, record 5763321. Non-population census schedule, June 1860, Delaware, Delaware, Ohio: Rebecca Edelblute. Checked 30 Dec 2026.",
+      "url": "https://www.ancestry.com/search/collections/1276/records/5763321",
+      "kind": "record"
+    },
+    {
+      "id": "s-gen7b-65-media-4",
+      "title": "HARRIS",
+      "citation": "Shared media on Ancestry. Readable shared headstone: Lazarus Harris died Mar 15, 1815, aged 48 years; Phebe, his wife, died June 4, 1846, aged 76 years. Checked 30 Dec 2026.",
+      "url": "https://www.ancestry.com/mediaui-viewer/tree/26425980/person/340062901208/media/19fb505d-c6c9-4e77-acb3-64631c923a5f?destTreeId=4248514&destPersonId=202818239300",
+      "kind": "record"
+    },
+    {
+      "id": "s-gen7b-71-8057-3321313",
+      "title": "1840 United States Federal Census - Catharine Seibert",
+      "citation": "Ancestry, 1840 United States Federal Census, collection 8057, record 3321313. Catharine Eddlebbite, Liberty, Licking, Ohio, 1840. Checked 30 Dec 2026.",
+      "url": "https://www.ancestry.com/search/collections/8057/records/3321313",
+      "kind": "record"
+    },
+    {
+      "id": "s-gen7b-76-media-1",
+      "title": "William Mechling and his two wives headstones",
+      "citation": "Shared media on Ancestry. William Mechling buried between his first and second wives in St. Paul’s Cemetery, Glenford, Ohio; 23 Oct 1784–18 Apr 1855. Checked 30 Dec 2026.",
+      "url": "https://www.ancestry.com/mediaui-viewer/tree/28268668/person/12022247552/media/0fce0957-1c2c-449e-abe4-acdca1059918?destTreeId=4248514&destPersonId=6127537105",
+      "kind": "record"
+    },
+    {
+      "id": "s-gen7b-76-8058-356605",
+      "title": "1830 United States Federal Census - Wilhelm William Mechling",
+      "citation": "Ancestry, 1830 United States Federal Census, collection 8058, record 356605. William Mechling, Hopewell, Perry, Ohio, 1830. Checked 30 Dec 2026.",
+      "url": "https://www.ancestry.com/search/collections/8058/records/356605",
+      "kind": "record"
+    },
+    {
+      "id": "s-gen7b-76-8801-1179255",
+      "title": "Ohio, U.S., Wills and Probate Records, 1786-1998 - Wilhelm William Mechling",
+      "citation": "Ancestry, Ohio, U.S., Wills and Probate Records, 1786-1998, collection 8801, record 1179255. William Mechling; probate 27 Apr 1855, Perry, Ohio; died 1855 Ohio. Checked 30 Dec 2026.",
+      "url": "https://www.ancestry.com/search/collections/8801/records/1179255",
+      "kind": "record"
+    },
+    {
+      "id": "s-gen7b-92-61378-1916948",
+      "title": "Ohio, U.S., County Marriage Records, 1774-1993 - Jonathan Bigelow",
+      "citation": "Ancestry, Ohio, U.S., County Marriage Records, 1774-1993, collection 61378, record 1916948. Jonathan Bigelow married Polly Hines, 12 Jul 1827, Madison, Ohio. Checked 30 Dec 2026.",
+      "url": "https://www.ancestry.com/search/collections/61378/records/1916948",
+      "kind": "record"
+    },
+    {
+      "id": "s-gen7b-92-8058-1614775",
+      "title": "1830 United States Federal Census - Jonathan Bigelow",
+      "citation": "Ancestry, 1830 United States Federal Census, collection 8058, record 1614775. Jonathan Bigalow, Canaan, Madison, Ohio, 1830. Checked 30 Dec 2026.",
+      "url": "https://www.ancestry.com/search/collections/8058/records/1614775",
+      "kind": "record"
+    },
+    {
+      "id": "s-gen7b-92-8057-1699635",
+      "title": "1840 United States Federal Census - Jonathan Bigelow",
+      "citation": "Ancestry, 1840 United States Federal Census, collection 8057, record 1699635. J Bigelow, Brown, Franklin, Ohio, 1840. Checked 30 Dec 2026.",
+      "url": "https://www.ancestry.com/search/collections/8057/records/1699635",
+      "kind": "record"
+    },
+    {
+      "id": "s-gen7b-92-1276-5632659",
+      "title": "U.S., Selected Federal Census Non-Population Schedules, 1850-1880 - Jonathan Bigelow",
+      "citation": "Ancestry, U.S., Selected Federal Census Non-Population Schedules, 1850-1880, collection 1276, record 5632659. Johnathan Bigelow, 31 Aug 1870, Logan, Auglaize, Ohio. Checked 30 Dec 2026.",
+      "url": "https://www.ancestry.com/search/collections/1276/records/5632659",
+      "kind": "record"
+    },
+    {
+      "id": "s-gen7b-92-8801-15351538",
+      "title": "Ohio, U.S., Wills and Probate Records, 1786-1998 - Jonathan Bigelow",
+      "citation": "Ancestry, Ohio, U.S., Wills and Probate Records, 1786-1998, collection 8801, record 15351538. Jonathan Bigelow; died 1876 Ohio; probate 8 Apr 1876, Auglaize, Ohio. Checked 30 Dec 2026.",
+      "url": "https://www.ancestry.com/search/collections/8801/records/15351538",
+      "kind": "record"
+    },
+    {
+      "id": "s-gen7b-93-7667-42908361",
+      "title": "1860 United States Federal Census - Polly Bigelow",
+      "citation": "Ancestry, 1860 United States Federal Census, collection 7667, record 42908361. Polly Biglow, born abt 1813 Ohio; Logan, Wapakoneta, Auglaize; with Amos, James, and Emanuel. Husband indexed as John Biglow. Checked 30 Dec 2026.",
+      "url": "https://www.ancestry.com/search/collections/7667/records/42908361",
+      "kind": "record"
+    },
+    {
+      "id": "s-gen7b-93-8054-19508193",
+      "title": "1850 United States Federal Census - Polly Bigelow",
+      "citation": "Ancestry, 1850 United States Federal Census, collection 8054, record 19508193. Polly Bigelow, born abt 1811 Ohio; Brown, Franklin, Ohio; with Johnathan, James Wm, Melinda, and Emanuel. Checked 30 Dec 2026.",
+      "url": "https://www.ancestry.com/search/collections/8054/records/19508193",
+      "kind": "record"
+    },
+    {
+      "id": "s-gen7b-93-7163-39474211",
+      "title": "1870 United States Federal Census - Polly Bigelow",
+      "citation": "Ancestry, 1870 United States Federal Census, collection 7163, record 39474211. Polly Bigelow, born abt 1811 Ohio; Logan, Auglaize; with Johnathan and James O Bigelow. Checked 30 Dec 2026.",
+      "url": "https://www.ancestry.com/search/collections/7163/records/39474211",
+      "kind": "record"
+    },
+    {
+      "id": "s-gen7b-93-8058-1614775",
+      "title": "1830 United States Federal Census - Polly Bigelow",
+      "citation": "Ancestry, 1830 United States Federal Census, collection 8058, record 1614775. In the household of Jonathan Bigalow, Canaan, Madison, Ohio, 1830. Checked 30 Dec 2026.",
+      "url": "https://www.ancestry.com/search/collections/8058/records/1614775",
+      "kind": "record"
+    },
+    {
+      "id": "s-gen7b-93-61378-901916948",
+      "title": "Ohio, U.S., County Marriage Records, 1774-1993 - Polly Bigelow",
+      "citation": "Ancestry, Ohio, U.S., County Marriage Records, 1774-1993, collection 61378, record 901916948. Polly Hines married Jonathan Bigelow, 12 Jul 1827, Madison, Ohio. Checked 30 Dec 2026.",
+      "url": "https://www.ancestry.com/search/collections/61378/records/901916948",
+      "kind": "record"
+    },
+    {
+      "id": "s-gen7b-94-61378-2265248",
+      "title": "Ohio, U.S., County Marriage Records, 1774-1993 - Jonathon Harris",
+      "citation": "Ancestry, Ohio, U.S., County Marriage Records, 1774-1993, collection 61378, record 2265248. Jonathan Harris married Elizabeth Bradford, 5 Apr 1832, Franklin, Ohio. Checked 30 Dec 2026.",
+      "url": "https://www.ancestry.com/search/collections/61378/records/2265248",
+      "kind": "record"
+    },
+    {
+      "id": "s-gen7b-95-8057-2672768",
+      "title": "1840 United States Federal Census - Elizabeth Bradford",
+      "citation": "Ancestry, 1840 United States Federal Census, collection 8057, record 2672768. In the household of Jonathan Harris, Canaan, Madison, Ohio, 1840. Checked 30 Dec 2026.",
+      "url": "https://www.ancestry.com/search/collections/8057/records/2672768",
+      "kind": "record"
+    },
+    {
+      "id": "s-gen7b-95-8054-13207057",
+      "title": "1850 United States Federal Census - Elizabeth Bradford",
+      "citation": "Ancestry, 1850 United States Federal Census, collection 8054, record 13207057. Elizabeth Harris, born abt 1815 Ohio; Moulton, Auglaize, Ohio; with Jonathan, Vienna, Rebecca, and William. Checked 30 Dec 2026.",
+      "url": "https://www.ancestry.com/search/collections/8054/records/13207057",
+      "kind": "record"
+    },
+    {
+      "id": "s-gen7b-95-61378-902265248",
+      "title": "Ohio, U.S., County Marriage Records, 1774-1993 - Elizabeth Bradford",
+      "citation": "Ancestry, Ohio, U.S., County Marriage Records, 1774-1993, collection 61378, record 902265248. Elizabeth Bradford married Jonathan Harris, 5 Apr 1832, Franklin, Ohio. Checked 30 Dec 2026.",
+      "url": "https://www.ancestry.com/search/collections/61378/records/902265248",
+      "kind": "record"
+    },
+    {
+      "id": "s-gen9-130-63651-122466",
+      "title": "U.S., Sons of the American Revolution Patriots List, 1775-1783 - Ezra Cary",
+      "citation": "Ancestry, U.S., Sons of the American Revolution Patriots List, 1775-1783, collection 63651, record 122466. Ezra Cary/Carey, private, Pennsylvania; born 31 Mar 1735 Mendham, Morris, New Jersey; died 13 Mar 1828 Hardin, Shelby, Ohio; wife Lydia Thompson. Checked 30 Dec 2026.",
+      "url": "https://www.ancestry.com/search/collections/63651/records/122466",
+      "kind": "record"
+    },
+    {
+      "id": "s-gen9-130-media-5",
+      "title": "Cary - Ezra b1735 Rev War Vet",
+      "citation": "Shared media on Ancestry. DAR ancestor-service record describing Ezra Cary as a private in the sixth class, Capt. James Cravens/Craven’s Company, Fifth Battalion; moved to western Pennsylvania in 1777; Shelby County, Ohio. Checked 30 Dec 2026.",
+      "url": "https://www.ancestry.com/mediaui-viewer/tree/36297775/person/20365823228/media/d1a6572c-249c-45ae-a5b8-65ed14fae604?destTreeId=4248514&destPersonId=202818239315",
+      "kind": "record"
+    },
+    {
+      "id": "s-gen9-184-4661-46844",
+      "title": "Vermont, U.S., Vital Records, 1720-1908 - Freedom Bigelow",
+      "citation": "Ancestry, Vermont, U.S., Vital Records, 1720-1908, collection 4661, record 46844. Freedom Bigelow married Susanna Kathan, 14 Dec 1788, Dummerston, Vermont; record image offered. Checked 30 Dec 2026.",
+      "url": "https://www.ancestry.com/search/collections/4661/records/46844",
+      "kind": "record"
+    },
+    {
+      "id": "s-gen9-184-8057-1699634",
+      "title": "1840 United States Federal Census - Freedom Bigelow",
+      "citation": "Ancestry, 1840 United States Federal Census, collection 8057, record 1699634. F Bigelow, Brown, Franklin, Ohio; man and woman aged 70–79. Checked 30 Dec 2026.",
+      "url": "https://www.ancestry.com/search/collections/8057/records/1699634",
+      "kind": "record"
+    },
+    {
+      "id": "s-gen9-184-7590-289538",
+      "title": "1800 United States Federal Census - Freedom Bigelow",
+      "citation": "Ancestry, 1800 United States Federal Census, collection 7590, record 289538. Freedom Bigelow, Charlton, Saratoga, New York; man and woman aged 26–44. Checked 30 Dec 2026.",
+      "url": "https://www.ancestry.com/search/collections/7590/records/289538",
+      "kind": "record"
+    },
+    {
+      "id": "s-gen9-184-7613-324950",
+      "title": "1810 United States Federal Census - Freedom Bigelow",
+      "citation": "Ancestry, 1810 United States Federal Census, collection 7613, record 324950. Freedom Bigelow, Stillwater, Saratoga, New York, 1810; household includes boys under 10. Checked 30 Dec 2026.",
+      "url": "https://www.ancestry.com/search/collections/7613/records/324950",
+      "kind": "record"
+    },
+    {
+      "id": "s-gen9-184-8801-7366285",
+      "title": "Ohio, U.S., Wills and Probate Records, 1786-1998 - Freedom Bigelow",
+      "citation": "Ancestry, Ohio, U.S., Wills and Probate Records, 1786-1998, collection 8801, record 7366285. Fradom [Freedom] Bigelow; probate 28 May 1842, Franklin, Ohio. Checked 30 Dec 2026.",
+      "url": "https://www.ancestry.com/search/collections/8801/records/7366285",
+      "kind": "record"
+    },
+    {
+      "id": "s-gen9-184-6771-293902",
+      "title": "New York, U.S., Tax Assessment Rolls, 1799-1804 - Freedom Bigelow",
+      "citation": "Ancestry, New York, U.S., Tax Assessment Rolls, 1799-1804, collection 6771, record 293902. Freedom Bigelow, 1802 assessment, Northfield, Saratoga, New York. Checked 30 Dec 2026.",
+      "url": "https://www.ancestry.com/search/collections/6771/records/293902",
+      "kind": "record"
+    },
+    {
+      "id": "s-gen9-185-7590-289538",
+      "title": "1800 United States Federal Census - Susanna Kathan",
+      "citation": "Ancestry, 1800 United States Federal Census, collection 7590, record 289538. Freedom Bigelow household, Charlton, Saratoga, New York. Checked 30 Dec 2026.",
+      "url": "https://www.ancestry.com/search/collections/7590/records/289538",
+      "kind": "record"
+    },
+    {
+      "id": "s-gen9-185-7734-94370",
+      "title": "1820 United States Federal Census - Susanna Kathan",
+      "citation": "Ancestry, 1820 United States Federal Census, collection 7734, record 94370. Fradum Biglow household, Darby, Madison, Ohio. Checked 30 Dec 2026.",
+      "url": "https://www.ancestry.com/search/collections/7734/records/94370",
+      "kind": "record"
+    },
+    {
+      "id": "s-gen9-185-8058-1614771",
+      "title": "1830 United States Federal Census - Susanna Kathan",
+      "citation": "Ancestry, 1830 United States Federal Census, collection 8058, record 1614771. Fredom Bigalow household, Canaan, Madison, Ohio. Checked 30 Dec 2026.",
+      "url": "https://www.ancestry.com/search/collections/8058/records/1614771",
+      "kind": "record"
+    },
+    {
+      "id": "s-gen9-185-7613-324950",
+      "title": "1810 United States Federal Census - Susanna Kathan",
+      "citation": "Ancestry, 1810 United States Federal Census, collection 7613, record 324950. Freedom Bigelow household, Stillwater, Saratoga, New York. Checked 30 Dec 2026.",
+      "url": "https://www.ancestry.com/search/collections/7613/records/324950",
+      "kind": "record"
+    },
+    {
+      "id": "s-gen9-190-7734-1344745",
+      "title": "1820 United States Federal Census - Joseph Bradford",
+      "citation": "Ancestry, 1820 United States Federal Census, collection 7734, record 1344745. Joseph Bradford, Newcastle, Coshocton, Ohio; household of ten, including six girls under 16. Checked 30 Dec 2026.",
+      "url": "https://www.ancestry.com/search/collections/7734/records/1344745",
+      "kind": "record"
+    },
+    {
+      "id": "s-gen9-191-8054-13207046",
+      "title": "1850 United States Federal Census - Elizabeth Dixon",
+      "citation": "Ancestry, 1850 United States Federal Census, collection 8054, record 13207046. Elizabeth Bradford, 74, born abt 1776 Virginia; Moulton, Auglaize, Ohio, with the Sarah Enbody household. Sarah is 37. Checked 30 Dec 2026.",
+      "url": "https://www.ancestry.com/search/collections/8054/records/13207046",
+      "kind": "record"
     }
   ],
   "research": [
